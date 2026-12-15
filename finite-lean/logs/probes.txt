@@ -1,0 +1,49 @@
+Finset.prod_one_add.{u_1, u_4} {ι : Type u_1} {R : Type u_4} [CommSemiring R] {f : ι → R} (s : Finset ι) :
+  ∏ i ∈ s, (1 + f i) = ∑ t ∈ s.powerset, ∏ i ∈ t, f i
+Finset.sum_powerset_insert.{u_1, u_2} {α : Type u_1} {β : Type u_2} {s : Finset α} {a : α} [AddCommMonoid β]
+  [DecidableEq α] (ha : a ∉ s) (f : Finset α → β) :
+  ∑ t ∈ (insert a s).powerset, f t = ∑ t ∈ s.powerset, f t + ∑ t ∈ s.powerset, f (insert a t)
+Finset.prod_pow_eq_pow_sum.{u_1, u_4} {ι : Type u_1} {M : Type u_4} [CommMonoid M] (s : Finset ι) (f : ι → ℕ) (a : M) :
+  ∏ i ∈ s, a ^ f i = a ^ ∑ i ∈ s, f i
+Finset.prod_div_distrib.{u_1, u_5} {ι : Type u_1} {G : Type u_5} {s : Finset ι} [DivisionCommMonoid G] (f g : ι → G) :
+  ∏ x ∈ s, f x / g x = (∏ x ∈ s, f x) / ∏ x ∈ s, g x
+Finset.sum_le_sum_of_subset_of_nonneg.{u_1, u_5} {ι : Type u_1} {N : Type u_5} [AddCommMonoid N] [Preorder N]
+  {f : ι → N} {s t : Finset ι} [AddLeftMono N] (h : s ⊆ t) (hf : ∀ i ∈ t, i ∉ s → 0 ≤ f i) : ∑ i ∈ s, f i ≤ ∑ i ∈ t, f i
+Finset.prod_le_prod₀.{u_1, u_2} {ι : Type u_1} {R : Type u_2} [CommMonoidWithZero R] [Preorder R] [ZeroLEOneClass R]
+  [PosMulMono R] {f g : ι → R} {s : Finset ι} (h0 : ∀ i ∈ s, 0 ≤ f i) (h1 : ∀ i ∈ s, f i ≤ g i) :
+  ∏ i ∈ s, f i ≤ ∏ i ∈ s, g i
+Finset.prod_pos.{u_1, u_2} {ι : Type u_1} {R : Type u_2} [CommMonoidWithZero R] [PartialOrder R] [ZeroLEOneClass R]
+  [PosMulStrictMono R] [Nontrivial R] {f : ι → R} {s : Finset ι} (h0 : ∀ i ∈ s, 0 < f i) : 0 < ∏ i ∈ s, f i
+Finset.dvd_prod_of_mem.{u_1, u_2} {ι : Type u_1} {M : Type u_2} [CommMonoid M] (f : ι → M) {a : ι} {s : Finset ι}
+  (ha : a ∈ s) : f a ∣ ∏ i ∈ s, f i
+Finset.card_image_of_injective.{u_1, u_2} {α : Type u_1} {β : Type u_2} {f : α → β} [DecidableEq β] (s : Finset α)
+  (H : Function.Injective f) : (Finset.image f s).card = s.card
+Finset.card_fin (n : ℕ) : Finset.univ.card = n
+Nat.cast_sum.{u_4, u_5} {R : Type u_4} {ι : Type u_5} [AddCommMonoidWithOne R] (s : Finset ι) (f : ι → ℕ) :
+  ↑(∑ x ∈ s, f x) = ∑ x ∈ s, ↑(f x)
+Nat.cast_div_charZero.{u_1} {K : Type u_1} [DivisionSemiring K] {m n : ℕ} [CharZero K] (hnm : n ∣ m) :
+  ↑(m / n) = ↑m / ↑n
+Nat.cast_mul.{u_1} {α : Type u_1} [NonAssocSemiring α] (m n : ℕ) : ↑(m * n) = ↑m * ↑n
+Nat.mul_div_cancel' {n m : ℕ} (H : n ∣ m) : n * (m / n) = m
+Nat.mod_add_div (m k : ℕ) : m % k + k * (m / k) = m
+Nat.mod_lt (x : ℕ) {y : ℕ} (hy : 0 < y) : x % y < y
+Nat.div_mul_le_self (m n : ℕ) : m / n * n ≤ m
+Nat.mul_right_cancel {n m k : ℕ} (mp : 0 < m) (h : n * m = k * m) : n = k
+intermediate_value_Icc.{u, u_1} {α : Type u} [TopologicalSpace α] [ConditionallyCompleteLinearOrder α] [OrderTopology α]
+  [DenselyOrdered α] {δ : Type u_1} [LinearOrder δ] [TopologicalSpace δ] [OrderClosedTopology δ] {a b : α} (hab : a ≤ b)
+  {f : α → δ} (hf : ContinuousOn f (Set.Icc a b)) : Set.Icc (f a) (f b) ⊆ f '' Set.Icc a b
+continuous_pow.{u_3} {M : Type u_3} [TopologicalSpace M] [Monoid M] [ContinuousMul M] (n : ℕ) :
+  Continuous fun a => a ^ n
+geom_sum_mul.{u_1} {R : Type u_1} [Ring R] (x : R) (n : ℕ) : (∑ i ∈ Finset.range n, x ^ i) * (x - 1) = x ^ n - 1
+pow_le_pow_right₀.{u_2} {M₀ : Type u_2} [MonoidWithZero M₀] [Preorder M₀] {a : M₀} {m n : ℕ} [ZeroLEOneClass M₀]
+  [PosMulMono M₀] (ha : 1 ≤ a) (hmn : m ≤ n) : a ^ m ≤ a ^ n
+pow_le_pow_left₀.{u_2} {M₀ : Type u_2} [MonoidWithZero M₀] [Preorder M₀] {a b : M₀} [PosMulMono M₀] [MulPosMono M₀]
+  (ha : 0 ≤ a) (hab : a ≤ b) (n : ℕ) : a ^ n ≤ b ^ n
+Real.log_le_sub_one_of_pos {x : ℝ} (hx : 0 < x) : Real.log x ≤ x - 1
+Real.log_prod.{u_1} {α : Type u_1} {s : Finset α} {f : α → ℝ} (hf : ∀ x ∈ s, f x ≠ 0) :
+  Real.log (∏ i ∈ s, f i) = ∑ i ∈ s, Real.log (f i)
+R61Finite.BasicGoal.{v} : Prop
+R61Finite.RefinedGoal.{v} : Prop
+R61Finite.StripGoal.{v} : Prop
+R61Finite.GridGoal : Prop
+R61Finite.ClosedGridGoal : Prop

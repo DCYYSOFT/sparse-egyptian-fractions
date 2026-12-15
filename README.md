@@ -18,7 +18,11 @@ The paper also studies the distribution of near minimizers and shows how to impo
 
 ## Verification and scope
 
-This is an AI-assisted preprint. OpenAI models contributed to mathematical development, drafting and internal checks. The manuscript has not undergone journal peer review. Work on a Lean formalization of the finite counting argument is in progress. This version makes no claim of machine verification or of solving Erdős problem 287.
+This is an AI-assisted preprint. OpenAI models contributed to mathematical development, drafting and internal checks. The manuscript has not undergone journal peer review.
+
+[Finite lower bound in Lean 4.36.0](finite-lean/README.md) · [Theorem statements](finite-lean/R61.lean) · [Axiom audit](finite-lean/logs/axioms.txt)
+
+Given central coverage, `finiteCertificate` and `logBound` bound the size of a finite set and retain a penalty for interior denominators. The proof does not require that each denominator divide the lattice parameter. The construction of covering sets, the sharp asymptotic, and the full stability theorem remain paper results. This work does not resolve Erdős problem 287.
 
 ## Build
 

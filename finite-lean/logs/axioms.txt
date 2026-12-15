@@ -1,0 +1,97 @@
+def R61Finite.Root : ℝ → Prop :=
+fun u => 1 < u ∧ u ^ 5 = u + 1
+def R61Finite.base : ℝ → ℝ :=
+fun u => u + 1 / u ^ 2
+def R61Finite.penalty : ℝ → ℝ :=
+fun u => (1 - 1 / u) ^ 2
+def R61Finite.gap : ℕ → ℕ → ℝ :=
+fun q a => (↑a / ↑q - 1) * (2 - ↑a / ↑q)
+def R61Finite.Admissible.{v} : {ι : Type v} → Finset ι → (ι → ℕ) → ℕ → Finset (Finset ι) → Prop :=
+fun {ι} s a q F => 0 < q ∧ (∀ i ∈ s, q ≤ a i ∧ a i ≤ 2 * q) ∧ ∀ S ∈ F, S ⊆ s ∧ 3 * ∑ i ∈ S, a i ≤ ∑ i ∈ s, a i + 3 * q
+def R61Finite.Basic.{v} : {ι : Type v} → Finset ι → (ι → ℕ) → ℕ → Finset (Finset ι) → ℝ → ℝ → Prop :=
+fun {ι} s a q F u ξ =>
+  R61Finite.Admissible s a q F →
+    R61Finite.Root u →
+      1 < ξ →
+        ξ ^ q = u →
+          have P := ∏ i ∈ s, (ξ ^ a i + 1 / (ξ ^ a i) ^ 2);
+          ↑F.card ≤ u ^ 3 * P ∧ u ^ 3 * P ≤ u ^ 3 * R61Finite.base u ^ s.card
+def R61Finite.Refined.{v} : {ι : Type v} → Finset ι → (ι → ℕ) → ℕ → Finset (Finset ι) → ℝ → Prop :=
+fun {ι} s a q F u =>
+  R61Finite.Admissible s a q F →
+    R61Finite.Root u →
+      0 < s.card →
+        have m := R61Finite.base u - (R61Finite.penalty u * ∑ i ∈ s, R61Finite.gap q (a i)) / ↑s.card;
+        0 < m ∧ m ≤ R61Finite.base u ∧ ↑F.card ≤ u ^ 3 * m ^ s.card
+def R61Finite.Mass : Finset ℕ → ℚ :=
+fun H => ∑ n ∈ H, 1 / ↑n
+def R61Finite.totalGap : Finset ℕ → ℕ → ℝ :=
+fun H M => ∑ n ∈ H, (↑M / ↑n - 1) * (2 - ↑M / ↑n)
+def R61Finite.adjustedBase : ℝ → Finset ℕ → ℕ → ℝ :=
+fun u H M => R61Finite.base u - R61Finite.penalty u * R61Finite.totalGap H M / ↑H.card
+def R61Finite.Covers : Finset ℕ → ℕ → Prop :=
+fun H L =>
+  ∀ (k : ℕ), ↑L * R61Finite.Mass H ≤ 3 * ↑k → 3 * ↑k ≤ 2 * ↑L * R61Finite.Mass H → ∃ J ⊆ H, ↑L * R61Finite.Mass J = ↑k
+def R61Finite.Dyadic : Finset ℕ → ℕ → Prop :=
+fun H M => ∀ n ∈ H, 0 < n ∧ M ≤ 2 * n ∧ n ≤ M
+def R61Finite.CoverageBound : Finset ℕ → ℕ → ℕ → ℝ → Prop :=
+fun H M L u =>
+  0 < M →
+    M ≤ L →
+      3 ≤ H.card →
+        R61Finite.Dyadic H M →
+          R61Finite.Covers H L →
+            R61Finite.Root u →
+              have d := ∑ n ∈ H, (↑M / ↑n - 1) * (2 - ↑M / ↑n);
+              have m := R61Finite.base u - R61Finite.penalty u * d / ↑H.card;
+              0 < m ∧
+                m ≤ R61Finite.base u ∧
+                  ↑(L / M) ≤ u ^ 3 * m ^ H.card ∧ u ^ 3 * m ^ H.card ≤ u ^ 3 * R61Finite.base u ^ H.card
+def R61Finite.RootsExist : Prop :=
+(∃! u, R61Finite.Root u) ∧ ∀ (q : ℕ) (u : ℝ), 0 < q → R61Finite.Root u → ∃ ξ, 1 < ξ ∧ ξ ^ q = u
+def R61Finite.BasicGoal.{v} : Prop :=
+∀ {ι : Type v} [DecidableEq ι] (s : Finset ι) (a : ι → ℕ) (q : ℕ) (F : Finset (Finset ι)) (u ξ : ℝ),
+  R61Finite.Basic s a q F u ξ
+def R61Finite.RefinedGoal.{v} : Prop :=
+∀ {ι : Type v} [DecidableEq ι] (s : Finset ι) (a : ι → ℕ) (q : ℕ) (F : Finset (Finset ι)) (u : ℝ),
+  R61Finite.Refined s a q F u
+def R61Finite.ClosedGridGoal : Prop :=
+∃ u, R61Finite.Root u ∧ ∀ (H : Finset ℕ) (M L : ℕ), R61Finite.CoverageBound H M L u
+R61Finite.finiteCertificate :
+  ∃ u,
+    1 < u ∧
+      u ^ 5 = u + 1 ∧
+        ∀ (H : Finset ℕ) (M L : ℕ),
+          0 < M →
+            M ≤ L →
+              3 ≤ H.card →
+                R61Finite.Dyadic H M →
+                  R61Finite.Covers H L →
+                    0 < R61Finite.adjustedBase u H M ∧
+                      R61Finite.adjustedBase u H M ≤ R61Finite.base u ∧
+                        ↑(L / M) ≤ u ^ 3 * R61Finite.adjustedBase u H M ^ H.card ∧
+                          u ^ 3 * R61Finite.adjustedBase u H M ^ H.card ≤ u ^ 3 * R61Finite.base u ^ H.card
+R61Finite.logBound {H : Finset ℕ} {M L : ℕ} {u : ℝ} (hM : 0 < M) (hML : M ≤ L) (hr : 3 ≤ H.card)
+  (hd : R61Finite.Dyadic H M) (hc : R61Finite.Covers H L) (hu : R61Finite.Root u) :
+  Real.log ↑(L / M) ≤
+    3 * Real.log u + ↑H.card * Real.log (R61Finite.base u) -
+      R61Finite.penalty u / R61Finite.base u * R61Finite.totalGap H M
+'R61Finite.basicFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.ceilDivBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.closeGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.stripFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.gridFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.rootsExist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.pointGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.productBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.stripArithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.closedGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.finiteCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R61Finite.logBound' depends on axioms: [propext, Classical.choice, Quot.sound]

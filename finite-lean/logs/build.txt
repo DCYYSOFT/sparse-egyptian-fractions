@@ -1,0 +1,21 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Mathlib source fingerprint (8716 files) 010d22da82a28159434c387010058834c03e993135e88df38aecbf04e8ad844f
+Fresh output directory. Existing dependency artifacts only.
+No placeholder or unchecked declaration tokens found.
+R61Finite.lean exit 0
+R61Adapters.lean exit 0
+R61Grid.lean exit 0
+R61Bridge.lean exit 0
+R61Roots.lean exit 0
+R61Gap.lean exit 0
+R61Refined.lean exit 0
+R61.lean exit 0
+R61Checks.lean exit 0
+R61Audit.lean exit 0
+Declaration probes 30
+Example declarations 12
+Concrete coverage witness theorem sampleCovers checked
+Public theorems audited 19/19
+All axiom lists are subsets of [propext, Classical.choice, Quot.sound].
+PASS
