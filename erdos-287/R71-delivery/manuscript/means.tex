@@ -1,0 +1,96 @@
+\section{Effective character means}\label{means}
+Keep \(M\ge M_*\) and the single \(p_0\) of Section~\ref{characters}.
+Use \(L,Y,Z\) as there, \(v=\log x\in[L/2,2L]\), and (D0).
+In particular \(\log v>10^9 k^3\kg^2\). The order of summation
+matters because the number of terms of a tuple expansion can exceed
+the saving in (P2).
+\subsection{The small modulus sum}
+
+Put \(d=\tau/2=2.5\cdot10^{-11},\ h_0=2\cdot10^{18}+100+\kg,\ \mathcal E(h)=\max_{(c,h)=1}|\psi(x;h,c)-x/\varphi(h)|\). Then
+\[
+ \sum_{\substack{h\le x^{1/2-d}\\ (h,p_0)=1}}\mathrm d(h)^{h_0}\mathcal E(h)
+                   \le x e^{-Z/5}.                                  \tag{M1}
+\]
+Here \(\mathrm d\) is the ordinary positive divisor count. We use
+\(\mathrm d(n)^a\le\mathrm d_{2^a}(n)\) for integer \(a\ge1\).
+At a prime power \(p^j\) encode a vector of \(a\) exponents by the
+sets of coordinates whose exponents are at least \(t\), \(1\le t\le j\).
+Their multiplicities, indexed by subsets, sum to \(j\) and recover
+the original vector. Multiplicativity proves the comparison.
+
+First sum without the divisor weight. Character orthogonality, grouping by primitive conductor \(r\), costs \(\le(1+v)^2/\varphi(r)\) per primitive sum because \(\varphi(rj)\ge\varphi(r)\varphi(j)\) and \(j/\varphi(j)\le\mathrm d(j)\). Removing the extra Euler primes costs at most \(2(1+v)^2\) per \(h\) in the average. The principal term is centred before taking absolute values. Through \(r\le e^Z\), (P2) now costs at most \(2(1+v)^2 x e^{Z-Y/2}\).
+
+For the remaining conductors we use the inequality
+\[
+ \sum_{r\le2R}\frac{r}{\varphi(r)}\sum_{\chi\bmod r}^*
+ \left|\sum a_n\chi(n)\right|^2\le(4R^2+20D)\sum|a_n|^2
+\]
+for an interval of length \(D\ge1\). It follows by the primitive Gauss expansion, all-character orthogonality, spacing \(1/(4R^2)\), and integrating the derivative of the squared trigonometric polynomial after centring its frequencies. The same expansion gives the interval bound \(4\sqrt r(1+\log r)\) for nonprincipal primitive characters. In detail the absolute Gauss sum is \(\sqrt r\) by the finite Fourier isometry, since nonunit frequencies vanish by primitivity and all unit frequencies have equal modulus. The interval bound follows by summing \(\min(D+1,1/(2\|a/r\|))\) over nonzero residues and dividing by \(\sqrt r\).
+
+On \(R<r\le2R,\ R\ge e^Z/2,\ R\le x^{1/2-d}\), truncated at the actual bounds, put \(U_1=x^{1/16}\). In
+\[
+ \Lambda=\Lambda_{\le U_1}+\mu_{\le U_1}*\log
+       -\mu_{\le U_1}*1*\Lambda_{\le U_1}
+       +(\mu_{>U_1}*1)*\Lambda_{>U_1}
+\]
+the first three terms in the \(1/\varphi(r)\) weighted sum cost \(\le1000(2+v)^3(R U_1+R^{3/2}U_1^2)\) by the interval bound. Here \(1\) in a convolution is the constant sequence. In the last use dyadic lengths \(D,J\) starting at \(U_1\), \(DJ\le x,\ \max(D,J)\le x/U_1\). Separate the product cutoff by the finite Fourier expansion of an interval. In the cyclic group of order
+\(\lceil x^7\rceil\) take the two floors of the log coordinates times
+\(\lceil x^4\rceil\), with cutoff at the log of \(\lfloor x\rfloor+1/2\)
+on this mesh. There is no wrap, and an integer product lies at log
+distance at least \(1/(5x)\) from the separator. The normalized
+coefficients have absolute sum at most \(2+\log\lceil x^7\rceil<20(2+v)\)
+by the geometric sum. Each twist preserves both norms, bounded by
+\(\sqrt{2D}(2+v)^{3/2}\) and \(\sqrt{2J}(2+v)\) using
+\(\mathrm d^2\le\mathrm d_4\). Cauchy and the displayed large sieve cost at most
+\[
+ 10^5(2+v)^5\sqrt{DJ}
+       \left(\frac{\sqrt{DJ}}{R}+\sqrt D+\sqrt J+R\right).
+\]
+The four products after multiplication by \(\sqrt{DJ}\) cost respectively \(2xe^{-Z},\,x^{31/32},\,x^{31/32},\,x^{1-d}\). With fewer than \(8(2+v)^3\) triples of intervals and the conductor multiplier \((1+v)^2\), all large conductor costs fit \(10^{12}(2+v)^{12}x(e^{-Z}+x^{-d})\). Thus the unweighted sum is at most \(xe^{-Z/2}\).
+
+For the weight apply Cauchy to \(\mathcal E(h)^{1/2}\) and \(\mathcal E(h)^{1/2}\mathrm d(h)^{h_0}\). By counting integers in a class,
+\(\mathcal E(h)\le4(2+v)x\mathrm d(h)/h\).
+The reciprocal sum of \(\mathrm d(h)^{2h_0+1}\) through \(x\) is bounded by \((1+v)^{2^{2h_0+1}}\) by comparison with the ordered divisor function. Its log including \(4(2+v)\) is \(<v^{.001}\) by (D0) and \(2h_0+1<P/2\). This proves (M1). A pointwise loss \(x^{10^{-23}}\) in this step would be invalid.
+
+\subsection{Short characters and the ratio}
+
+Let \(\beta\) be a full convolution of at most eight interval factors \(1,\log,\mu\) individually restricted to \(w_0=\exp(v^{1/4})\)-rough numbers, on a product box in \([V,2V]\) with \(1\le V\le x\). A longest interval has endpoints in \([T,2T]\) where \(T\ge x^{1/128}\), \(2T\le 2x\). Uniformly for \(D\le x^3\) and primitive nonprincipal characters of conductor \(r\le e^Z,\ (r,p_0)=1\),
+\[
+ \left|\sum_n\beta_n\chi(n)1_{(n,D)=1}\right|\le V e^{-Y/3}.           \tag{M2}
+\]
+For \(\mathcal P=\{p\le w_0\}\cup\{p:p\mid D\},\epsilon=v^{-1/4}\), the sum of \(j^{-1+\epsilon}\) on \(\mathcal P\)-supported \(j\) is at most \(10^7(2+\log w_0)^{20}\). Indeed use \((1-p^{-1+\epsilon})^{-1}\le4,\ p^\epsilon\le e\) on small primes, \(\sum_{p\le w_0}1/p\le1+\log\log w_0\) by (M4) below, including at most \(1/w_0\) to pass from the strict endpoint, and log cost \(\le4\log_2(D)e^{1-v^{1/4}}<1\) above \(w_0\). Restricted \(\mu\chi\) equals the convolution of \(\mu\chi\) with \(\chi\) on \(\mathcal P\)-supported \(j\), and restricted \(\chi\) uses \(\mu\chi\) there instead. For \(j\le\sqrt T\) apply (P2) to the first convolution, since \(\log\sqrt T\ge L/512\), and the character period \(r\) to the second. Log weights follow by partial summation on the second. For \(j>\sqrt T\) use \(2T/j\) and \(T^{-\epsilon/2}\le e^{-v^{3/4}/256}\) in the displayed series. With the remaining factors bounded by \(2^8(V/T)(2+v)^7\) a bound for the total is
+\[
+ 10^{18}V(2+v)^{45}(e^{-Y/2}+e^{Z-v/256}+e^{-v^{3/4}/256}) < Ve^{-Y/3}.
+\]
+Endpoints can be taken half-open. Changing one endpoint costs at most a unit or a log per inner sum and is absorbed by the period bound.
+
+Let \(H'\le V e^{-3\sqrt v},\ D\le x,\ \beta'_n=\beta_n1_{(n,D)=1}\) and \(|\alpha_m|\le(2+v)^8\mathrm d(m)^8\) on \([V,2V]\). Then
+\[
+ \sum_{\substack{h\le H'\\ (h,p_0)=1}}\max_{(c,h)=1}
+ \left|\sum_{(mn,h)=1}\alpha_m\beta'_n
+ (1_{m\equiv cn\bmod h}-1/\varphi(h))\right|
+ \le V^2 e^{-Z/2}.                                                    \tag{M3}
+\]
+After removal of the principal character use (M2) with \(Dh\le x^3\) for conductors through \(e^Z\), at total cost \(\le10^{10}V^2(2+v)^{320}e^{Z-Y/3}\) by the conductor reciprocal sum and \(\mathrm d^8\le\mathrm d_{256}\). For higher conductors put \(h=rj\) and fix \(j\). Insert the extra coprimalities with \(j\) into both coefficients. Cauchy and the large sieve above on a conductor block \(R<r\le2R\) give
+\[
+ 100V(2+v)^{66000}(V/R+R)/\varphi(j)
+\]
+by \(\mathrm d^{16}\le\mathrm d_{65536}\). Sum over \(j\) and the dyadic blocks using \(R\ge e^Z/2,\ R\le H'\), at cost \(\le10^5 V^2(2+v)^{66004}(e^{-Z}+e^{-3\sqrt v})\). These bounds prove (M3). In particular an arbitrary restriction to a fixed residue class on the first column is permitted if fixed for the entire \(h\)-sum.
+
+\subsection{Mertens and the actual range of the sieve}
+
+For \(\log t\ge e^{10^6}\),
+\[
+ \left|\log\prod_{p<t}(1-1/p)^{-1}-\log\log t-\gamma\right|
+                          \le e^{-(\log t)^{1/3}/4}.                   \tag{M4}
+\]
+Use (P2) for zeta separately with \(L'=\log u\) at each \(u\ge t\). For \(\sum_{n\le t}\Lambda(n)/(n\log n)-\log\log t\) the error from its limiting constant is bounded by
+\[
+ \frac{e^{-w/2}}{\log t}+6\int_w^\infty e^{-z/2}\,\frac{dz}{z}
+ \le 13e^{-w/2},\qquad w=(\log t)^{1/3},
+\]
+by integration by parts. To identify the constant, integrate the sum at \(t=\exp(s/\epsilon)\) against \(e^{-s}ds\) over \(s>0\). The result is \(\log\zeta(1+\epsilon)=-\log\epsilon+o(1)\). The log-log term integrates to \(-\gamma-\log\epsilon\). Dominated convergence above 2 and integrability at zero give \(\gamma\). The difference from the prime product costs at most \(2/\sqrt t+2/(\sqrt t-1)+2/t\) including the endpoint. Split the extra prime powers at
+\(p=\sqrt t\). The tail per prime below the split is bounded by
+\(2/t\), and the sum above it by \(2\sum_{j>\sqrt t}j^{-2}\).
+At a prime endpoint allow another \(2/t\). This proves (M4).
+

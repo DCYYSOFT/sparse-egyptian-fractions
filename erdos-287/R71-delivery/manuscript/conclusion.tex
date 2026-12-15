@@ -1,0 +1,97 @@
+\section{From prime hits to a gap}\label{conclusion}
+\begin{proof}[Conclusion of the proof of Theorem~\ref{main}]
+Give the integers in \(\mathcal I\) probabilities proportional to
+\(\omega\). Let \(X_g\) count prime values in group \(g\), and let
+\(Y_*\) be the number of groups with \(X_g>0\).
+Cauchy's inequality over both the probability space and the groups gives
+\[
+ \left(\sum_g\mathbb E X_g\right)^2
+ \le \mathbb E Y_* \sum_g\mathbb E X_g^2 .
+\]
+Write \(B_1=\sum_iP_i,\ U_1=\mathcal H_+ I\). The diagonal part
+of the last sum, multiplied by \(Z_\omega\), equals \(B_1\). There
+are \(k(k/26-1)\) ordered off-diagonal terms. Consequently
+\[
+ \begin{aligned}
+ B_1&\ge(1-u)(1-\eta)T U_1,\\
+ Z_\omega\sum_g\mathbb E X_g^2
+ &\le B_1+(2/b_s+.0003+u)(1+\eta)T^2 U_1/26 .
+ \end{aligned}
+\]
+Using \(Z_\omega\le (1+u)U_1\) and \(T>1204\) yields
+\[
+ \begin{aligned}
+ \frac{26}{\mathbb E Y_*}
+ &\le \frac{26(1+u)}{1204(1-u)(1-\eta)}
+ +\frac{(2/b_s+.0003+u)(1+u)(1+\eta)}{(1-u)^2(1-\eta)^2}\\
+ &<3.714111119030626<26/7 .
+ \end{aligned}
+\]
+Some \(n\) has at least eight occupied groups. If every pair has cyclic
+distance at most six on the circle of 26 groups, rotate an occupied
+group to zero. The representatives then lie in \([-6,6]\). Their span
+is at most twelve and hence at most six by the same distance restriction.
+Only seven groups could be occupied, a contradiction.
+
+Take prime hits \(i<j\) with \(7\le g_j-g_i\le19\). Put
+\(d'=a_j-a_i\). By Proposition~\ref{template},
+\[
+ b_i=\frac{Dn+a_i}{d'}=\frac{a_i}{d'}T_i(n),\qquad
+ b_j=\frac{Dn+a_j}{d'}=\frac{a_j}{d'}T_j(n)=b_i+1
+\]
+are consecutive positive integers. The least selected denominator satisfies
+\(n_1\le M/e+1\), since \(1\le\sum_{h=n_1}^{M}1/h
+\le\int_{n_1-1}^{M}du/u\). We have
+\[
+ \frac{b_i}{M}>\frac{6.997}{19.0001}>\frac1e+10^{-5},
+ \qquad \frac{b_j}{M}\le\frac{6.999+.0001}{7-.0001}<1,
+\]
+using \(H/\sg<.0001M\). Thus \(n_1<b_i<b_j<M\).
+
+For either hit prime \(p\) define \(K=\lfloor M/p\rfloor\),
+\(L_t'=\lcm(1,\ldots,t)\) and \(B_t'=\sum_{j=1}^t L_t'/j\).
+The prime divides its corresponding integer and exceeds
+\(6.997\sg M/H\), so \(1\le K\le H\).
+Since \(L_H'\le H!\),
+\[
+ \lg(H B_H')\le(H+2)\lg H<2^{4P}<\lg M .
+\]
+This gives \(p>B_H'\ge B_K'\ge K\).
+Multiply the unit-sum identity by \(pL_K'\), and reduce in the
+localization of the rationals at \(p\) modulo \(p\). Terms with
+denominator prime to \(p\) vanish, as does the right hand side.
+A term with denominator \(pj\) contributes the integer \(L_K'/j\).
+The denominators are distinct, so if any such term occurs their sum
+is positive and at most \(B_K'<p\). This contradicts the reduction.
+Hence both \(b_i\) and \(b_j\) are absent. The selected endpoints
+straddle them, which forces a gap of at least three.
+\end{proof}
+
+\subsection*{Scope and reproducibility}
+For the displayed decimal interval in the abstract put
+\(r=10^6\cdot26^3\cdot3350005^2\). Extract the largest power \(2^m\le r\).
+For \(u=r/2^m\) and for \(u=2\), set \(z=(u-1)/(u+1)\).
+Approximating \(\log u\) by
+\(2\sum_{j=0}^{49}z^{2j+1}/(2j+1)\) gives a lower bound with error
+at most \(2z^{101}/(101(1-z^2))\). Use these intervals in
+\(10050012+m+\log(r/2^m)/\log2\).
+All other displayed comparisons of fixed rational numbers can be made
+by integer multiplication. The companion certificates give the
+expressions, corner witnesses, exact maxima and instructions for
+reproduction.
+
+The finite Lean proofs cover Lemmas~\ref{group} and~\ref{avoid},
+Proposition~\ref{template}, explicit scale inequalities including (D0) and the third binary logarithm interval,
+the arithmetic exponent comparisons, and the deduction of separated
+hits from moment inequalities. These proofs do not establish the
+analytic estimates, the prime moments or Theorem~\ref{main} in Lean.
+No finite enumeration of the smaller maxima is used in the proof.
+In particular this manuscript gives no result for the intermediate
+maxima between any previously checked finite range and \(M_*\).
+
+\paragraph{Use of AI.}
+OpenAI Codex was used in the mathematical derivations, in separate
+reviews of earlier drafts, in preparing the text, and in writing and
+checking the Lean and arithmetic certificates. The separate reviews
+were AI-assisted checks and have no status as journal refereeing.
+The analytic proof requires expert scrutiny.

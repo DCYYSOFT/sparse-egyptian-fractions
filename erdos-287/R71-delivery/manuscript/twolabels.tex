@@ -1,0 +1,209 @@
+\section{Type II with independent root labels}\label{twolabels}
+Denote the actual long and short lengths by \(M_b,V\). Write
+\(K=V/S,\ R_*=M_b V^2/S,\ Y_d=e^{v^{1/16}},\ Z_0=e^{v^{1/8}}\).
+Keep \(B>0\) from \(a=A/B\), put \(M_f=BM_b\), and retain the
+factor \(B\) in the enlarged long counts. It fits (D0).
+Here \(M_b>x^{.74},\ M_bV>x^{.99},\ QRS<x^{.55}\), with the
+more detailed comparisons proved in Section~\ref{powers}.
+We write \(J=J_d\) in divisor exponents.
+\subsection{The first square}
+
+Fix a unit class \(v_F\) for \(n\) modulo \(F\). Replace the long variable \(m'\) by \(m=Bm'\), retaining \(B\mid m,\ m/B\equiv\bar v_F(F)\) in its coefficient. On \(U_i=q_i r_i,\ A'_i=sU_i\) use \(c_i=A\bmod sr_i,\ B b_i\bmod q_i\), with \(b_i\) the original root. Write
+\[
+ D_i=1_{mn_i\equiv c_i\bmod A'_i}-1_{(mn_i,A'_i)=1}/\varphi(A'_i).
+\]
+Keep \(q_i,r_i\) squarefree, mutually coprime within each column, coprime to \(Fp_0\) and \(s\). Cauchy on \(m\),\(s\) takes out the long and \(s\) weights with squared prefactor \(\le M_b S L_0\), by ordinary divisor means. Enlarge \(s\) to all of its dyadic interval coprime to \(Fp_0\) and majorize \(m\) by \(f(m)=\phi(m/M_f)\) as in Section~\ref{completion}. In
+\(\sum_s\sum_m f(m)|\sum_{q,b,r,n}\gamma(q,b)f_i(r)\beta_n D|^2\)
+the symbol \(f_i\) denotes the \(r\) coefficient with interval twist, and \(\beta\) is restricted to \(v_F\). The two labels and moduli are independent copies. The square expands as actual, minus twice the real part of mixed, plus comparison. All terms retain \((n_i,A'_i)=1\). Let \(g=(U_1,U_2), A_*=[A'_1,A'_2]=sU_1U_2/g\). The desired common density multiplying \(\widehat f(0)\) is
+\[
+ \frac{\varphi(A_*)}{A_*\varphi(A'_1)\varphi(A'_2)}
+ =\frac1{A_*\varphi(sg)}\le\frac{\mathrm d(sg)}{s^2 U_1U_2}.             \tag{T1}
+\]
+This follows on prime powers, also for nonsquarefree \(s\). All comparisons below are inside the first square, measured relative to \(R_*\). Write \(E_0=e^{v^{.001}}\) for the total mean allowance, absorbing \(e\).\(g\). \(10^6 B(2+v)^{100}\) and all fixed powers of \(L_0\) used here. It is never used to pay for a power of \(Y_d\).
+
+\subsection{Comparison and mixed terms}
+
+For the comparison square count \((m,A_*)=1\) by Möbius inversion. Bounded variation gives a rounding cost \(\le10\mathrm d(A_*)\) per term before dividing by the two totients. Summing by reciprocal divisor means gives total relative cost \(\le E_0/M_b\).
+
+For the mixed term \(m\) is already in the actual unit class modulo \(A'_1\). Expand \((m,U_2)=1\) by divisors \(u\). At fixed \(m\),\(s\) and \(u\mid m\), summing over the second \(r\),\(q\) and all labels with \(u\mid U_2\) costs at most
+\[
+ L_0\,\mathrm d(s)\mathrm d(u)^{2J+2\kg+20}/(s u)
+\]
+with the reciprocal totient included. To see this assign every prime of squarefree \(u\) to \(q_2\) or \(r_2\), use submultiplicativity and sum the remaining reciprocal weights. Summing \(u>Y_d\) gains \(1/Y_d\), with an extra \(\mathrm d(m)^{2J+2\kg+21}\). The second short coefficient sum costs \(V L_0\). Use the one-column base mean for the first, with this extra \(m\) weight by ordinary Hölder or by the same final ordinary sum in (D3). Its order is \(<10^{19}\), within the \(10^{37}k^2\) allowance on \(m\). This yields \(\le E_0/Y_d\) in relative cost.
+
+For \(u\le Y_d\) coprime to \(A'_1\) the joint class has modulus \(uA'_1<x^{.56}\). Otherwise the term vanishes. Since \(M_f>x^{.74}\), Poisson with 100 derivatives leaves \(<x^{-16}\) per term (constants below \(e^{10^5}\)), and fewer than \(x^{10}\) weighted terms occur by (D2). The completed zero density is
+\[
+ \frac{1}{A'_1\varphi(A'_2)}
+ \sum_{\substack{u\mid U_2\\ (u,A'_1)=1}}\frac{\mu(u)}u
+ =\frac{1}{A_*\varphi(sg)} .
+\]
+Completing \(u\) costs \(\le E_0 Y_d^{-1/2}\) by another reciprocal factor \(1/u\), since \(\sum_{u>Y_d}\mathrm d(u)^{4h_0+4}/u^2\le3^{2^{4h_0+4}}Y_d^{-1/2}\).
+
+\subsection{The actual square and the common mean}
+
+For weighted exceptional sets use the two-column squared mean of Section~\ref{dispersion}. The unweighted base is \(s\sim S,\ m\asymp M_f,\ n_i\in[V,2V],\ mn_i\equiv A\bmod s\). Its size is at most \(100 B R_*\), using \(V/s\ge K/2\gg1\). Remove the following sets.
+
+\par\noindent The diagonal \(n_1=n_2\) has size \(\le100 B R_*/K\).
+\par\noindent At a common prime \(p\mid n_1,n_2\), \(p>w_0\) by roughness, \(p\nmid s\). At fixed \(s\) and \(n_1\) take at most \(10 M_f/s\) \(m\) and \(2V/(sp)+1\) second variables. Summing over \(p\mid n_1\) gives size \(\le10^4 B R_*(2+v)(w_0^{-1}+K^{-1})\).
+\par\noindent Discard records with some \((q_1,q_2),(q_1,r_2),(r_1,q_2),(r_1,r_2)>Y_d\), meaning at least one of the four exceeds \(Y_d\). For a common squarefree divisor \(e>Y_d\) of the indicated pair, fix its two root classes (at most \((k+1)^{2\omega(e)}\) choices) and \(s,n_1\). Both \(m\) and \(n_2\) lie in single classes modulo \(se\). In the last intersection \(se\mid n_1-n_2\) and this difference is nonzero. Otherwise \(e\le2Q\). Thus \(se<M_f\) and the count is at most \(10M_f/(se)\cdot(2V/(se)+1)\). Sum \(s\) and \(n_1\), then \(e\), using \((k+1)^{2\omega(e)}\le\mathrm d_{(k+1)^2}(e)\). The union is bounded by
+\[
+ 10^5 B R_*\left(Y_d^{-1/2}3^{(k+1)^2}+K^{-1}(2+v)^{(k+1)^2}\right).
+\]
+These are union bounds on base tuples admitting at least one discarded record. All weight multiplicities are included when applying Cauchy.
+\par\noindent Discard \(\omega(q_i),\omega(r_i)>v^{1/3}\), at relative cost \(\le E_0 e^{-v^{1/3}}\) by inserting \(\mathrm d(\cdot)^2\) and using the base mean.
+The remaining actual classes are compatible precisely at \(n_2/n_1\equiv c_2/c_1\bmod gs\), in which case the zero frequency is \(\widehat f(0)/A_*\). Now \(g\le Y_d^4\). Restore the diagonal and common short primes \emph{only in this zero frequency}.
+
+The zero term is \(\widehat f(0)g/(sU_1U_2)\), with \(g\le Y_d^4\) and \(|\widehat f(0)|\le5B M_b\). Dropping the ratio restriction at \(g\) in absolute value still leaves agreement modulo \(s\). Keep own-column units to count the shared prime event. For the diagonal \(\mu\le4V=4(V^2/S)K^{-1}\). For a shared prime \(p\mid n_1,n_2\) we have \(p>w_0,\ (p,s)=1\). At fixed \(s\) and \(n_1\) sum over at most \(2(2+v)\) prime divisors of \(n_1\), with at most \(2V/(sp)+1\) second coordinates. This gives
+\[
+ \mu(\mathrm{shared})\le 32(V^2/S)(2+v)(w_0^{-1}+K^{-1}).
+\]
+For either event the reciprocal modulus sums over \(q\) and \(r\), with both labels, are bounded by \(L_0\) by ordinary reciprocal divisor sums. Indeed on each column the weight in the numerator is bounded by \(\mathrm d(q)^{\kg+2}\mathrm d(r)^J\), \(J=10^{18}+8\). Apply (W1), then divide by \(R_*=M_b V^2/S\). The two relative errors together are at most
+\[
+  100B L_0^2(2+v) Y_d^4(w_0^{-1}+K^{-1})^{1/2}
+  \le E_0 Y_d^4(w_0^{-1}+K^{-1})^{1/2}.
+\]
+This is \(<e^{-v^{1/16}}\). Restoration in this argument concerns only the zero term. The actual coefficients in the subsequent ratio mean retain their own-column units.
+
+For fixed \(q_i,r_i,b_i\) and \(g\) the ratio is 1 modulo \(s\), prescribed modulo \(g\) independently of \(s\), and 1 modulo \(F\). Keep the \(v_F\) class on \(n_1\), so it is then automatic on \(n_2\). Set \(h=Fgs,\ H=2FgS\le V e^{-3\sqrt v}\). Drop the second
+\(F\)-class restriction under that ratio, keeping its units.
+Use (M3) with \(\alpha\) the first short coefficient including the
+fixed class and its units and \(\beta'\) the conjugate second coefficient
+with \(D=U_2\le x\). The first sequence is fixed throughout this sum.
+The map \(s\mapsto Fgs\) is injective, with \(Fgs\) coprime to \(p_0\).
+The weight \(\widehat f(0)g/(sU_1U_2)\) is bounded by
+\(5M_f Y_d^4/(S U_1U_2)\). After reciprocal summation over the fixed
+data, the relative error is \(\le E_0Y_d^4 e^{-Z/2}\).
+Both labels have been included.
+
+The new mean contains \(1/\varphi(Fgs)\). Replace the second sum over
+units divided by \(\varphi(F)\) by its sum in class \(v_F\).
+Expand with all characters modulo \(F\), retaining the unit conditions
+by \(D=U_2 Fgs\le x^3\). The nonprincipal characters induce to primitive
+conductors dividing \(F\le e^Z\), coprime to \(p_0\). Thus (M2) and
+\(1/\varphi(gs)\le \mathrm d(gs)/(gs)\) give a total relative error
+\(\le E_0e^{-Y/3}\). Both errors are \(<e^{-v^{1/16}}\).
+This restores exactly (T1) with both original fixed classes.
+Finally restore the discarded modulus weights in (T1). Large \(\omega\) gains \(e^{-v^{1/3}}\) as before. For \(e>Y_d\) dividing both columns the reciprocal sums gain two factors \(1/e\), leaving \(\le E_0Y_d^{-1/2}\). Here use \(\mathrm d(sg)\le\mathrm d(s)\mathrm d(U_1)\). No \(Y_d^4\) multiplies this latter tail.
+
+Thus the zero terms cancel exactly with the signs \(1,-2,1\) after restoring the common density. The total of all costs up to this point is below \(e^{-v^{1/16}/16}\), using \(K\ge x^\tau\), \(v^{.001}\ll v^{1/16}\), and Cauchy on the first three discarded sets, which turns \(Y_d^{-1/2}\) into \(Y_d^{-1/4}\).
+
+\subsection{The five phases and coprimality}
+
+Keep the un-restored actual off-diagonal records in the nonzero frequencies. Fix \(\Delta=g\), its allocation between each \(q\) and \(r\), the two short unit residues modulo \(\Delta\), and the labels there. Strip out \(\Delta\) in each column. Write \(q_i,r_i\) for the remaining four pairwise coprime moduli and \(b_i\) for the \emph{rescaled} labels \(B b_i\bmod q_i\). Put
+\[
+ t=(n_1-n_2)/s\ne0,\quad J_q=q_1q_2,\quad
+ C_0=\Delta q_1q_2r_1r_2,\quad L_0'=q_1q_2r_1r_2s.
+\]
+Here \(t\) is a signed difference quotient. Let \(m_0\) be the fixed compatible residue modulo \(\Delta\). For the simultaneous residue \(m_*\) modulo \(C_0s\), use
+\[
+ \frac{m_*}{C_0s}\equiv
+ \frac{A}{C_0s n_1}
+ +At\frac{\overline{\Delta q_1 r_1 n_2}}{q_2 r_2 n_1}
+ +(b_1-A)\frac{\overline{\Delta q_2r_1r_2s n_1}}{q_1}
+ +(b_2-A)\frac{\overline{\Delta q_1r_1r_2s n_2}}{q_2}
+ +(m_0-A\bar n_1)\frac{\overline{L_0'}}{\Delta}\pmod1.                    \tag{T2}
+\]
+For the first two terms put \(D_1=\Delta q_1 r_1,\ D_2=q_2 r_2\), and choose \(D_1n_2u-D_2 n_1w=1\). This is possible by the own-column units, \((n_1,n_2)=1\), and \((D_1,D_2)=1\). Then \(m^\circ=A(D_1u-D_2w)\) satisfies \(m^\circ n_1-A=At sD_1u,\ m^\circ n_2-A=At s D_2 w\). Add the last three CRT projectors. This proof preserves divisibility by \emph{products} \(r_i s\) even at shared primes. The \(s\)-units follow from \(s\mid n_1-n_2\) and \((n_1,n_2)=1\).
+
+For a newly included nonzero Poisson sum use inversion before summing
+absolute frequency weights. Its modulus is bounded by its positive
+actual count plus its zero term. Retain \((s,\Delta J_q Fp_0)=1\).
+First drop \(s\) restrictions against primes \(p>Z_0\) of one residual \(r\) column. The modulus \(sU_1U_2/g\) of the compatible product extension and thus the same zero-frequency upper bound still apply. Indeed \(s\) remains coprime to \(\Delta J_q\), and the two residual \(r\)'s are coprime. If \(p\mid s,r_1\) only the first product contains an extra factor \(p\), and the congruence for the second is already enforced modulo \(s\). The number of multiples of \(p\) in the \(s\) interval is at most \(3S/p\) when \(p\le2S\), zero otherwise. Since each \(s\) supports at most \(6V^2/s\) pairs,
+\[
+    \mu(p\mid s)\le18V^2/(Sp).
+\]
+By (W1) this saves \(p^{-1/2}\). The \(r\)-column reciprocal sum saves \(1/p\) as well, since
+\[
+ \sum_{p\mid r,\ r\le x}\mathrm d(r)^J/r
+       \le 2^J p^{-1}(1+v)^{2^J}.
+\]
+Here take \(r\) to be the original \(r\) before stripping the common factors. The shared \(p\) is outside \(\Delta\), so divisibility by \(p\) of the residual \(r\) implies divisibility of this original \(r\). Absolute summation may rejoin the two original \(q\),\(r\) pairs, which determine all their allocations. No count for independent choices of \(\Delta\) is incurred. Summing both columns, with \(2^J\) included in the mean allowance, and using \(\sum_{n>Z_0}n^{-3/2}\le 2/\sqrt{Z_0-1}\), gives relative zero cost
+\(E_0Y_d^4/\sqrt{Z_0-1}<e^{-v^{1/16}}\).
+
+The corresponding positive actual term keeps \(m\). For fixed \(s\) divisible by \(p\) and \(n_1\), \(m\) is specified modulo \(ps\) because \(ps\mid mn_1-A,\ (A,p)=1\). The second short variable is in one class modulo \(s\). The bounds \(ps\le4S^2<M_f,\ V/s\ge K/2\) give a base count \(\le10^4B R_*/p^2\) after summing \(s\). For the union of all such events use \(\sum_{n>Z_0}n^{-2}\le1/(Z_0-1)\), then Cauchy with the squared multiplicity bound on actual \(m\) tuples of Section~\ref{dispersion}. That bound still applies because \(r_i s\mid mn_i-A\) holds as a product. The resulting \(E_0/\sqrt{Z_0-1}\) cost also fits the previous allowance. This completes the estimates on the short pair.
+
+Remove the remaining \(s\)-restrictions against \(Fp_0\) and the small
+primes of \(r_i\) by \(M\)\"obius inversion with
+\(\ell=\ell_0\ell_1\ell_2,\ \ell_0\mid\rad(Fp_0)\) and
+\(\ell_i\mid r_i\) supported at primes \(\le Z_0\) for \(i=1,2\).
+Keep \((s,\Delta J_q)=1\). Write \(r_i=\ell_i r'_i\). Then
+\[
+ \log\ell\le\log F+4Z+2v^{11/24}\le3v^{11/24}.
+\]
+At new \(s\)-primes of \(F\) we continue (T2) algebraically. In particular
+the displayed inverses exist, although the newly added \(m\)-classes
+need not be units. The same reasoning applies to \(p_0\).
+The condition \(\ell_0\mid s\) is part of
+\(n_2\equiv n_1\bmod |t|\ell\), with no additional residue of \(h\)
+or \(n\) at \(p_0\).
+Frequencies may be truncated at \(H_c=a_x^3 Q^2R^2S/M_b\) as in Type I, since \(C_0s\le32Q^2R^2 S\). Pad by zeros up to \(H_*=\max(H_c,Q^2)\). Removing the first real fraction in (T2) costs at most \(R_* x^{-1/3}\). Indeed the phase error with the frequency included is at most \(b_x^5 a_x^3/(M_b V)\), the absolute normalized Poisson weights sum to at most \(b_x^{10}a_x^3\) per configuration, and there are \(\le b_x^{20} Q^2R^2 S V^2\) weighted configurations. The relative length factor is \((QRS)^2/(M_b^2 V)<x^{1.10-.74-.99}\).
+
+\subsection{Which variables remain after the second square}
+
+At fixed small data and on a signed block \(T_0\le |t|\le2T_0\), fix
+\[
+ n_2\equiv u_0\bmod |t|\ell\Delta J_q,\quad
+ h\equiv v_0\bmod\Delta J_q,\qquad u_0\equiv n_1\bmod |t|\ell .
+\]
+The quotient \((n_1-u_0)/t\) fixes \(s\bmod\Delta J_q\), even if \(t\) is not a unit. Thus all three CRT corrections multiplied by \(h\), plus the remaining coprimality of \(s\) with \(\Delta J_q\), are outer coefficients. For \(j'=n_1-n_2\), Fourier inversion gives
+\[
+ \frac{\widehat f(h/(C_0s))}{C_0s}
+ =\int_0^{5M_f/(C_- S)} e(-hz)
+    \int_{\mathbb R}\frac{|t|}{C_0}\widehat f(tw/C_0)e(j'zw)\,dw\,dz,
+\]
+where \(C_-,C_+\) are the extremes of \(C_0\), \(C_+/C_-\le16\) at fixed \(\Delta\). The inner integral gives \(f(C_0sz)\) for either sign. Two integrations by parts give a common envelope
+\(10^7(16(10^{20}+1))^2 M_f T_0 C_-^{-1}(1+M_f T_0|w|/C_+)^{-2}\)
+of mass \(< b_x\). The interval \(j'\in t I_s\) is imposed by the geometric kernel on the circle with integral \(\le2+2\log(16V)\), since \(|t|\le2K\). Normalize the two densities by their envelopes, using them on the outer weights. The \(z\) length gives \(M_b/(Q^2 R^2 S)\) up to \(5B\Delta\).
+
+For fixed Fourier parameters \(z,w,\omega\) the only inner coefficient is
+\[
+ \eta(h,n)=\overline{\beta_n}\,1_{n\equiv\delta_2(\Delta)}
+ 1_{0<|h|\le H_c}e(-n(zw+\omega)-hz).
+\]
+Here \(\beta\) includes the \(F\) class, \(\delta_2\) is fixed. The inner inverse phase is \(e(At h\,\overline{\Delta q_1\ell_1 d' n}/(q_2\ell_2 c))\) with
+\(d'=r'_1,\ c=r'_2 n_1\). Its unit condition is exactly \((\Delta q_1\ell_1 d' n,q_2\ell_2 c)=1\). In particular the part depending on \(n\) is \((n,q_2r_2 n_1)=1\), which includes the retained coprime short pair. Neither root label, \(n_1\) itself, nor a hidden \(s\) test is present in \(\eta\). All choices of the two labels at the same record can be summed into the outer coefficient, bounded pointwise using (D2).
+
+For each \((t,q_1,q_2)\) the outer records \((r'_1,r'_2,n_1)\) each allow exactly \((\Delta J_q)^2\) class pairs before further restrictions. This is the number of lifts from modulus \(|t|\ell\) to \(|t|\ell\Delta J_q\), times the \(h\) classes. Cauchy on the \emph{compatible} records first, then extend to all \(u_0,v_0\) in the nonnegative sum of squares. The map \((r'_1,r'_2,n_1)\mapsto(d',c)\) has fibers bounded by \(\mathrm d(c)\). Now enlarge \(d',c\) to smooth ranges of lengths \(R/(\ell_1\delta_{r1}), RV/(\ell_2\delta_{r2})\), where \(\delta_{ri}\) was stripped from the original \(r\). The first factor counted at most \(b_x^{10} Q^6 R^2 V K\) records including classes. With the Fourier normalization squared and \(M_bV\le x\), the retained nonzero sum \(R_1\) satisfies
+\[
+ |R_1|^2\le b_x^{200}\frac{Q^2 K M_b x}{R^2 S^2}\,\mathcal N,          \tag{T3}
+\]
+where \(\mathcal N\) denotes the unrestricted sum of inner squares with these smooth ranges (or its supremum at fixed small and Fourier data). For clarity, on top of the record count one can charge \(b_x^{20}\) for the two labels and all six coefficient factors, \(b_x^{10}\) for the Fourier and interval costs, \(b_x^{10}\) for small-data sums and signs, all \emph{before} squaring, then \(b_x\) for the fibers. The small data count is \(<b_x\) by (D2) since \(\Delta\le Y_d^4,\ell\le e^{3v^{11/24}}\) and at fixed \(\Delta,\ell\) there are at most \((8k^2)^{\omega(\Delta\ell)}\Delta^2\) allocations, labels and unit pairs. Indeed \(8k^2\le 2^k\), while \(3v^{11/24}<v^{7/12}\). The \(Q^4\) class cost in the square is unchanged.
+
+For clarity, the two auxiliary moduli cost \(Q^2\), the compatible
+lifts and frequency classes cost \(Q^2\) each, and the squared Fourier
+normalization supplies \(Q^{-4}\). The lift count is the index of a kernel
+of reduction and holds even for \((t,\Delta J_q)>1\).
+The two labels are summed into the outer weight before Cauchy. Thus the
+net cost in (T3) is \(Q^2\), apart from the explicitly budgeted factors.
+\subsection{Opening, energy and spectrum}
+
+Each pair in the opened square recovers its classes \emph{once}, with
+\(n\equiv n'\bmod |t|\ell\Delta J_q,\ h\equiv h'\bmod\Delta J_q\).
+The determinant-zero count at fixed outer data is \(\le 8 V H_*(1+\log(2x))\) up to an absolute factor 2, by summing primitive pairs by their maximum as in Type I. The contribution to \(\mathcal N\) is \(\le b_x^{40}K Q^2 R^2 V^2 H_*\), counting \(c\) and \(d\)' and the three outer indices. For the nonzero difference the complete sum has data
+\[
+ (u,v',w',c,d')=(\Delta q_1\ell_1 nn',\ q_2\ell_2,\ At(hn'-h'n),\
+      r'_2n_1,\ r'_1)
+\]
+in the order of Section~\ref{completion}. This follows by subtracting the two inverses. The complete-sum coefficient after enlargement depends only on the first three variables and their representations. It is independent of the smooth \(c\) and \(d\)' variables.
+
+At fixed \((u,v',w')\), the factorization \(q_1nn'\), \(q_2\), and signed \(t\mid w'\) costs at most \(2\mathrm d(u)^2\mathrm d(|w'|)\) by Cauchy. For the energy at fixed \(q_1,q_2,t,n,n'\), two representations have \((h_1-h_3)n'=(h_2-h_4)n\). With both differences zero the count at fixed \(q_1,q_2,t\), summed over \(n,n'\), is at most
+\(100(V^2/(|t|J_q)+V)(H_*^2/J_q+H_*)\).
+Otherwise at most \(8H_*(n,n')/V\) further pairs are possible after \(h_1,h_2\). Retain \(h\) agreement and use \(H_*\ge Q^2\), then discard \(n\) agreement and use \(\sum_{n,n'\le2V}(n,n')\le4V^2(1+\log(2V))\). Sum \(1\le|t|\le2K\) and the two \(q\) ranges. Since \(Q^2/\Delta^2\le J_q\le4Q^2\), the squared norm is bounded by
+\[
+ b_x^{60}(Q^{-2}V^2H_*^2+KVH_*^3+V^2H_*+KVH_*^2Q^2)
+ \le4 b_x^{60} Q^{-2}V^2H_*^2 .                                      \tag{T4}
+\]
+The last comparison uses \(Q^2H_*\le S\) for the second term, \(H_*\ge Q^2\) for the third, and \(Q^4\le S\) for the last. Logs, \(\Delta^4\), the two inner coefficients and their repetitions, plus factorizations, fit the indicated allowance by (D2).
+
+Ideal lengths are \((QV^2,Q,KVH_*,RV,R)\), hence \(L=Q^2V^2,\ P_0=QV\). In particular \(T'/L\) is \(H_* /(Q^2 S)\) before small factors. Fixed-level completion applies since \(R/\sqrt Q>x^{.24}\) ideally, and the retained \(P,T\le a_x^5 L\). Its zero term \(R\sqrt{QV^2 K V H_*}\) is bounded by \(Q^2 R V^{5/2}\) using \(K H_*\le V/Q^2\). The nonzero cost per unit norm before small losses is \(Q^2 R V^{5/2}(R^2/Q)^{7/64}\). Combining (T3)–(T4) thus gives these two \emph{squared} relative bounds for \(|R_1|/R_*\), at ideal lengths and before costs,
+\[
+ Q^4 K^2 H_*/V,\qquad (Q^3K V^{1/2}H_*/R)(R^2/Q)^{7/64}.
+\]
+Insert separately \(Q^2R^2S/M_b\) and \(Q^2\), with the factor \(a_x^3\) on the former paid in Section~\ref{powers}. This step gives no extra \(Q^{1/2}\) in the unsquared diagonal. On the critical capacity edge including both the low and high corners such a loss would change \(-.0001319999\) to \(+.0003920001\).
+
+The power comparisons there and the phase errors leave total nonzero cost \(<R_*e^{-v^{1/16}/16}\). Combining the zero-frequency estimates and restoring the first Cauchy prefactor gives a box estimate
+\[
+ (2 M_b S L_0 R_* e^{-v^{1/16}/16})^{1/2}
+ \le x e^{-v^{1/16}/40}.
+\]
+Here \(M_b S R_*=(M_b V)^2\le x^2\). This finishes the second box under the specified inputs.

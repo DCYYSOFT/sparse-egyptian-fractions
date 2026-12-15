@@ -1,0 +1,42 @@
+\section{Completion of a smooth rectangle}\label{completion}
+Keep the local notation of Section~\ref{trace}. The ambient \(x\)
+obeys (D0). Our Fourier convention on real variables is
+\(\widehat\phi(\xi)=\int\phi(t)e(-\xi t)\,dt\) except for logarithmic
+variables where the angular convention is stated.
+\subsection{Completion and its zero term}
+
+Let \(u\sim U,v'\sim V',1\le|n|\le 2T'\), and use
+\(\phi(c/C)\phi(d/D')\) on positive \(c\),\(d\) as in \cite{Peng}. The cutoff equals one on \([1,4]\), vanishes outside \([1/2,5]\), and its derivatives of order \(j\le10^{20}\) are bounded by \((16(10^{20}+1))^j\) by the uniform-density construction. For example convolve the
+indicator of \([3/4,9/2]\) with \(10^{20}+2\) uniform probability
+densities on \([-1/(4(10^{20}+2)),1/(4(10^{20}+2))]\).
+Differentiating distinct factors costs at most \(4(10^{20}+2)\) each. Let \(B_{uv'n}\) be arbitrary, independent of \(c\),\(d\). Sum \(B_{uv'n}e(n\overline{ud}/(v'c))\) with this weight and \((ud,v'c)=1\). The working lengths are at most \(x^3\), \(U,V',T',C,D'\ge1\) after harmless choices of block endpoints. Poisson in \(d\), retaining only \((u,v'c)=1\), yields
+\[
+ \phi(c/C)\frac{D'}{v'c}\sum_h\widehat\phi(hD'/(v'c))S(h,n\bar u;v'c).
+\]
+The zero term is bounded by \(10^5D'\sqrt{UT'}(1+\log(2V'))^2(1+\log(2T'))^2\|B\|_2\). Use \(|S(0,n\bar u;v'c)|\le(n,v')(n,c)\), \(\sum_{C/2\le c\le5C}(n,c)/c\le10\mathrm d(|n|)\), and Cauchy. In the squared sum expand \((n,v')^2\le\sum_{r\mid(n,v')}r^2\), count \(\le2V'/r\) multiples in \(v'\), and bound the \(n\) sum for each \(r\) by \(4(T'/r)\mathrm d(r)^2(1+\log(2T'))^3\). Then \(\sum_{r\le2V'}\mathrm d(r)^2\le2V'(1+\log(2V'))^3\) cancels the denominator \(V'^2\). This proof keeps the corrected Ramanujan contribution. The tail beyond \(10x^{3\cdot10^{-18}}\max(1,P_0)\), \(P_0=V'C/D'\), costs \(x^{-270}\|B\|_2\). Indeed integrate \(10^{20}\) times, sum the power tail using its first length \(O(x^{6+10^{-16}})\), \(|S|\le v'c\), \(CD'\le x^6\) and the square root of the number of coefficients \(\le10x^{4.5}\). The derivative constant has log \(<10^{25}\), whereas the decay exponent before these losses is 300.
+
+\subsection{Nonzero h and the level-independent first column}
+
+Use \(k'=v'c\), \((u,k')=1\), \(l=uv'\), and the Atkin–Lehner scaling
+\(W=u^{-1/2}\left(\begin{smallmatrix}u&b\\uv'&ud_0\end{smallmatrix}\right)\) with \(ud_0-v'b=1\). Direct multiplication shows \(W^{-1}\Gamma_0(l)W=\Gamma_0(l)\) (also \(W^2\in\Gamma_0(l)\)). In \(\Gamma_0(l)W\) the matrices with positive bottom left entry \(k'\sqrt u\) are \(u^{-1/2}\left(\begin{smallmatrix}uA&B'\\uk'&uD_0\end{smallmatrix}\right)\) with \(uAD_0-B'k'=1\), as can be checked by multiplying on the right by \(W^{-1}\). Modulo translations \(D_0\) runs over units modulo \(k'\), \(A\equiv\bar u\,\overline{D_0}\). Thus the cusp sum is \(S(h\bar u,n;k')=S(h,n\bar u;k')\) under this scaling. For \(u=1\) take \(b=0,d_0=1\). In all cases \(W^2\in\Gamma_0(l)\)
+upgrades the inclusion to equality and the second cusp has width one. A horizontal translation of the second scaling changes only the second column. Simultaneously negate both indices if necessary to take \(h>0\).
+
+Let \(h\sim P,\ |n|\sim T,\ L=UV'\), \(Y=CV'\sqrt U/\sqrt{PT}\ge10^7\). Use \(z=\log(h/P), z'=\log(|n|/T)\) and trace variable \(y=4\pi\sqrt{|hn|}/(v'c\sqrt u)\). Fourier-invert in \(z,z'\) the test
+\[
+ w(z)w(z')\phi(b_*)\widehat\phi(\pm D'Pe^z/(v'Cb_*)),\qquad
+ b_*=\frac{4\pi e^{(z+z')/2}}{(v'/V')\sqrt{u/U}\,Y y}.
+\]
+Its support has \(e^{-10}\le Yy\le e^{10}, y\le.01\). The transformed \(\mathcal D\) is at most
+\(e^{10^6}\min(1,(P_0/P)^2)/((1+s^2)(1+t^2))\) at angular frequencies \(s\),\(t\). Indeed apply \(1-\partial^2\) in each log variable and at most six log derivatives in \(y\). There are at most ten derivatives. On the support \(1/2\le b_*\le5\) and the Fourier argument has size between \(P/(20P_0)\) and \(12P/P_0\). Each \(\xi^j\widehat{w_1^j\phi(w_1)}(\xi)\) for \(j\le10\) requires at most 12 integrations by parts. All derivative constants here fit \(10^{1000}(16(10^{20}+1))^{24}\), well below the allowance. The weight \(w\) equals one on the desired blocks, so the new first vector is simply \((h/P)^{is}\) there, independent of level.
+
+For each frequency use (S2), (S1) and the regular estimates. The two columns have squared coefficient norms \(\le2P\) and \(\|B_{uv',\cdot}\|^2\). The prefactor in front of the trace is \(D'\sqrt u\). At the fixed level give the two exceptional columns weights \(\max(1,L/P)^{r_f},\max(1,L/T)^{r_f}\). The residual multiplier is at most \(\max(1,Y^2PT/L^2)^{r_0}=\max(1,C^2/U)^{r_0}\). For \(P\le L^{375/512}\) one can instead assign \(Y_1^{r_f}=(L^{2-\alpha}/P)^{r_f}\) to the first. The first squared sum over levels, factorizations and exceptional forms is bounded by
+\[
+ \max_{L\le l\le4L}\mathrm d(l)\cdot3e^{4\cdot10^6}(1+\log(4L))^2 L(2P)
+\]
+by (S4) on \(L\) and \(2L\), enlarging the weight at the latter. The second costs \(10^8(1+T/L)\|B\|^2\) by (S1), with no multiplicity penalty. This gives the residual \(\max(1,Y^2PT/L^{3-\alpha})^{r_0}\). Integrating the envelopes, and including both signs, a block is bounded by
+\[
+ e^{10^7}(1+\log(2Y))(1+\log(4L))D'U\sqrt{V'P}\|B\|_2
+ \sqrt{(1+P/L)(1+T/L)}\min(1,(P_0/P)^2)\,G ,
+\]
+where \(G=\max(1,C^2/U)^{r_0}\) always, or
+\(G=\sqrt{\max_{L\le l\le4L}\mathrm d(l)}\max(1,C^2V'/L^{2-\alpha})^{r_0}\) in the averaged range. The dyadic real sum in (S2) and two Fourier integrals cost less than \(10^{12}e^{10^6+301+600000}\) before (S4). No logarithmic loss in this argument depends on the label choices. Finally \(\sqrt P\min(1,(P_0/P)^2)\le\sqrt{P_0}\) even if \(P_0<1\). The two applications check all length restrictions separately.

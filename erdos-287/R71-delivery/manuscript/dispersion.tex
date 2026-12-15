@@ -1,0 +1,139 @@
+\section{The signed estimate and Type I}\label{dispersion}
+Return to the notation of Sections~\ref{geometry}--\ref{means}.
+We prove the following estimate on those endpoints. For the dispersion method with factorable weights see \cite{BFI}.
+Its structure
+follows \cite[Theorem 5.1]{Peng}. The proof through Section~\ref{powers}
+uses the modified parameters and the restriction at \(p_0\).
+
+\begin{proposition}\label{signed}
+For distinct marked indices \(j,l\) put \(a=1-A_j/A_l\). For squarefree \(q\) prime to \(Fp_0\) take all CRT classes \(b_q\) choosing one of \(1-A_j/A_i,\ i\ne j,l\), at each prime of \(q\). At \(q=1\) use the sole class. For any \(q\) interval in \([Q,2Q)\cap[1,x^{2\delta}]\), \(1\le Q=x^\theta\le x^{2\delta}\), use arbitrary coefficients \(|\gamma(q,b_q)|\le\mathrm d(q)^2\) independent of \(t\). On squarefree \(t\le x^b\) assume the weight \(\lambda_t\), independent of \(q\) and its label, can for \emph{every} \(R_0S_0=x^b,\ R_0,S_0\ge1\) be written as a finite linear combination of convolutions supported in the two capacities, factors bounded by \(\mathrm d^{J_d}\), sum of absolute combination coefficients at most one. Write \(\psi(x;F,q,t)\) for the von Mangoldt sum on the simultaneous classes \(1(F), b_q(q), a(t)\). The needed estimate is
+\[
+ \left|\sum_{q,b_q}\sum_{\substack{t\le x^b\ {\rm squarefree}\\ (t,qFp_0)=1}}
+ \gamma(q,b_q)\lambda_t
+ \left(\psi(x;F,q,t)-\frac{x}{\varphi(F)\varphi(qt)}\right)\right|
+                  \le x e^{-v^{.01}/4}.                              \tag{D1}
+\]
+\end{proposition}
+Here the factors for a split are supported on the positive integers at
+most \(R_0\) and \(S_0\), respectively. The decomposition need agree
+only at squarefree \(t\), and may depend on the split. Write
+\(a=A/B,\ B>0,\ (A,B)=1\). All the classes are units. Away from \(F\),
+the alternative roots are pairwise distinct and different from \(a\).
+The left side takes the absolute value after summation.
+\subsection{Budgets used in the two proofs}
+
+Use \(a_x=x^{10^{-18}},\ b_x=x^{10^{-23}}\), \(E_0=\exp(v^{.001})\). We record enough detail to distinguish a divisor mean from a pointwise loss. For any fixed product of at most \(10^6\) of the mean estimates below the combined extra factor fits \(E_0\). In verifying this assertion one can take \(L_0=(100Fk(2+v))^{2^{P/2}}\) per estimate. By (D0), \(L_0^{10^6}<E_0\). For pointwise estimates
+\[
+ F^{100}(2+v)^{1000}e^{1000v^{7/12}}
+  \max_{n\le x^{10k}}\mathrm d(n)^k < b_x .                             \tag{D2}
+\]
+Indeed split primes at \(2^{1/z}\), \(z=10^{-25}/k^2\), bounding \(\mathrm d(n)^k\) by \(n^{kz}(1-2^{-z})^{-k2^{1/z}}\). The first part costs \(x^{10^{-24}}\) and the log of the constant is below \(2^{2\cdot10^{25}k^2}<v^{.001}\). All dyadic costs, signs and counts of roots \((k-2)^{\omega(q)}\le\mathrm d(q)^{\kg}\) fit this rule separately. We use powers of \(b_x\) \emph{only} against power savings.
+
+Here are useful mean estimates, in the form needed for both types. For \(I\subset[1,X']\) of length \(Y'\) and \(Y'/q\ge (X')^\eta,\ 0<\eta\le1\), set \(b'=\lceil4/\eta\rceil+1\). For integers \(j'\ge1\),
+\[
+ \sum_{\substack{n\in I\\ n\equiv c\bmod q}}\mathrm d(n)^{j'}
+ \le 2^{1+4j'/\eta}(Y'/q)\mathrm d(q)^{b'j'+1}
+                 (1+\log X')^{2^{b'j'}}.                              \tag{D3}
+\]
+Indeed remove at most \(4/\eta\) prime factors above \((X')^{\eta/4}\). Greedy packing leaves at most \(b'\) groups of product \(\le(X')^{\eta/2}\), since each closed one exceeds \((X')^{\eta/4}\). Keep the group of largest divisor weight with product \(d\), allowing \(d\)=1. Count by \(2Y'(d,q)/(dq)\), since the expected length is at least one. Group \(d\) by \((d,q)\), use submultiplicativity, then sum \(\mathrm d(t)^h/t\) using \(\mathrm d(t)^h\le\mathrm d_{2^h}(t)\). This proves the displayed formula. For any \(L\ge1\) we also use the immediate ordinary and reciprocal sums up to \(L\) with bounds \(L(1+\log L)^{2^h}\) and \((1+\log L)^{2^h}\), and \(\sum \mathrm d(t)^h/t^{3/2}\le3^{2^h}\).
+
+The following consequences are needed. Fixed factors of \(F\) in the lengths are included in \(L_0\).
+
+\par\smallskip\noindent\textbf{1.} On integers \(1\le h\le 4x\), all actual \(q\) and \(t\) choices divide respectively \(\prod_{i\ne j,l}(A_i h+A_j-A_i)\) and \(Bh-A\). These linear factors are positive, as their roots are \(<1\). For each \(q\) the actual root is unique. Count the ordered divisors \(r,s\) and any extra common or rough divisors by powers of \(\mathrm d\), using \(\mathrm d(n_1\cdots n_k)\le\prod\mathrm d(n_i)\). This includes factorizations into at most eight variables, log coefficients, and up to two powers of the full multiplicity. The sum of the squared total absolute weights is \(\le xL_0\). The same statement for \(h\le H\) with \(x^{.9}\le H\le4x\) has \(HL_0\) in place of \(xL_0\). Use (D3) with \(\eta=\tau/20\), \(X'=x^3\) on each linear progression, then Hölder. For the comparison terms \(\sum_{q,r,s}|\gamma f g|/\varphi(qrs)\), with labels included, use the reciprocal estimate and \(n/\varphi(n)\le\mathrm d(n)\). In particular a band of length \(\le20x e^{-v^{.01}}\) costs at most \(20x L_0 e^{-v^{.01}/2}\) by Cauchy, before pooling finite constants. We include this prefactor at the end.
+\par\smallskip\noindent\textbf{2.} In Type II write \(M_b,V\) for the actual long and short lengths, \(R,S\) for the two dyadic lengths of \(r\),\(s\), \(K=V/S,\ R_*=M_b V^2/S\). In \(s\sim S,\ m\asymp BM_b,\ n_i\in[V,2V]\) with \(mn_i\equiv A\bmod s\), the sum of squared total absolute weights on the two-column base region is \(\le R_*L_0\). For one column the bound is \(M_b V L_0\). Here a column counts all actual \(r\) and \(q\) and labels, with coefficient weights, whenever \(rs\mid mn_i-A\) and the auxiliary congruence holds. At fixed \(m\),\(s\) apply (D3) to \(n_i,(mn_i-A)/s,A_j' mn_i+B(A_j-A_j')\), where \(A_j'\) runs over unmarked slopes. The steps are \(s,m,A_j'ms\). All values are positive and \(\le x^3\). The short progression has length parameter \(V/s\ge x^\tau/2\), so \((X')^\eta=x^{3\tau/20}\) is permitted. Additional fixed divisor powers up to
+100 on \(m,s\) are permissible by \(H\)\"older.
+\par\smallskip\noindent\textbf{3.} To verify size in both items, allocate \(100(10^{18}+20+\kg)\) per linear factor before Hölder, including a squared multiplicity, up to two columns of \(k+2\) factors. Root counts, the factorization into \(r\) and \(s\), the extra divisors and coefficients use less than this (the modulus weights contribute at most two powers \(J_d\) per column before squaring). Exponential rewards \(e^{\omega(n)}\le\mathrm d(n)^2\) for discarded tails also fit. Hölder needs \(j'<10^{22}k\). Here \(b'<2\cdot10^{12}\), and after multiplying modulus factors the order remaining on \(m\) or \(s\) is \(<10^{37}k^2\) even if the Hölder roots are ignored. On constants \(\le F^2\) use \(\mathrm d(n)\le n\). The ordinary sums over \(m\) and \(s\) and the product of the constants from (D3) have combined exponent \(<2^{10^{40}k^2}\) on \(100Fk(2+v)\), since \(k>2^{3350000}\). The same budget includes constants \(3^{2^{4h_0+4}},3^{(k+1)^2}\) with \(h_0=2\cdot10^{18}+100+\kg\). This is below \(L_0\), since \(10^{40} k^2<P/10\).
+
+\subsection{The short pair without a long variable}
+For events \(\mathcal A\) on triples with \(s\sim S,\ n_i\in[V,2V],\ n_2\equiv n_1\bmod s\) define
+\[
+ \mu(\mathcal A)=\sum_{s\sim S}\frac{1}{s}
+             \sum_{n_2\equiv n_1\bmod s}1_\mathcal A.
+\]
+For the two short coefficients take the simultaneous majorant
+\[
+ W_s(n_1,n_2)=(2+v)^{16}\mathrm d(s)^{100}
+                         \mathrm d(n_1)^8\mathrm d(n_2)^8 .
+\]
+It dominates the product before residue and prime restrictions, since each coefficient is a convolution of at most eight factors. At fixed \(s\) and \(n_1\) apply (D3) with \(j'=16,\ \eta=\tau/20,\ X'=x^3\) to \(n_2\). Its length condition follows from \(V/s\ge x^\tau/2\ge x^{3\tau/20}\). Here \(b'=\lceil4/\eta\rceil+1=1600000000001\). The first coordinate costs \(2V(1+\log(2V))^{65536}\). The fixed-\(s\) result for \(W_s^2\) is at most
+\[
+ \frac{V^2}{s}\mathrm d(s)^{201+16b'}\,
+      2^{3+64/\eta}(2+v)^{32}(1+3v)^{65536+2^{16b'}} .
+\]
+Summing \(s\) now costs an additional factor \(\le 2S(1+\log(2S))^{2^{201+16b'}}\) for its divisor power. The numerical and log factors together are less than
+\(L_0=(100Fk(2+v))^{2^{P/2}}\). Thus the unweighted sum of \(W_s^2\) is \(\le V^2 L_0\), and the weighted sum is \(\le(V^2/S)L_0\). In particular
+\[
+ \sum_{s\sim S}\frac{1}{s}\sum_{n_2\equiv n_1\bmod s} W_s1_\mathcal A
+       \le \sqrt{(V^2/S)L_0\,\mu(\mathcal A)}.                         \tag{W1}
+\]
+Taking an unrestricted majorant here discards only absolute values. A divisor factor on a fixed \(s\) is never paid by a pointwise power against a stretched exponential.
+
+For comparison the actual count with \(m\) included has two progression conditions at fixed \(m,s\), with lengths \(V/s\) each. Its unweighted second moment still has scale \(M_b B\sum_{s\sim S}(V/s)^2\le2B R_*\) before divisor costs. It uses the two independent short coordinates conditional on an actual \(m\). No extra reciprocal weight is inserted in that count.
+When the \(s\)-sum does not carry \(1/s\), even unit weights give at least
+\(V^2/2\) pairs for integral \(V,S\), by summing \(V^2/s\). In the two
+applications of (W1) the reciprocal comes from the zero frequency or
+from counting the available long progression.
+\subsection{Small moduli, identity and splitting}
+
+Take dyadic \(t\sim x^\xi\). For \(\theta+\xi<1/2-\tau\), \(Fqt\le x^{1/2-d}\), \(d=\tau/2\). Apply (M1) of Section~\ref{means}. For a fixed \(h\) the choices of the squarefree \(q\) and \(t\) with \(h=Fqt\) cost at most \(\mathrm d(h)\). With \(J_d=10^{18}+8\) the trivial split gives \(|\lambda_t|\le\mathrm d(t)^{J_d}\). Roots times their weights cost at most \(\mathrm d(q)^{\kg+2}\). This fits \(h_0\) before using (M1), including an extra split or a block endpoint. The comparison at larger \(h\) uses the progression \(1\bmod F\). By (P2) and induction, since \(F\le e^Z\), its error is at most \(xe^{-Y/2}+2(1+v)^2\). Removing primes dividing \(qt\) costs another \(2(1+v)^2\). The reciprocal sums over \(q\),\(t\) cost at most \(E_0=e^{v^{.001}}\). Relative to \(x\), the resulting total small range and comparison error is bounded by
+\[
+ (2+v)^2e^{-Z/5}+E_0(e^{-Y/2}+4(1+v)^2/x)<e^{-Z/6}.
+\]
+No fixed power \(x^\epsilon\) is charged here.
+In larger blocks subtract the count at \(1\bmod F\), restricted to
+\((h,qt)=1\), divided by \(\varphi(qt)\). The preceding comparison
+pays for the difference between this and the model in (D1).
+Remove \(h\) with least prime factor \(\le w_0=\exp(v^{1/4})\). At von Mangoldt support there are at most \(2w_0 v\) of these and (D2) bounds their multiplicities, so the contribution costs at most \(x^{1/2}\). Write \(Z_{\mu}=\mu_{\le x^{1/4}}\). The fourfold Heath-Brown identity \cite{HB} on \(h\le x\) is
+\[
+ \Lambda=\sum_{j'=1}^4(-1)^{j'-1}\binom4{j'} Z_{\mu}^{*j'}*1^{*(j'-1)}*\log .
+\]
+Indeed \((\mathbf 1_{\{1\}}-Z_{\mu}*1)^{*4}\) vanishes there, and \(1*\Lambda=\log\). Restrict each factor to the remaining rough integers. Discard products \(<x e^{-v^{.02}}\) by the preceding divisor means. Split the factors into intervals of ratio \(1+e^{-v^{.01}}\) starting at 1, intersecting with any Möbius cutoff. Discard boxes meeting either product boundary, using the band estimate once for the union with all factorizations. The product of retained lower endpoints is \(\ge x e^{-2v^{.02}}\).
+
+Normalize the logs of lower endpoints to sum to one. Put
+\(l_0=1/2-\theta-\tau,\ \sigma=.28910+(\xi-l_0)/3\).
+Here \(2/7<\sigma<1/3\). Lemma~\ref{group} selects either one variable of normalized exponent \(m\ge\sigma\) (necessarily 1 or log as a coefficient), or a subset of exponent \(1-3\sigma\le\nu\le1/4\). In the second case \(V\) is its actual lower product, its longest factor parameter is \(\ge V^{1/8}\ge x^{1/128}\). All grouped intervals are inside \([V,2V]\) or \([M_b,2M_b]\). Choose capacities \(S_0=x^{\sigma-3\theta-\tau}\) in I and \(S_0=Vx^{-\tau}\) in II, \(R_0=x^b/S_0\). On each box expand the normalized convolution after this choice, retaining squarefree factors away from \(Fp_0\) and the condition \((r,s)=1\). Separate the \(t\) interval on \(rs\) by the discrete log Fourier interval used in Section~\ref{means} (either endpoint, with product \(\le x^b\)). This costs \(\le40(2+v)\) in total variation. For the actual dyadic lengths \(R\),\(S\) use the ideal logarithms
+\[
+ \xi-s_0\le\rho\le b-s_0,\qquad s'=\xi-\rho,\qquad
+ s_0=\sigma-3\theta-\tau\text{ or }\nu-\tau.
+\]
+Since \(x^\xi/4\le RS\le2x^\xi\), projection of \(\log_x R\) onto this interval changes either length by a factor \(\le 16 e^{2v^{.02}}\le b_x\). In particular the actual \(S\le Vx^{-\tau}\) in II is retained separately. Dyadic subblocks, \(F\) classes, interval kernels and all the original factor intervals count \(\le e^{12v^{.01}}\) in total absolute cost, since at most \([3(2+v)e^{v^{.01}}]^8\) factor boxes are needed, and \(F(2+v)^{20}10^{10}\le E_0\). The \(\ell^1\) normalization permits a different expansion on every box.
+
+In every convolution on \(t=rs\), impose \((r,p_0)=(s,p_0)=1\) on the factors individually. This agrees exactly with the restriction, regardless of how the split depends on the box. The estimates using absolute values in these reductions are upper bounds over supersets. In Type I \(q\) and \(r'\) retain the restrictions in their coefficients, and the \(s\) restriction can be discarded in the nonnegative outer square. The main and comparison zero frequencies still agree before that enlargement. The rough divisor \(e_0\) can contain \(p_0\) because all inverses still exist on surviving terms and \(Fqrs\) is coprime to it.
+\subsection{Type I proof with the root retained}
+
+In \(h=mn\) let \(m\) be the smooth variable, \(M=M_b\) its length in this section only, \(V\) the other product length. Thus \(x e^{-2v^{.02}}\le MV\le x\). Write \(Y_d=e^{v^{1/16}}\).
+
+\par\noindent Detect \((r,s)=1\) by \(\mu(\ell)\) on common divisors. Extend the actual main congruence to the product \(rs\) also for repeated primes and the comparison to denominator \(\varphi(qrs)\). Keep \((q,rs)=1\). The tail \(\ell>Y_d\) in the actual term requires \(\ell^2\mid Bh-A\), so at most \(8x/(Y_d-1)+2\sqrt{8Fx}\) values of \(h\) by summing \(O(x/\ell^2+1)\) with the indicated constants. Cauchy and the divisor means pay the multiplicities. In the comparison gain \(Y_d^{-1/2}\) by \(\sum_{\ell>Y_d}\mathrm d(\ell)^{4h_0+4}/\ell^2\). Smooth both \(m\) ends over length \(M e^{-v^{1/30}}\) by a smooth probability convolution with \(10^{20}+1\) uniform factors on the transition scale. The number of pairs in the strips is \(\le20x e^{-v^{1/30}}\). Apply Cauchy in the product variable, summing multiplicity over all \(\ell\) first. The absolute cost is \(\le10x L_0^2 e^{-v^{1/30}/2}\). It would be unsafe to multiply this strip cost by \(Y_d\).
+\par\noindent Truncate inclusion–exclusion for rough \(m\) at \(\lfloor v^{1/3}\rfloor\) primes. The pointwise error is at most \(2e^{-v^{1/3}}(2e)^{\omega(m)}\) by the binomial sum. Charge by the means above, before summing the retained divisors \(e_0\le\exp(v^{7/12})\). Substitute \(m=e_0m', n'=e_0n,\ r=\ell r',s=\ell s''\). Rename \(n'\) as \(n\). In both terms assume the rescaled \(n\) is a unit modulo \(Fqrs\), or both vanish. The zero frequency for \(m'\) is the integral divided by \(Fqrs\). In the mean, inclusion–exclusion on \(m'\) gives the same integral plus \(O(10(2+v)\mathrm d(qrs)/\varphi(qrs))\) by bounded variation. This total rounding costs at most \(V b_x^{10}\) by reciprocal sums and enumeration, so saves a power.
+\par\noindent Nonzero indices \(h\) have phase \(h\) times
+\[
+ A\overline{BFqn}/(rs)+ b_q\overline{Frsn}/q +\overline{qrsn}/F .
+\]
+Take \(H_*=a_x^3 QRS/M\). Above this cutoff \(10^{20}\) integrations by parts bound the tail by \(x^{-100}\) per configuration. The transition length divided by \(e_0 Fqrs\), times the cutoff, exceeds \(a_x^2\) by (D2). The derivative constants have log \(<10^{25}\), and summing the descending tail costs \(<x^5\) apart from those constants. There are \(<x^{10}\) weighted configurations. When the retained range is nonempty one may cap the ideal \(m\) exponent at \(\theta+\xi\) up to a length factor \(a_x^4\).
+\par\noindent Extract \(M/(QRS)\) and separate the smooth transform by a Fourier integral in the log of \(|h|/(qrs)\) on each signed dyadic \(h\) block. After centring the log in \([-4,4]\), the argument is \(z_0 e^t\), \(|z_0|\le a_x^4\), with \(e_0,F\) included. The first two derivatives before composition are bounded by \(10^4(2+v)\) using the bounded support in units of \(M\). Use an interval majorant equal to one there, supported on \([-5,5]\) with first two derivatives below \(10^4\). Integration twice gives absolute integral \(\le a_x^{12}\). Split the reciprocal factors into normalized one-variable weights. Crucially the remaining \(r',h\) weights are independent of \(s'',n\) at fixed Fourier parameters.
+
+For fixed \(q\), label, \(s'',n\), and \(r',h\) classes modulo \(Fq\), the last two phases are constant. Apply Cauchy on these outer records. There are at most \(b_x^{10}Q^3 S V\min(1,H_*/Q)\) records, using the occupied signed \(h\) classes when \(H_*<Q\). Remove weights from the sum of squares. Extend \(s'',n\) to a smooth rectangle of lengths \(S/\ell,e_0 V\), keeping only the joint condition needed for the inverse in the first phase. In particular no dependence on \(e_0\mid n\) remains. The original square is at most the new sum of squares times
+\[
+ a_x^{30}\frac{xQM}{R^2 S}\min(1,H_*/Q).
+\]
+Indeed square the Fourier cost and \(M/(QRS)\), multiply by the record count, and use \(MV\le x\). The remaining coefficients and multiplicities cost \(<b_x^{100}\), including the small-divisor sums even when pooled before squaring. In the square the pair must agree in both classes, and each such pair recovers those classes once. Summing the identical inner squares over labels uses at most \(\max_q\mathrm d(q)^{\kg}\). The phase after subtraction has data in the order of Section~\ref{completion}
+\[
+ (u,v',w,c,d')=(BFq,\ell^2 r'_1 r'_2,A(h_1r'_2-h_2r'_1),s'',n).
+\]
+Indeed invert \(BFqn\) modulo the product \(\ell^2r'_1r'_2s''\) and reduce to each denominator. This gives exactly \((ud',v'c)=1\), including for \((r'_1,r'_2)>1\). At this stage the complete-sum coefficients are independent of \(c\) and \(d'\).
+
+The zero determinant costs at most \(8RH_*(1+\log(2R))\) pairs per \(q\) up to absolute dyadic factors. To get this count, parameterize the \(r\) pair by a common multiple of a primitive pair and the \(h\) pair by another multiple, summing by their maximum. Including \(q\) and the free rectangle gives the relative unsquared bound \((Q^3S/M)^{1/2}\) at \(H_0=QRS/M\), before losses.
+
+For a nonzero determinant group by \((u,v',w)\). The choice of ordered factors of \(v'/\ell^2\) costs at most \(\mathrm d(v')\) after Cauchy. At fixed factors the determinant line contains at most \(1+8H_*(r'_1,r'_2)/(R/\ell)\) admissible \(h\) pairs. For \(H_*\ge Q\), the first term counts at most \(O(R^2H_*^2/Q)\) summed over \(q\) by the two agreements modulo \(q\). In the second, discard \(r\) agreement, retain \(h\) agreement, and use \(\sum_{m,n\le2R}(m,n)\le4R^2(1+\log(2R))\). This costs \(O(\ell R H_*^3(1+\log(2R)))\) and \(QH_*/R<1\). For \(H_*<Q\) the \(h\) pair is identical and the nonzero determinant fixes \(h\) at each ordered factorization. Counting agreeing \(r\) pairs gives \(O(R^2H_*)\) after \(q\) summation. Constants of \(10^4\) suffice in all three counts by interval counting. Thus the norm in the first case is \(\le b_x^{20} R H_*/\sqrt Q\). In the second case multiply this bound by \(\sqrt{Q/H_*}\), covered by \(H_*/Q\) in the squared prefactor.
+
+The ideal spectral lengths are \((Q,R^2,R H_0,S,x/M)\). Hence \(L=QR^2,\ P_0=R^2SM/x\). At trace frequency \(P\le10 a_x^3\max(1,P_0)\) the averaged bound applies by the two spectral length margins in Section~\ref{powers}. Also \(T\le a_x^5 L\) by \(S/M\le1\) and \(P\le a_x^5 L\). Thus \(Y_{\rm trace}\ge (C/\sqrt U)a_x^{-5}\ge10^7\) using \(S/\sqrt Q>x^{.24}\) at ideal lengths. Before losses the completed sum per unit norm costs
+\[
+ (x/M)\sqrt{QR H_0},\qquad
+ QR^2\sqrt{Sx/M}\max(1,S^2R^2/L^{2-\alpha})^{7/64}
+\]
+for zero and nonzero completed frequencies. Multiply each by \(RH_0/\sqrt Q\), then the squared prefactor without losses. Square and divide by \(x^4\). The two relative fourth powers are
+\[
+ Q^5R^2 S/M^3,\qquad
+ (Q^5R^4 S/(x M))\max(1,S^2 R^2/L^{2-\alpha})^{7/32}.
+\]
+In particular the root sum has incurred no additional power of \(Q\). With the costs checked in Section~\ref{powers} this leaves at least \(x^{-\tau/4}\) in the unsquared relative bound. Taking all preliminary costs above together, including the \(L_0\) factors on the strip, gives \(\le x e^{-v^{1/30}/4}\).

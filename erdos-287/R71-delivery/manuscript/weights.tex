@@ -1,0 +1,107 @@
+\section{Prime moments with one divisor exclusion}\label{weights}
+\subsection{The tensor and the actual weights}
+Use the tensor of \cite{Peng}, in the multidimensional sieve framework of \cite{Maynard}, with \(h=.99\delta/(k\log k)\). More explicitly let \(\upsilon\) be the survival function of the sum of \(m_0+1\) independent uniforms on \([0,1/(2m_0+2)]\) and a smooth variable on \([1/4,1/2]\), where \(m_0=60k+60\). Put \(\xi_0(u)=\upsilon(u)\), \(\xi_i(u)=\upsilon(u-i)-\upsilon(u-i+1)\) for \(i\ge1\). Sum the tensors \(\prod_i f_{\alpha i}(t_i)\) with \(f_{\alpha i}(t)=\xi_{\alpha_i}(t/h)/(1+t/h)\), \(0\le\alpha_i<k,\ h\sum_i(\alpha_i+1)\le\delta\), to get \(\mathcal F\) on the positive orthant. Let \(I,J,L_2\) be the squared integrals after integrating out zero, one or two distinct coordinates, respectively. By symmetry it suffices to use any choice of these coordinates. We claim
+\[
+ \frac{kJ}{I}\ge(1-\eta)T,\quad \frac{L_2}{I}\le(1+\eta)(T/k)^2,
+ \quad T=\frac{kh\log^2 k}{1-1/k}>1204,\quad
+ \eta=10^{-7},\ \min(I,J,L_2)>k^{-4k}.
+\]
+The rectangular density \((1+y)^{-2}/(1-1/k)\) on \([0,k-1]\) has mean \(\le\log k\) and second moment \(\le k\). For any subset of independent such variables the probability that its sum multiplied by \(h\) exceeds \(.995\delta\) is at most \((.99/(.005\log k))^2<7.272\cdot10^{-9}\). On the complement, two additional unrestricted variables in the rectangle and the upper-cell rounding cost at most \(4kh<.005\delta\), so the tensor sum is the full rectangular product there. On the enlarged rectangle to \(k\) the squared integrals increase by at most \(10/k\), since the one-dimensional ratios are \(1+1/(k^2-1)\) and \(\log(k+1)/\log k\) (the latter occurs at most four times).
+Here \(I_{\rm rect}=[h(1-1/k)]^k,\ J_{\rm rect}/I_{\rm rect}=T/k,\ L_{2,\rm rect}/I_{\rm rect}=(T/k)^2\). Each tuple weight before the Möbius factors is at most \([h\log(k+1)]^k<1\) by integration and has product of divisors \(\le N^\delta\). The numerical inequalities follow from
+\(\log k>3350000\log2>2322043\). In particular \(T>1204.50\).
+Let \(f^*(t)=\int_t^\infty f(u)\,du\). On \(\mathcal I\) use the nonnegative weight
+\[
+ \omega(n)=1_{W\mid n}
+ \left(\sum_{\substack{d_i\mid T_i(n)\\ (d_i,W_+)=1\ {\rm all}\ i}}
+ \prod_i\mu(d_i)\ \sum_\alpha\prod_i f^*_{\alpha i}(\log d_i/v_N)\right)^2.
+\]
+Each tuple has \(\prod d_i\le N^\delta\) and absolute coefficient at most one. Write \(Z_\omega=\sum\omega,\ P_i=\sum\omega1_{T_i\ {\rm prime}},\ P_{jl}=\sum\omega1_{T_j,T_l\ {\rm prime}}\) over this same interval. For a prime coordinate fix its two divisors to 1, which is exact there. With two fixed coordinates call the resulting weight \(\omega_{jl}\). Use \(\Lambda(T_j)/v_N\) and
+\[
+ \rho(T_l)=\left(\sum_{\substack{e'\mid T_l\\p\mid e'\Rightarrow p\le y,\ p\nmid W_+}}
+ \mu(e')\upsilon\left(\frac{\log e'}{\delta^2 v_N}-1\right)\right)^2,\qquad
+ y=e^{v_N^{1/3}},
+\]
+for the auxiliary moment. Its expansion has \(e\le N^{4\delta^2}\) with coefficients at most \(3^{\omega_{\rm pf}(e)}\) in modulus, where \(\omega_{\rm pf}\) counts distinct prime factors. 
+Call the square with only the \(j\)-th divisor fixed \(\omega_j\).
+The second and third moments below are, respectively,
+\(\sum_n\omega_j(n)\Lambda(T_j(n))/v_N\) and
+\(\sum_n\omega_{jl}(n)\Lambda(T_j(n))\rho(T_l(n))/v_N\).
+The fixed-divisor weights agree with \(\omega\) on the corresponding
+prime events. The majorants there are \(\Lambda(T_j)/v_N\) and
+\(\rho(T_l)\), the latter equal to one. Write \(\sigma_e\) for the
+coefficient at the lcm \(e\) in the expansion of \(\rho\).
+We have
+\[
+ \log p_0\le4Z <\min(v_N^{1/3},v^{1/4}),\qquad
+ y=e^{v_N^{1/3}}>\max(U,D,p_0).
+\]
+The additional Selberg and Rosser sieves in \(y<p<z=N^{1/4}\) are unchanged. All the moduli \(q\), \(t\) and \(e\) in the two applications of the mean and signed bounds are coprime to \(p_0\).
+
+\subsection{Model factors}
+With \(B_+=v_N\varphi(W_+)/W_+\), \(\omega_0=B_+/(v_N\varphi(W)/W)\), set
+\[
+ \mathcal H_+=\frac{N}{500W B_+^k}
+          \prod_{p\nmid W_+}\frac{1-k/p}{(1-1/p)^k},
+ \quad E=\frac{N}{10^8W k^{4k}v_N^k}.
+\]
+We have \(\omega_0=1\) or \(1-1/p_0\), so
+\(1-\omega_0<k^{-3}\). The singular product exceeds \(1/2\) since
+its log is at least \(-k^2/\lfloor U\rfloor\) by the log series.
+Using the rectangle lower bounds gives
+\(\mathcal H_+\min(I,J,L_2)>10^5 E\).
+For the mass and the two moments just specified, the three models are
+\[
+ \mathcal H_+ I,\qquad
+ \omega_0\mathcal H_+ J,\qquad
+ \omega_0\mathcal H_+ B_+ L_2 R_y
+             \prod_{p\le y,\ p\nmid W_+}(1-1/p).                      \tag{O1}
+\]
+The error inside each integral is \(<10^{-10}k^{-4k}\).
+Here \(R_y=\prod_{p>y}(1+(k-1)/(p(p-k)))\le1+4k/y\),
+since \(y>\max(D,p_0,U)\).
+
+To check the factors, the actual count in the \(W\mid n\) progression of interval length \(X=N/500\) has main multiplier \(X/W\). For \(\Lambda(1+A_j n)/v_N\) the multiplier is \(A_jX/(\varphi(A_jW)v_N)=X/(W B)\), \(B=v_N\varphi(W)/W\). Exactly the same multiplier occurs in the auxiliary moment. Each unmarked ordinary coordinate supplies \(1/B_+\) from the zeta ratio with primes of \(W_+\) removed. The counts of ordinary coordinates are \(k,k-1,k-2\). Thus the second and third expressions have the single ratio \(B_+/B=\omega_0\).
+This accounts for exactly one such ratio per von Mangoldt insertion.
+The progression never imposes \(p_0\mid n\). Treating \(1/p_0\) as
+a Fourier error could exceed \(10^{-10}k^{-4k}\).
+
+\par\noindent A prime away from \(W_+\) may occur in at most one coordinate, with three possible nonempty occurrences in the two copies. In the mass the local divisor density at that prime is \(1/p\), in a prime count it is \(1/(p-1)\). This uses the unit roots after changing to \(T_j\), interval length \(A_j N/500\) and \(\varphi(A_jW)=A_j\varphi(W)\). At the Fourier variables \(z_i=(1+it_i)/v_N,z_i'=(1+it_i')/v_N\) the factor at \(p\) is therefore \(1-b_p^{-1}\sum_i(p^{-z_i}+p^{-z_i'}-p^{-z_i-z_i'})\), where \(b_p=p\) or \(p-1\), and the auxiliary coordinate is active only through \(y\). Divide by \(\prod_{\rm ordinary}(1-p^{-1-z_i})(1-p^{-1-z_i'})/(1-p^{-1-z_i-z_i'})\). For the auxiliary coordinate extract its own one-coordinate ratio only through \(y\). The remaining log differs from its value at zero by \(\le200k^2/p^2\), by the log series and cancellation of the first-order terms up to \(O(k/p^2)\). At zero the single-prime correction is exactly the mass correction, since \((1-(k-1)/(p-1))/(1-1/p)^{k-1}=(1-k/p)/(1-1/p)^k\). For the auxiliary situation divide by only \(k-2\) ordinary ratios at zero. Relative to the mass this gives \(1-1/p\) below \(y\) and \(1+(k-1)/(p(p-k))\) above \(y\).
+\par\noindent For each active primitive \(f_i^*(t)=\int_t^\infty f_i(u)du\) on \(t\ge0\), extend over \((-h/2,0)\) by the same formula times \(\upsilon(-4t/h-1)\) and by zero farther left. Use the same left cutoff on the auxiliary function itself. Fourier-invert \(e^t f_i^*(t)\) with the sign giving \(e^{-(1+it_i)t}\) in the primitive. Each density is bounded by \(2^{2000k\kg}(1+|t_i|)^{-m_0}\), \(m_0=60k+60\). Indeed differentiating the independent uniform factors gives \(\|\upsilon^{(j)}\|_\infty\le(4m_0+4)^j\), and on this extension \(1+t/h\ge1/2\). Leibniz and integration by parts through \(m_0\) give at most \(e^3 2^{6m_0}(m_0+1)!(32(m_0+1)/h)^{m_0}\), including conversion to \(1+|t_i|\), below the stated bound since \(h^{-1},\delta^{-2}<k^3\). Inactive marked coordinates just supply their integrals. All Euler products at positive real shifts converge absolutely, justifying interchange with the Fourier integrals.
+\par\noindent For \(|t_i|\le v_N^{1/3}\) the ordinary reciprocal zeta ratios are \(z_i z_i'/(z_i+z_i')\) with relative error \(<100v_N^{-2/3}\) per coordinate by the integral expansion of zeta at 1. Removing the primes of \(W_+\) gives the factor \(W_+/\varphi(W_+)\) per ordinary coordinate with log error \(\le50 v_N^{-2/3}\sum_{p\mid W_+}\log p/p\) by integration in the shifts. This sum is \(\le2\log U+(\log D)/U+1\), since \(\sum_{p\le H}\lfloor H/p\rfloor\log p\le H\log H\) and \(\lfloor H/p\rfloor\ge H/(2p)\) for \(p\le H\), allowing \(1\) for \((\log p_0)/p_0\). The auxiliary factor after shifting costs \(\le100 v_N^{-2/3}\log y\) in its log the same way. Each normalized ordinary ratio becomes \((1+it_i)(1+it_i')/(2+it_i+it_i')\), which is the integral on \([0,\infty)\) of the product of the two differentiated exponentials. This gives exactly the squared integrals above. The auxiliary coordinate contributes its value at zero squared, namely 1.
+For the tail the absolute Euler product before normalization is
+\(\le(1+v_N)^{6k}\). Indeed sum \(3k p^{-1-1/v_N}/(1-1/p)\)
+and use \(\log\zeta(1+1/v_N)\le\log(1+v_N)\).
+Normalization costs at most \(4v_N^k(2+v_N)^4\) by (M4) at \(y\),
+the singular product bound, \(B_+\le v_N\) and \(\omega_0^{-1}<2\).
+For the limiting integrand, allow a quadratic polynomial in each
+Fourier variable. If one lies outside \(|t_i|\le v_N^{1/3}\), its
+integral costs \(\le4v_N^{(3-m_0)/3}\) apart from the density constant.
+The \(k^{2k}\) possible tensor pairs and \(2k+2\) densities together
+cost \(\le2^{P/2}\) even with \(1000^kk^4\) for integration and summation.
+Since \(m_0=60k+60,\ U=2^{2P},\ \lg v_N\ge4096P-3\), the combined
+errors, including small-frequency variations, are bounded by
+\[
+ 4\cdot 2^P\{U^{-1}+(2+\log U)v_N^{-2/3}+v_N^{-1/3}+v_N^{-1}\}
+ <10^{-10}k^{-4k}.
+\]
+
+\subsection{Additive errors on the three moments}
+There are at most \(N^{2\delta+4\delta^2}(1+v_N)^{2k+2}\)
+pairs of tuples including the auxiliary square, by ordinary divisor sums.
+For the mass, round the count in the one progression once per tuple
+pair. In converting the single moment to prime hits, the total proper
+prime-power weight per tuple and endpoint is at most
+\(\sqrt{40DN}\log^2(80DN)/\log2\). These costs are each \(<E/1000\)
+by (D0).
+For both the single and auxiliary prime progressions apply (M1) to their entire tuple expansions at each endpoint. A nonzero term has mutually disjoint coordinate prime supports, with \(e\) the auxiliary lcm in the auxiliary moment. At a prime of \(h/F\) one chooses one coordinate from at most \(k\) and one of three occurrences in the two tuples. The absolute tuple coefficients are at most 1 before grouping. Thus per \(h\) the entire sum of weights is at most \((3k)^{\omega(h/F)}\le\mathrm d(h)^{\kg+2}\), even if all unit classes are different. Here \(h\le F N^{2\delta+4\delta^2}\le x^{1/2-d}\). The error from the two endpoints combined is \(\le80DN e^{-Z/5}< E/1000\).
+Thus we can allow \(E/100\) total additive error per moment and
+a further \(E/100\) when removing powers. For the prime logarithm
+\(\log(40DN)/v_N<1+10^{-8}\). The first two results are therefore
+\[
+ 0<Z_\omega\le(1+u)\mathcal H_+I,\qquad
+ P_i\ge (1-u)\mathcal H_+J,\qquad u=10^{-5}.
+\]
+Indeed the errors relative to \(\mathcal H_+J\) are bounded by
+\(10^{-10}+10^{-10}+10^{-8}+2\cdot10^{-7}\) for the omission,
+Fourier approximation, log conversion and additive costs. A positive
+single lower bound implies positive mass.

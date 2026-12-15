@@ -1,0 +1,84 @@
+\section{One possible exceptional conductor}\label{characters}
+We prove a finite-height alternative at the scale needed here.
+Take a real \(L\ge e^{10^6}\), \(Y=L^{1/3}, Z=L^{1/5}\). These letters are local to the character estimates. For a primitive character of conductor \(q\le e^{4Z}\), including the trivial one of conductor 1, consider
+\[
+ \beta\ge1-\lambda,\quad |\gamma|\le2e^{4Y},\qquad
+ H=10^6 Y,\quad h=1/(100 H),\quad \lambda=h/100.
+\]
+In this closed box all the primitive \(L\)-functions together have at most one zero, necessarily simple, real, of a nonprincipal real character. The pole at 1 is excluded. Such a zero satisfies
+\[
+  1-\beta\ge10^{-15}q^{-3}.                                      \tag{P1}
+\]
+Take \(L=\log M,\ k=26\cdot2^{3350000},\ \kg=3350005,\ P=10^6k^3\kg^2\),
+\(M\ge2^{2^{4096P}}\). We can choose one number \(p_0\), equal to 1 or a prime
+\[
+                     k^3<p_0\le e^{4Z},
+\]
+so that every primitive character as above with \((q,p_0)=1\) has no zero in the box. For these characters, simultaneously for every \(T\) with \(L/1024\le\log T\le3L\),
+\[
+ \left|\psi(T,\chi)-1_{q=1}T\right|\le Te^{-Y/2},\qquad
+ \left|\sum_{n\le T}\mu(n)\chi(n)\right|\le Te^{-Y/2}\quad(q>1).     \tag{P2}
+\]
+The first estimate for zeta holds for every \(L\ge e^{10^6}\), with no condition involving \(k\). The mean estimate below will use a smaller conductor range. There is only one omission for the entire \(M\), including both endpoints of every one of the \(k\) slopes.
+
+\subsection{Local logarithmic derivative}
+
+Here allow imprimitive characters of modulus \(q\le e^{8Z}\) and \(|t|\le4e^{4Y}\). For nonprincipal characters use \(f(s)=L(s,\chi)\). For principal characters multiply it by \((s-1)/(s+1)\), filling in the removable value at 1. In the closed disc of radius \(3/2\) centred at \(s_0=2+it\),
+\[
+ |f(s)|\le20q(5+|t|)^2,\qquad |f(s_0)|\ge1/6 .
+\]
+For the first inequality use partial sums bounded by \(q\) and
+\(\zeta(s)=s/(s-1)-s\int_1^\infty\{u\}u^{-1-s}\,du\), with the missing principal Euler factors costing at most \(2^{\omega(q)}\le q\). For the second use the Euler product at 2 and \(|(s_0-1)/(s_0+1)|\ge1/3\). In particular the log ratio to the centre is at most \(30Y\).
+
+Jensen's formula, with the outer radius tending to 1.50 from below, bounds the number of zeros out to radius 1.30 by \(7\cdot30Y\), since \(1/\log(15/13)<7\). Take a radius \(r\in[1.25,1.30]\) avoiding boundary zeros. With \(z=s-s_0,\ \alpha=\rho-s_0\), divide \(f\) by the product, with multiplicity, of
+\(r(z-\alpha)/(r^2-\bar\alpha z)\) over \(|\alpha|<r\). The quotient has the original boundary modulus and increased modulus at the centre. Its analytic log after division by its central value, chosen zero there, has real part at most \(30Y\). Borel--Carathéodory to radius 1.20 costs at most 48, then Cauchy's formula to 1.10 costs at most 10. Each regular part of a Blaschke logarithmic derivative has modulus at most \(1/(1.25-1.10)<7\). Including the rational pole removal, for \(|s-s_0|\le1.1\) away from zeros and the principal pole we get
+\[
+ -L'/L(s,\chi)=\frac{1_{\chi\ {\rm principal}}}{s-1}
+            -\sum_{|\rho-s_0|<r}\frac1{s-\rho}+E,\qquad |E|\le H .
+\]
+All zeros have real part at most 1 by absolute convergence on the right. At \(1+h+it\) any subset of the displayed zeros can therefore be retained in an upper bound on the real part.
+
+\subsection{Only one exceptional character}
+
+For a candidate \(\rho=\beta+i\gamma\) of a primitive nonprincipal character apply \(3+4\Re z+\Re z^2\ge0\) for \(z=\chi(n)n^{-i\gamma}\), either zero or on the unit circle, with weights \(\Lambda(n)n^{-1-h}\). The three derivatives are at heights \(0,\gamma,2\gamma\), all allowed. The candidate is in the middle disc. Thus
+\[
+ 4/(h+\lambda)\le3/h+1_{\chi^2\ {\rm principal}}h/(h^2+4\gamma^2)+8H .
+\]
+For nonreal characters or \(|\gamma|\ge h/2\) this contradicts \(4/1.01>3.5+.08\). For zeta there is an additional \(4h/(h^2+\gamma^2)\) on the right. In its case the preceding integral for zeta excludes \(|s-1|\le1/4\), since \(|s-1|<\Re s\). At \(|\gamma|\ge1/5\) the extra pole terms give the same contradiction.
+
+For a real nonprincipal character use \(1+\chi(n)\ge0\) at height zero. A nonreal conjugate pair with \(|\gamma|<h/2\), or two real zeros counted with multiplicity, would require
+\[
+  2h/((h+\lambda)^2+h^2/4)\le1/h+2H ,
+\]
+which is false. Finally for distinct primitive real nonprincipal characters apply
+\((1+\chi_1(n))(1+\chi_2(n))\ge0\). Their product is nonprincipal, since a common induced character has a unique primitive inducing character by CRT. Its modulus is at most \(e^{8Z}\). Two real zeros would require \(2/(h+\lambda)\le1/h+4H\), again false.
+
+\subsection{Effective size of the exceptional conductor}
+
+For a nonprincipal real character the coefficients \(a=1*\chi\) are nonnegative and \(a(m^2)\ge1\), by the prime power factors. Use
+\[
+ w(u)=\exp(-(\log u)^2/4)/(2\sqrt\pi),\qquad \widehat w(s)=e^{s^2}
+\]
+in Mellin convention, and take \(X=(10^6q)^4\). The sum of \(a(n)w(n/X)\) is at least \(.08\sqrt X\) from the squares in \([X,2X]\). There are at least \(.4\sqrt X\) and every weight exceeds .2. Shift the inverse Mellin integral of \(\zeta(s)L(s,\chi)e^{s^2}X^s\) from 2 to \(1/4\). The absolute bounds there are \(6(1+|t|),4q(1+|t|)\) for the first two factors, by the same partial summation. The horizontal sides vanish by the Gaussian. The sum is \(eXL(1,\chi)\) with absolute error \(\le100 q X^{1/4}\), by integrating \(24(1+|t|)^2e^{1/16-t^2}/(2\pi)\). Consequently \(L(1,\chi)\ge10^{-14}q^{-2}\). Differentiating the partial summation integral on \([.9,1]\) costs \(\le4q\), proving (P1).
+
+For a primitive real character the odd part of \(q\) is squarefree and \(v_2(q)\le3\). On odd prime powers the kernel of reduction modulo the prime has odd order. On the units modulo \(2^j\) all elements congruent to 1 modulo 8 are squares, as follows by lifting an odd square one bit at a time, changing its root by \(2^{j-1}\) from precision \(j\) to \(j+1\), \(j\ge3\). Primitivity now gives both assertions. If every prime factor were \(\le k^3\), then
+\(\log q\le\log8+3k^3\log k\). Since \(\log L\ge2\cdot10^9 k^3 \kg^2\), (P1) exceeds \(\lambda=10^{-10}/Y\). Select any prime \(p_0>k^3\) dividing the exceptional conductor, or take \(p_0=1\) when there is no exception. This existential choice precedes all template and sieve choices. It does not require a zero detection algorithm.
+
+\subsection{Sharp endpoints by a smoothed Perron integral}
+
+For the remaining primitive characters and \(|t|\le e^{3Y}\), the disc about \(1+\lambda+it\) of radius \(2\lambda\) is zero-free after pole removal. Its maximum modulus is at most \(e^{8Y}\), and the modulus at the centre is at least \(\lambda^2/10\), using \(1/\zeta(1+\lambda)\ge\lambda/2\) and the rational factor. For the log of the normalized \(f\) apply Borel--Carathéodory from radius \(2\lambda\) to \(7\lambda/4\) with cost 14. Cauchy to \(3\lambda/2\) costs \(4/\lambda\). Thus for \(1-\lambda/2\le\sigma\le1+1/\log T\), the reciprocal for the nonprincipal case and the logarithmic derivative of \(f\) have modulus at most \(e^{190Y}\). For the principal derivative restore \(1/(s-1)-1/(s+1)\) on the new vertical side and both horizontals, obtaining \(e^{200Y}\) there.
+
+For the indicated Dirichlet series use Perron's formula on \(c=1+1/\log T\) with kernel
+\[
+ \frac{T^s}{s}\left(\frac{e^{\eta s}-1}{\eta s}\right)^{400},
+ \qquad \eta=e^{-Y}.
+\]
+This averages the endpoint \(T\) over 400 independent log shifts uniform on \([0,\eta]\). Equivalently the weight on an integer \(n\) is
+\(\Pr(\sum_{i=1}^{400}u_i\ge\log(n/T))\), where the \(u_i\)
+are these shifts. It is continuous in the log ratio, with value one
+at zero. Mellin inversion for this weight justifies the integral even
+at integral \(T\). The series is absolutely convergent there, bounded in modulus by \(10(1+\log T)^2\) from the absolute coefficients. In the rectangle the single shift factor is bounded by \(\min(e^{2\eta},4/(\eta |s|))\). Truncate at height \(e^{3Y}\). The two tails on \(c\) and the two horizontal sides each cost less than \(Te^{-500Y}\) by the 400th power, integrating \(t^{-401}\) for the tails. On the new side the cost is at most
+\[
+  100(1+Y) T^{1-\lambda/2}e^{200Y}<Te^{-5Y}
+\]
+because \(\lambda\log T/2\ge Y^2/(2.048\cdot10^{13})\). Only the zeta logarithmic derivative contributes a residue, differing from \(T\) by at most \(1000T\eta\). Removing the averaging costs \((1+T(e^{400\eta}-1))\log(2T)\le1000T\eta\log(2T)\). This gives (P2), also at integer endpoints.

@@ -1,0 +1,70 @@
+\section{The large-maximum question}\label{intro}
+
+Let \(2\le n_1<\cdots<n_d=M\) be integers, \(d\ge2\), with
+\(\sum_{i=1}^d 1/n_i=1\). Erd\H{o}s problem 287 asks whether at least
+one of the gaps must exceed two \cite{problem}. We study the following
+part of that question. Write \(\log\) for the natural logarithm and
+\(\lg=\log_2\). Set
+\[
+ k=26\cdot2^{3350000},\qquad \kg=\lceil\lg k\rceil=3350005,\qquad
+ P=10^6 k^3\kg^2,\qquad M_* = 2^{\,2^{4096P}}.
+\]
+\begin{theorem}\label{main}
+If \(M\ge M_*\), then some \(n_{i+1}-n_i\ge3\).
+\end{theorem}
+The cutoff is uniform in \(d\). Our proof uses the classical analytic
+inputs specified in Section~\ref{trace}. The central analytic step is a
+signed sum with two different roles for the moduli. At the auxiliary
+modulus each prime can choose a separate root, while the main modulus has
+one fixed rational root. The estimate applies after summation with the
+stated coefficients. Taking absolute values earlier can lose a power
+large enough to remove the conclusion.
+
+\paragraph{Relation to existing work.}
+Peng's preprint \cite{Peng} supplies the architecture of this argument,
+including the denominator obstruction, the 26 groups, the prime tuple
+weights, the two types of dispersion and the completed spectral sums.
+The quantitative choices here require separate proofs. In Peng's
+26-group scale, \(k_0=26\cdot2^{16000000}\) and the corresponding inner
+exponent is \(1024k_0^8\). Its third binary log is about \(128000047.604\).
+For comparison, using our \(k\) there gives \(26800047.604\). Our shorter
+integer template permits \(4096P\), giving
+\[
+ \lg\lg\lg M_* = 12 + \lg(10^6)+3(3350000+\lg 26)+2\lg 3350005 .
+\]
+We do not transfer a theorem at different parameters or use a global
+zero-free half-plane. A possible exceptional conductor is dealt with
+before any slopes are chosen. The numerical comparison with the different
+145-group construction \cite{PengCode} in the companion tables is
+independent of the proof. We make no priority claim.
+
+\paragraph{Outline.}
+A selected denominator cannot be divisible by a prime \(p\) when
+\(p\) is sufficiently large compared with \(M/p\). We seek two consecutive
+interior integers with this obstruction. A family \(a_i\), whose pairwise
+differences divide both ends, converts suitably spaced simultaneous prime
+values of \(1+(D/a_i)n\) into such integers. Here \(D=\lcm_i a_i\).
+A second moment forces two hits with the required spacing. The upper bound
+on the within-group pairs uses an upper sieve and the signed dispersion
+estimate. We give the character and spectral estimates first, then the two
+dispersion calculations, their exponent checks, and the passage from the
+sieve weights to the gaps.
+
+The fixed distribution and sieve parameters are
+\[
+ \delta=.000524,\qquad b_s=.541698,\qquad b=.5417,\qquad
+ \tau=5\cdot10^{-11},\qquad J_d=10^{18}+8.
+\]
+We write \(e(u)=\exp(2\pi i u)\), \((a,b)=\gcd(a,b)\), \([a,b]=\lcm(a,b)\)
+for integers in arithmetic expressions, and \(\dd(n),\dd_j(n)\) for the
+ordinary and ordered \(j\)-fold divisor counts. Before we introduce a sieve weight denoted by \(\omega\), \(\omega(n)\) counts the distinct prime factors of \(n\). The symbols \(\mu,\Lambda,
+\varphi\) have their usual arithmetic meanings.
+We put \(\psi(t,\chi)=\sum_{n\le t}\Lambda(n)\chi(n)\) and use
+\(\psi(t;q,a)\) for restriction to the class \(a\bmod q\).
+Primes in products are positive rational primes. A bar on an integer in
+a modular phase denotes inversion at the indicated modulus. A dyadic
+length \(B\) means a subinterval of \([B,2B)\), with boundary integers
+assigned just once. Spectral letters and dyadic lengths will be local.
+In particular \(\sg\) denotes the spacing, \(S\) a factor length, and
+\(P\) denotes the main scale outside the local spectral calculations.
+

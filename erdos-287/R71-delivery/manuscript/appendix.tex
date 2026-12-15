@@ -1,0 +1,45 @@
+\appendix
+\section{Reading the arithmetic certificates}\label{tables}
+The tables are supplied as exact fractions to avoid interpreting a rounded
+endpoint as a strict inequality. For each row below put
+\(l_0=1/2-\theta-\tau\), \(\sigma=\sigma_0+c(\xi-l_0)\) and use
+the box of Section~\ref{powers}. In the machine-readable files
+\((q,x,z,r)\) denote \((\theta,\xi,z,\rho)\) in precisely that order.
+\begin{center}
+\begin{tabular}{lrrrrrl}
+\toprule
+Rows&\(\delta\)&\(b\)&\(\tau\)&\(\sigma_0\)&\(c\)&Purpose\\
+\midrule
+A01--A28&\(1/3200\)&.54&\(5\cdot10^{-11}\)&.2917&.22&26-group reference\\
+B01--B28&.000524&.5417&\(5\cdot10^{-11}\)&.2891&\(1/3\)&Revised exponents\\
+C01--C11&\(10^{-6}\)&.5384&\(10^{-7}\)&.2917&.416&145-group reference\\
+D01--D27&.000524&.5417&\(5\cdot10^{-11}\)&.2891&\(1/3\)&Completed sums\\
+\bottomrule
+\end{tabular}
+\end{center}
+The A and B expressions include both structural length tests and
+powers after simplification. A suffix 4 or 2 on a regular or exceptional
+loss indicates the fourth or second power before taking the root.
+The C expressions refer to the separate classical comparison in
+\cite{PengCode}. Rows D06--D09, D16--D19 and D24--D27 give the three
+columns of the table in Section~\ref{powers} in their original order.
+D10 tests both natural and padded cutoffs. D20 alone tests a deliberately
+larger expression. Its positive maximum explains the significance of the
+compatible lifts in Section~\ref{twolabels}. The last four coordinates
+in each record give a point of attainment. The four bits select lower or
+upper intervals in order. Each Lean statement includes both the universal
+real bound and attainment, even when an extremal point does not correspond
+to a block of integral summation variables.
+
+For comparison, if \(M_{\rm ref}=2^{2^A}\) then
+\(\lg\lg\lg M_{\rm ref}=\lg A\). The two reference values of \(A\) are
+\[
+ 1024(26\cdot2^{16000000})^8,\qquad
+ 4096(145\cdot2^{400000000000})^{10}.
+\]
+The second, from the separate classical construction, gives
+\(4000000000083.799090<\lg A<4000000000083.799091\).
+These figures describe choices of scale. Neither reference proof is a
+dependency of Theorem~\ref{main}. All 94 extrema are certified by the
+companion finite development at Lean 4.36.0. Its pin and trust boundary
+are recorded separately.

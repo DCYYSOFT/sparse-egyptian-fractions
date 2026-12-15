@@ -1,0 +1,132 @@
+\section{Signed spectral estimates}\label{trace}
+Here \(l\) is a positive integral level. Throughout this and the next
+section \(L,P,Y\) are local level, frequency and transform parameters.
+The method of completing smooth rectangles follows \cite{Peng}, with
+level averaging in the tradition of \cite{DI,Pascadi}. We give our
+normalizations and the estimates used in the numerical argument.
+
+\subsection{Inputs and coefficients}
+We use the two weight-zero Kuznetsov identities at trivial character
+in \cite[Lemma 4.5, (4.13)--(4.14)]{Drappeau}. See also
+\cite[Theorem 1, p.~228]{DI}. We use the meromorphic Eisenstein
+series with incoming coefficient one at the defining cusp and zero at
+the others, the eigenfunction equation and Fourier expansions
+\cite[(3.15)--(3.17)]{Pascadi}. We take the Kim--Sarnak bound
+\cite[Appendix 2]{Kim} in the form of \cite[Theorem C]{Pascadi}.
+For a cuspidal eigenvalue \(1/4-r_f^2<1/4\) it gives
+\(0<r_f\le r_0=7/64\) at every level. Put \(\beta=2r_0,\ \alpha=1/16\).
+These are external inputs. For clarity, a cusp sum uses representatives
+of the double cosets between the two width-one scalings, with lower
+left entry \(c>0\), and the phase \(e((mA+nD)/c)\) for diagonal entries
+\(A,D\). At infinity this gives the ordinary Kloosterman sum
+\(S(m,n;c)=\sum_{d\bmod c}^{*}e((m\bar d+nd)/c)\).
+
+Use unnormalized \(dx\,dy/y^2\), with an extra \(y^j\) for weight \(j\). At each width-one scaling \(a\) write \(\rho_{fa}(n)\sqrt y K_{it_f}(2\pi|n|y)\) for the \(n\)-th nonconstant mode, and \(\psi_{fa}(n)\) for the ordinary holomorphic coefficient of \(e(nz)\). The Whittaker convention in Drappeau has
+\[
+ W_{0,it}(4\pi |n|y)=2\sqrt{|n|y}K_{it}(2\pi |n|y).
+\]
+Thus his coefficients are \(\rho/(2\sqrt{|n|})\) for both nonholomorphic spectra and \(\psi/(4\pi n)^{j/2}\) for holomorphic forms. For \(\varepsilon=\pm1,\ m,n>0\), define
+\[
+ B_\varepsilon=\sum_{c\in\mathcal C(a,b)}
+ \frac{S_{ab}(m,\varepsilon n;c)}c\,
+ g(4\pi\sqrt{mn}/c).
+\]
+For \(g\in C_c^\infty((0,\infty))\), \(B_\varepsilon\)
+equals the sum of the following spectral contributions. The integrand
+or summand for the nonholomorphic terms is
+\[
+ \frac{\overline{\rho_{fa}(m)}\rho_{fb}(\varepsilon n)}{\cosh\pi t_f}
+     \int_0^\infty K^\varepsilon_{t_f}(y)g(y)\,\frac{dy}{y},
+\quad
+ K^+_t=\frac{\pi i}{2\sinh\pi t}(J_{2it}-J_{-2it}),\qquad
+ K^-_t=2\cosh(\pi t)K_{2it}.
+                                                                    \tag{S5}
+\]
+Use the limiting kernels at \(t=0\). Sum over an orthonormal cusp basis and integrate with measure \(dt/(4\pi)\) over all real \(t\) for each defining Eisenstein cusp. For \(+\) add, for each even \(j\ge2\), the basis sum of
+\[
+ \frac{i^j}{\pi}\frac{(j-1)!}{(4\pi\sqrt{mn})^{j-1}}
+ \overline{\psi_{fa}(m)}\psi_{fb}(n)
+                    \int J_{j-1}(y)g(y)\,\frac{dy}{y}.
+\]
+The conversion for this last coefficient is \(4\sqrt{mn}/(4\pi\sqrt{mn})^j=1/(\pi(4\pi\sqrt{mn})^{j-1})\). For \( - \) there is no holomorphic term. The constant function has no modes of either requested index. This direction of the identity has no separate diagonal term, including at \(m=n\).
+The first coefficient is conjugated and the second carries the signed
+index. At \(t=ir,\ 0<r\le7/64\), the plus kernel is
+\(\pi(J_{-2r}-J_{2r})/(2\sin\pi r)\). This sign will give the lower
+bound in the switches.
+
+\subsection{Continuous synthesis inequality}
+
+The continuous contraction also follows by adjoint duality from
+\cite[Lemma 3.8, p.~248]{DI}. We give the direct argument to specify
+the measure. Work at a fixed level and write \(d\nu=dt/(4\pi)\). For a smooth vector \(b(t)\) supported on a compact set of regular \(t>0\) form \(U_t=\sum_a b_a(t)E_a(\cdot,1/2+it)\). At height \(R=e^r\) in all width-one cusps the vector of constant terms is
+\[
+ \sqrt R(A(t)e^{itr}+B(t)e^{-itr}),\qquad A=b.
+\]
+The nonconstant modes and their first normal and \(t\) derivatives tend to zero exponentially in \(R\), uniformly on this compact set. For detail, take fixed large \(y_0\) in every cusp. Fourier coefficients of the smooth restrictions at \(y_0\) and their \(t\) derivatives are bounded on the compact set. Dividing by \(\sqrt{y_0}K_{it}(2\pi|n|y_0)\) costs \(O(\sqrt{|n|} e^{2\pi|n|y_0})\) there. This follows from the cosine integral after rescaling by the square root of its argument, giving the positive leading coefficient \(\sqrt{\pi/2}\) uniformly for bounded \(t\). Differentiating that integral gives the same upper bound up to polynomial factors for the differentiated series. At \(R\) the exponential decay in \(|n|(R-y_0)\) makes the mode sums and the differentiated sums uniformly convergent. Only a limit at each level is being taken.
+
+Integrate Green's identity with positive Laplacian \(-y^2(\partial_x^2+\partial_y^2)\) over the fundamental domain cut off at \(R\). Its boundary terms for \((t^2-u^2)\langle U_t,U_u\rangle_R\) are the integrals of \(U_t\partial_y\bar U_u-(\partial_y U_t)\bar U_u\) at the cusps. At \(u=t\) the constant terms give \(2it(\|B(t)\|^2-\|A(t)\|^2)\) and the rest tends to zero. Consequently the two norms agree. On division by \(t^2-u^2\), the two like-wave terms are
+\[
+ \frac{-i e^{i(t-u)r}\langle A(t),A(u)\rangle
+       +i e^{-i(t-u)r}\langle B(t),B(u)\rangle}{t-u}.
+\]
+The two cross terms have phases \(\pm(t+u)r\) and denominator \(t+u\), so their integrals tend to zero. The nonconstant numerator vanishes on the diagonal by the just proved norm identity and Green's identity. Its divided remainder tends uniformly to zero by the derivative estimate. In the like-wave terms replace the inner products by their diagonal values times a smooth cutoff in \(t-u\) equal to one near zero. The differences divided by \(t-u\) are integrable on the two-variable domain and their oscillatory integrals tend to zero. The remaining kernel is \(2\sin(r(t-u))/(t-u)\) with that cutoff. Its integral tends to \(2\pi\), by Fourier inversion. Thus
+\[
+ \left\|\int_{t>0} U_t\,d\nu(t)\right\|_2^2
+     =\frac{2\pi}{(4\pi)^2}\int_{t>0}\|b(t)\|^2dt.
+\]
+One may integrate on the truncated domains first by compact support and then use monotone convergence for the norm. The same result holds for \(t<0\). By the squared triangle inequality with factor 2 and density this gives the full synthesis contraction
+\[
+ \left\|\sum_a\int b_a(t) E_a(\cdot,1/2+it)d\nu(t)\right\|_2^2
+                \le \sum_a\int |b_a(t)|^2d\nu(t).
+\]
+This gives exactly the required dual estimate on both signed Fourier modes. There is no factor for the number of cusps. The proof also explains why the full real line in the measure cannot be paired with an independent isometry for each sign of \(t\).
+
+\subsection{Oldforms and the choice of basis}
+
+The cusp synthesis norm at each level is equality for its full orthonormal basis. For each Laplace eigenvalue, the quadratic sum of a Fourier functional on an orthonormal basis is the squared norm of that functional on the eigenspace, by finite-dimensional Parseval. The cross sum for two cusps or signs follows by polarization. If one started with independent old lifts \(v_i\) and used a column coordinate vector for a linear functional, the sum would have to contract with their inverse Gram matrix, in the corresponding dual convention. Using the full orthonormal basis directly eliminates that step. No assertion of orthogonality of two distinct degeneracy lifts, and no bound on an inverse Gram matrix, enters. In particular the \(7/64\) input is used on every cusp form with the given eigenvalue, and no old/new count is multiplied into the strip estimate.
+
+\subsection{Fixed level, including the continuous weight}
+
+Take area \(dx\,dy/y^2\). At infinity, level \(l\), the width-one strip above height \(b\) has multiplicity at most \(1+\pi/(lb)\). Indeed a point of height \(y\) has translates there indexed by primitive bottom rows up to sign, with \(((cx+d)/\sqrt y,c\sqrt y)\) of norm \(\le1/\sqrt b\). Their nonzero determinants are multiples of \(l\), so projective angles are separated by at least \(lb\) when two exist. The same holds after any normalizing Atkin–Lehner scaling used in Section~\ref{completion}.
+
+For \(P\ge1\), real or integral, let \(A_f=\sum_{P\le n\le2P}a_n\rho_f(\pm n)\), using the Fourier expansion \(\sqrt y\,\rho_f(n)K_{it_f}(2\pi |n|y)\). For coefficients \(b_f\) in a finite sum or a square-integrable continuous packet, probe the \(n\)-th mode of \(\sum b_f f\), divided by \(\sqrt y\), at \(y=s/n,\ u_0\le s\le2u_0\), with log probability measure and a twist of absolute value one. By Jensen, enlargement to \(y\ge u_0/(2P)\), Parseval in the horizontal coordinate and the strip bound, the sum of squares over \(n\) is at most
+\[
+ (1+2\pi P/(lu_0))\|b\|^2/\log 2.
+\]
+For continuous packets the synthesis norm is at most the coefficient norm with spectral measure \(dt/(4\pi)\), summed over all cusps, by Plancherel or adjoint contraction. Start with bounded packets of compact support and pass by density. In particular there is no cusp-count multiplier.
+
+\par\noindent For exceptional forms take \(u_0=\min(.01,P/l)\) and twist 1. In \(K_r(2\pi s)=\int_0^\infty e^{-2\pi s\cosh z}\cosh(rz)dz\) use a unit interval starting at \(\log(1/(10u_0))\). The exponential is at least \(e^{-2}\) and the other factor at least \(u_0^{-r}10^{-r}/2\). The probe exceeds \(u_0^{-r}/250\). By duality
+\[
+ \sum_{\rm exc}\max(1,l/P)^{2r_f}|A_f|^2
+ \le10^8(1+P/l)\|a\|^2.                                                \tag{S1}
+\]
+\par\noindent For \(|t|\le10\) use \(u_0=10^4\). With \(X=2\pi s\) integrate the cosine representation to \(1/\sqrt X\) to get \(e^{-X-1}/(2\sqrt X)\), use positivity through .1, and bound the tail by \(10e^{-1.005X}/X\). The probe exceeds \(e^{-130000}\). For \(t\ge10\) use intervals \([10+j,11+j]\) centred at \(t_*\), \(u_0=.001\), twist \((s/u_0)^{it_*}\). The two leading terms \(\Gamma(\pm it)(\pi s)^{\mp it}/2\) have relative series errors \(<10^{-4}\) since \(\exp((.002\pi)^2)-1<10^{-4}\). The matching average exceeds .9 in absolute value and the opposite has modulus \(\le 2/(20\log 2)<.15\). Use conjugation for negative \(t\). Thus the squared probe dominates \(0.1|\Gamma(it)|^2\), and \(\cosh(\pi t)|\Gamma(it)|^2=\pi\coth(\pi t)/t\). Dualize on each interval and sum. Up to \(T\ge1\) the regular spectrum with the trace weight \(1/\cosh\pi t\) costs at most
+\(e^{300000}(1+T)^2(1+P/l)\|a\|^2\) for each of the discrete and continuous terms.
+\par\noindent In even weight \(j\ge2\), integrate \(y^j|f|^2\) on the same strip above \(1/(8\pi P)\), then use \(\int_1^\infty t^{j-2}e^{-t}dt\ge e^{-1}(j-2)!\) mode by mode. Duality with the trace normalization \((j-1)!/(4\pi n)^{j-1}\) gives at most \(1000 j(1+P/l)\|a\|^2\).
+
+\subsection{Tests, constants and level switching}
+
+For \(Y\ge1\), \(e^{-10}\le Yy\le e^{10},\ 0<y\le.01\), let \(\mathcal D(g)=\sum_{j=0}^6\|(y\partial_y)^j g\|_{L^1(dy/y)}\). Both transforms are bounded by
+\[
+ e^{301}(1+\log(2Y))\mathcal D(g)
+ \begin{cases}(1+|t|)^{-4},&t\text{ real},\\Y^{2r},&t=\pm ir.\end{cases}  \tag{S2}
+\]
+The holomorphic term costs \(2\mathcal D(g)\,.01^{j-1}/(j-1)!\). Here are details to justify uniformity at zero and both signs. For large real \(|t|\ge1\), expand \(J\) and I in powers of \((y/2)^2\), and use \(K_z=\pi(I_{-z}-I_z)/(2\sin\pi z)\). The gamma identity \(|\Gamma(1+2it)|^2=2\pi|t|/\sinh(2\pi|t|)\) cancels the hyperbolic factors in both transforms. In each term integrate the leading \(y^{\pm2it}\) four times by parts, costing at most \(16(1+2m)^4\mathcal D(g)/(2|t|)^4\) at series index \(m\) before \((m!)^{-2}\). Their numerical sum without \(16\mathcal D(g)/(2|t|)^4\) is below \(10^4\). At \(|t|\le1\) or \(t=\pm ir\), take the difference by integration in the order. The reciprocal gamma and its derivative at \(1+z\) for \(|z|\le2.3\) are bounded by \(e^{50}\) by the Euler product (split after 6 and use \(\sum_{n>6}n^{-2}\le1/6\) on a radius .1 larger). On the actual paths \(\Re z\ge-7/32\), the factors \(\prod_{h=1}^m(h+z)\) have modulus \(\ge m!/2^m\), and their logarithmic derivative is \(\le2m\). Differentiating \((y/2)^z\) costs \(11+\log(2Y)\) and at most \((2e^{10}Y)^{2r}\) for imaginary \(t\). The removable denominator at 0 is cancelled by the path length. These estimates imply (S2).
+
+Drappeau's test hypothesis is smoothness with vanishing and decay. The finite convolutions used here are at least \(C^6\) with compact support strictly inside \((0,\infty)\). To apply the identity first smooth them further by convolution in log \(y\) with a smooth probability supported in \([-1/j,1/j]\). These approximants converge through six derivatives. For fixed length data the geometric sums are finite on a common compact support. On the spectral side the real spectrum bound above follows from the packet and cusp contractions and the strip before any trace identity is used. The \(T^2\) bound there against the fourth-order decay in (S2) gives absolute summability on dyadic real intervals by Cauchy. The holomorphic factorial tail is summable and at fixed level the exceptional set is finite. This justifies passage to the limit. A slight enlargement of the support in approximants is harmless, or use fixed compact-support Bessel estimates in this limit before imposing (S2) on the exact test.
+
+At infinity put \(E(L,Y,P;a)=\sum_{L\le l\le2L}\sum_{\rm exc}Y^{2r_f}|A_f|^2\) and \(a_t(n)=a_n n^{it}\). Use the 16-fold convolution \(p\) of uniform densities on \([-.01,.01]\) and \(w=1_{[-.5,1.5]}*p\), following \cite{Peng}. The first trace uses \(\phi_Y(y)=p(\log(1000Yy))\), weight \(w(\log(l/L))\) and the same coefficient for both columns. This weight equals 1 on \([L,2L]\) and is nonnegative. The exceptional transform has a common sign and modulus at least \(Y^{2r}/16\). Indeed for real \(|z|\le1/4\) the series gives
+\(J_z(y)=(y/2)^z(1+R_z)/\Gamma(1+z)\) with \(|R_z|\le y^2,\ |\partial_zR_z|\le 3y^2\). The log derivative of gamma on \([.75,1.25]\) has modulus \(<2\), by its series. Thus \(-\partial_z\log J_z\ge\frac12\log(2/y)\) on this support, \(J_{-2r}(y)\ge Y^{2r}/3\), and \(1-J_{2r}/J_{-2r}\ge1-e^{-14r}\). Insert in the same-sign kernel, using \(|\sin\pi r|\le\pi r\), and integrate \(p\). The identity sums the positive geometric moduli including for the diagonal pair of indices.
+
+At \(C_0=PY/L\ge1\), write those moduli as \(lc\). The support gives \(C_0<c<10^5C_0\) since \(m,n\in[P,2P]\) and \(-.66\le\log(l/L)\le1.66\). Fourier-invert \(w\). With \(y=4\pi\sqrt{mn}/(lc)\), the factor \((l/L)^{it}\) becomes \((4\pi/(cL))^{it} m^{it/2}n^{it/2} y^{-it}\). At level \(c\) the remaining \(l\) sum is precisely the infinity trace with test \(\phi_Y(y)(Yy)^{-it}\), up to phase. The two vectors are \(a_{\pm t/2}\), independent of \(c\). Partition \(c\) dyadically without double counting. Use Cauchy on the exceptional terms and the fixed regular bounds above on both traces. In particular
+\[
+ E(L,Y,P;a)\le e^{10^6}(1+\log(2Y))
+ \left[(L+P+C_0)\|a\|^2+
+ \sup_{0\le i\le17,\ t\in\mathbb R}E(2^i C_0,Y,P;a_t)\right],            \tag{S3}
+\]
+with integer \(i\). To see the margins, \(\|p^{(j)}\|_1\le100^j\) through 12, the twisted test costs \(10^{16}(1+|t|)^6\) in \(\mathcal D\), and \(\int|\widehat w(t)|(1+|t|)^6dt<10^{30}\) in angular-frequency convention by 12 integrations by parts. The dyadic real spectrum sums cost \(<10^3 e^{300000}\) after the decay in (S2), and the holomorphic sum costs \(<10^4\). Even \(10^{70}e^{600000+301}<e^{10^6}\) covers these constants with the level partitions and sign factors. 
+
+First use (S3) with \(P\le L^{1-\beta},Y=L^{2-\beta}/P\). On \(L'=2^iL^{1-\beta}\) use (S1), paying \(10^9 L'\max(1,YP/L')^\beta\le2^{17}10^9 L\). This gives \(e^{1.1\cdot10^6}(1+\log(2L))L\|a\|^2\). Next use \(P\le L^{375/512}=L^{(1-\alpha)(1-\beta)}\), \(Y=L^{2-\alpha}/P\). At \(L'=2^iL^{1-\alpha}\) apply the first bound and increase its \(Y\) by a factor \(\le L^{\beta+(1-\beta)\alpha}\) if needed. The net exponent is \(1-\alpha+\beta(\beta+(1-\beta)\alpha)=1-65/16384\). Thus for every \(L\ge1\)
+\[
+ E(L,L^{2-\alpha}/P,P;a)\le e^{4\cdot10^6}(1+\log(2L))^2L\|a\|^2 .     \tag{S4}
+\]

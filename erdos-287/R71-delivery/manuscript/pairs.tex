@@ -1,0 +1,49 @@
+\section{An upper bound for a pair}\label{pairs}
+For distinct marked indices \(j,l\), start from the auxiliary weight
+of Section~\ref{weights}. On the pair of prime events it is at least
+\(\omega(n)\), and its terms are nonnegative on all of \(\mathcal I\).
+The remaining sieving primes for \(T_l\) are \(y<p<z=N^{1/4}\). They are disjoint from \(W\) as \(y>\max(U,D)\). Put \(w=N^{10^{-18}},\ D_s=N^{10^{-8}},\ D_b=N^{b_s-10^{-7}}\), with \(y<w<z\). Use \(g(p)=1/(p-1)\) and write \(V_1,V_2\) for the products of \(1-g\) on \(y<p<w,\ w\le p<z\) respectively.
+
+On the first range take a Selberg square over squarefree \(d\le\sqrt{D_s}\). To see its exact cost put \(h_g(p)=g(p)/(1-g(p))\), \(G=\sum_{d\le\sqrt{D_s}} h_g(d)\) on this support. In \(\sum_{d,e}\lambda_d\lambda_e g([d,e])\) set \(y_r=\sum_{r\mid d}\lambda_d g(d)\). This is \(\sum_r y_r^2/h_g(r)\). Choose \(y_r=\mu(r)h_g(r)/G\). Then \(\lambda_1=1\), and inversion gives \(|\lambda_d|=(h_g(d)/g(d))\sum_{(m,d)=1,m\le\sqrt{D_s}/d}h_g(m)/G\le1\) by including all divisors of \(d\) with each such \(m\) in \(G\). The square has coefficients bounded by \(3^{\omega_{\rm pf}(d)}\) and model \(1/G\). Under independent Bernoulli choices of primes with probabilities \(g\), \(V_1 G\) is the probability that the selected product is at most \(\sqrt{D_s}\). The expected log is at most \(4\log w\) by the factorial estimate in Section~\ref{weights}. Hence \(V_1 G\ge1-8\cdot10^{-10}\). On the second range apply Section~\ref{linear}. The two upper weights are nonnegative and their model is at most
+\[
+ V_1V_2\left(2e^\gamma/(4b_s)+2\cdot10^{-6}\right).
+\]
+This covers the change \(b_s-10^{-7}\) to \(b_s\) by \(1<e^\gamma<2\).
+
+For the signed remainder use the convolution of these two weights with \(\sigma_e\). The Rosser support in Section~\ref{linear} implies \(p_1\cdots p_{i-1}p_i^2<D_b\) for every \(i\), at even \(i\) by its predecessor. It has at most \(10^{18}=B_0\) slots since \(p_i\ge w\). Discard dyadic boxes containing no admissible tuples. In every remaining box, the analogous product of upper endpoints costs at most \(2^{B_0+2}D_b\le N^{b_s}/D_s\). Greedy assignment to two capacities of this product always succeeds because a failure would make the preceding product times the square of the next endpoint exceed the total capacity. First reserve \(D_s N^{4\delta^2}\) from the larger capacity of a split of \(N^{b_s+4\delta^2}\), possible since \(10^{-8}+4\delta^2<(b_s+4\delta^2)/2\). The Rosser assignment now applies. Larger capacities can be shrunk to that product, since \(b_s+4\delta^2=.541699098304<b\) and \(x\ge N\).
+
+On each box detect ordering and all odd support inequalities by rounding \(\lceil N^3\rceil\log p\) down in \(\mathbb Z/\lceil N^6\rceil\mathbb Z\). The distance from an integer product to \(\lceil D_b\rceil-1/2\) is at least \(1/2\), giving log gap \(\ge1/(4N)\) in the only near case. The sum of rounding errors is \(<(B_0+3)/N^3\), and the same comparison separates ordered distinct primes. The interval Fourier norms are \(\le10v_N\) by the geometric sum, so all coefficients and boxes together cost \(\le(100v_N)^{4B_0}\) before assigning the factors. For a squarefree product in one factor, ordered slot assignments cost \(\le j!\le2^{jB_0}\) at \(j\) slots. Both small weights and the allocations are covered by \(\mathrm d^{8}\) on top of \(\mathrm d^{B_0}\). This proves precisely the normalized split in (D1) without choosing any \(q\) or root.
+
+For \(p=T_j(n)\) the conditions are \(p\equiv1\bmod A_j W,\ p\equiv1-A_j/A_l\bmod t\), and the separate labelled root modulo \(q=\prod_{i\ne j,l}[d_i,d_i']\le N^{2\delta}\). The first equivalence uses \(W\mid n\), and the change of variable is bijective in this progression. Collisions of roots make a term vanish. A fixed label determines the coordinate at each prime, leaving three nonempty choices of occurrence. Hence \(|\gamma|\le3^{\omega_{\rm pf}(q)}\le\mathrm d(q)^2\), independently of \(t\). Thus (D1) applies at both endpoints, with all signs retained.
+In this application \(t=de\), where \(d\) comes from the last two
+ranges. We have \((de,qFp_0)=1\) on nonzero terms. All ordinary
+and auxiliary tuples exclude primes dividing \(W_+\), and
+\((q,Fp_0)=1\). The split can therefore be normalized on squarefree
+values before imposing \((q,t)=1\). Restoring its cost at the two
+endpoints and in at most \(2v_N\) dyadic \(q\)-blocks gives an error
+bounded by
+\[
+ 160DNv_N(100v_N)^{4B_0}\exp(-v_N^{.01}/4)<E/4.
+\]
+In these comparisons use \(\log[640\cdot10^8 DW k^{4k}v_N^{k+1}(100v_N)^{4B_0}]\le v_N^{.001}\) by (D0). Even twice this allowance is \(<.001v_N\).
+
+For replacing the main model by the product of the auxiliary moment and sieve model, a shared prime of \(q\) and a remaining sieve divisor exceeds \(y\) and has two reciprocal factors. Before Fourier decomposition the ordinary sieve weights cost at most \(3^{\omega_{\rm pf}(d)}\), the \(q\) labels together at most \((3k)^{\omega_{\rm pf}(q)}\), and the auxiliary square at most \(3^{\omega_{\rm pf}(e)}\). Sum the unrestricted reciprocal weights at all other primes using \(\sum_{p\le N}1/(p-1)\le1+3\log(1+v_N)\) by the zeta Euler product, and \(\sum_{p>y}(p-1)^{-2}\le 2/y\). The resulting cost is at most \(N(100k/y)(20v_N)^{25k}<E/10\), using the progression length divided by \(\varphi(A_jW)v_N\) and \(y=e^{v_N^{1/3}}\). The auxiliary error times the sieve model costs \(<3E/100\).
+
+We have the exact cancellation
+\[
+ B_+\prod_{p\le y,\ p\nmid W_+}(1-1/p)=v_N\prod_{p\le y}(1-1/p).
+\]
+Since \(1-g(p)\le1-1/p\), equation (M4) at the strict upper endpoint
+gives
+\[
+ B_+ R_y\prod_{p\le y,\ p\nmid W_+}(1-1/p)V_1V_2
+ \le4e^{-\gamma}(1+4k/y)(1+1/\log^2 z).
+\]
+Both corrections are \(<1+10^{-8}\). Multiplying by the upper-sieve
+model, the coefficient of \(\mathcal H_+L_2\) is at most
+\((2/b_s+8\cdot10^{-6})(1+10^{-8})^2(1+10^{-6})<2/b_s+.0003\),
+including the Fourier error and using \(\omega_0\le1\). The additive
+errors total \(<.4E\). This proves
+\[
+ P_{jl}\le(2/b_s+.0003+u)\mathcal H_+ L_2 .\tag{O2}
+\]

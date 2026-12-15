@@ -1,0 +1,69 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,textwidth=163mm,textheight=248mm,footskip=11mm]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,graphicx,microtype}
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\hypersetup{pdftitle={A quantitative tail bound for denominator gaps in Egyptian fractions},
+ pdfsubject={An effective large-maximum argument for Erdos problem 287 and a machine-checked finite core}}
+\setlength{\emergencystretch}{2.7em}
+\setlength{\parskip}{.18em}
+\setcounter{tocdepth}{1}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\ex}{\mathrm{exp}}
+\newcommand{\kg}{\kappa_k}
+\newcommand{\sg}{S_{\rm geo}}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\di}{\operatorname{diag}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\Li}{\operatorname{Li}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Var}{\operatorname{Var}}
+\title{\bfseries A quantitative tail bound for denominator gaps\\ in Egyptian fractions}
+\author{}
+\date{Working manuscript \enspace$\cdot$\enspace 15 December 2026}
+\begin{document}
+\maketitle
+\vspace{-1.6em}
+\begin{abstract}
+We give an explicit large-maximum argument for Erd\H{o}s problem 287. In the
+26-group method of Peng we change the factor grouping, the integer template
+and the distribution argument. At most one prime is excluded before the template
+is chosen. This permits a finite-height exceptional-zero argument for the
+actual progression moduli. We use the signed weight-zero Kuznetsov formulas
+and the Kim--Sarnak eigenvalue bound. The resulting cutoff has third binary
+logarithm between \(10050089.384351\) and \(10050089.384352\).
+The companion Lean development proves the finite construction, the grouping
+criterion, continuous exponent bounds, the moment-to-occupancy implication
+and scale inequalities. The analytic estimates remain paper arguments.
+The interval of smaller maxima is outside the theorem.
+\end{abstract}
+\tableofcontents
+\input{setup}
+\input{geometry}
+\input{characters}
+\input{means}
+\input{trace}
+\input{completion}
+\input{dispersion}
+\input{twolabels}
+\input{powers}
+\input{linear}
+\input{weights}
+\input{pairs}
+\input{conclusion}
+\input{appendix}
+\input{references}
+\end{document}

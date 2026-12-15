@@ -1,0 +1,94 @@
+\section{A linear sieve on the required branch}\label{linear}
+Consider \(y=\exp(v_N^{1/3}),\ w=N^{10^{-18}},\ z=N^{1/4}\)
+and \(D_b=N^{b_s-10^{-7}}\). The auxiliary square will handle primes
+through \(y\), a short Selberg weight those between \(y\) and \(w\),
+and the following upper weight the range \([w,z)\). We use the
+odd-prefix construction of the linear sieve as in \cite{Peng}. For background on the linear-sieve
+remainder and explicit forms of the linear sieve see \cite{Iw,BJS}.
+The proof below keeps the numerical error through the continuum limit.
+For the least argument of (M4) occurring here or in (M2),
+\(\log t\ge e^{10^6}\) follows from (D0).
+Use \(g(p)=1/(p-1)\), \(V(b)=\prod_{w\le p<b}(1-g(p))\). The local difference from \(1-1/p\) in the log is bounded by \(4/p^2\). Thus for all \(w\le a\le b\le z\), with \(\epsilon=10^{-20}\),
+\[
+ (1-\epsilon)\frac{\log b}{\log a}
+ \le V(a)/V(b)\le (1+\epsilon)\frac{\log b}{\log a}.                 \tag{L1}
+\]
+By (M4), \(2\exp(-(\log w)^{1/3}/4)+8/(w-1)<\epsilon/2\). The use of a two-sided bound will let us integrate only on the required branch of an odd step.
+
+\subsection{Exact prefixes and a continuous comparison}
+
+On a squarefree product \(p_1>\cdots>p_j\) in the range \([w,z)\), use coefficient \((-1)^j\) when
+\[
+ p_1\cdots p_{i-1}p_i^3<D_b\qquad\text{for every odd }i\le j,
+\]
+and zero otherwise. Include the empty product. This majorizes the sifted indicator pointwise. In the unrestricted inclusion–exclusion, all terms with the same first failed prefix of length \(n\) sum to minus its divisor indicator times the indicator that no smaller sieving prime divides the integer, since \(n\) is odd. Thus the truncated sum is nonnegative. In the multiplicative model the omitted sum per first failure is \(-g(p_1\cdots p_n)V(p_n)\).
+
+For recursion let \(T_n(D,b)\) denote the positive sum of these model costs using primes in \([w,b)\), tests at all earlier positions of the same parity as \(n\), and failure at \(n\). Normalize \(G_n=T_n/V(b)\), \(s=\log D/\log b\), with \(s\ge1\) for odd \(n\) and \(s\ge2\) for even \(n\), \(w\le b\le z\). Then \(G_1=0\) for \(s\ge3\), otherwise \(G_1=V(\max(w,D^{1/3}))/V(b)-1\). For \(n\ge2\) put \(u=s\) for \(n\) even, \(u=\max(s,3)\) for \(n\) odd. Then
+\[
+ G_n(D,b)=\sum_{\substack{w\le p<b\\ t_p=\log D/\log p>u}}
+          \frac{g(p)V(p)}{V(b)}G_{n-1}(D/p,p).
+\]
+Indeed the next \(s\) is \(t_p-1\) in its required domain. For odd \(n\) the strict inequality is precisely the first passed test. Define
+\[
+ f_1(s)=(3-s)_+/s,\qquad
+ f_n(s)=\mathcal T_n f_{n-1}(s),\qquad
+ \mathcal T_n H(s)=s^{-1}\int_{u}^{\infty} H(t-1)\,dt .
+\]
+These functions are nonnegative and decreasing on their respective domains (allowing equality).
+
+Use the envelope
+\[
+ h(s)=
+ \begin{cases}
+ e^{-2}(1+(2-s)/20),&1\le s\le2,\\
+ e^{-s},&s\ge2 .
+ \end{cases}
+\]
+Then \(f_1\le16h\) and \(\mathcal T_n h\le c_n h\), with \(c_n=81/80\) for even \(n\), \(20/21\) for odd \(n\ge3\). For \(s\ge3\) the ratio is \(e/s\). For odd \(n,\ 2\le s\le3\) it is \(e^{s-2}/s\), and on \([1,2]\) it is \(1/(s(1+(2-s)/20))\). For even \(n\) and \(2\le s\le3\) it equals
+\[
+ \frac{e^{s-2}}s\left(4-s+(3-s)^2/40\right).
+\]
+The first term is at most 1 since \(1-1/s-1/(4-s)\le0\) in its log derivative, and the second is decreasing with maximum \(1/80\). Hence the two-step norm ratio is \(\le27/28\). For \(C_1=16,\ C_n=c_n C_{n-1}\), \(\sum C_n<1100\), and \(f_n\le C_n h\).
+
+\subsection{Evaluation of the continuum constant}
+
+For \(s\ge1\) put \(G(s)=s(1+\sum_{\rm odd} f_n(s))\). For \(s\ge2\) put \(g_0(s)=s(1-\sum_{\rm even} f_n(s))\). Extend each by zero to the left. Write \(C=G(1),\ D_*=g_0(2)\). The recurrence gives \(G=C\) on \([1,3]\) and
+\[
+ G'(s)=g_0(s-1)/(s-1)\quad(s>1),\qquad
+ g_0'(s)=G(s-1)/(s-1)\quad(s>2)
+\]
+away from the isolated breakpoints. The envelope justifies passage to the sums via absolute convergence of the integrals. There is no assumption on \(D_*\). For \(U_\pm=G\pm g_0\), let \(a_\pm(t)=\int_1^\infty U_\pm(s)e^{-ts}\,ds/s\), \(t>0\). Integration by parts with the jumps at 1 and 2 gives
+\[
+ -t a_\pm'(t)=C e^{-t}\pm D_* e^{-2t}\pm e^{-t}a_\pm(t).
+\]
+For the minus sign, \(U_-(s)=O(s e^{-s})\) above 2. The value and first derivative at zero therefore give \(a_-(0)=C-D_*\) and \(-a_-'(0)=-C+2D_*+a_-(0)-a_-'(0)\). This forces \(D_*=0\). For the plus sign the linear ODE and \(a_+(+\infty)=0\) give
+\[
+ C+a_+(t)=C\exp\left(\int_t^\infty e^{-y}dy/y\right).
+\]
+Here \(a_+(t)=2/t+O(1)\) at zero since \(U_+(s)=2s+O(se^{-s})\) above 2. Also \(\int_t^\infty e^{-y}dy/y=-\gamma-\log t+o(1)\) by integration by parts against \(\log y\). It follows that \(C=2e^\gamma\). In particular for \(1\le s\le3\),
+\[
+ 1+\sum_{\rm odd} f_n(s)=2e^\gamma/s.                                \tag{L2}
+\]
+
+\subsection{Discrete error}
+
+If \(D^{1/u}\le w\), the recursive prime sum vanishes. Otherwise the measure with masses \(g(p)V(p)/V(b)\) on the \(t_p>u\) has cumulative mass through \(t\ge u\) equal to
+\[
+ \{V(\max(w,D^{1/t}))-V(D^{1/u})\}/V(b)
+ \ \le\ (1+\epsilon)(t-u)/s+2\epsilon u/s.
+\]
+The identity uses \(g(p)V(p)=V(p)-V(p+0)\). In the inequality the upper cutoff at \(w\) only decreases the first upper estimate from (L1). Consequently for any nonnegative continuous decreasing \(H\) with convergent tail integral the weighted sum of \(H(t_p-1)\) costs at most
+\[
+ (1+\epsilon)\mathcal T_n H(s)+2\epsilon(u/s)H(u-1)
+\]
+by layer cake. We have \(u/s\le3,\ h(u-1)/h(s)\le3\). For \(G_1\) the excess over \(f_1\) is at most \(3\epsilon/s\) on \([1,3]\), hence \(100\epsilon h\). By induction
+\[
+ G_n(D,b)\le f_n(s)+E_n h(s),\quad E_1=100\epsilon,\quad
+ E_n=(c_n+20\epsilon)E_{n-1}+20\epsilon C_{n-1}.
+\]
+In this formula \(\epsilon\mathcal T_n H+2\epsilon(u/s)H(u-1)\) costs at most \(20\epsilon\|H/h\|_\infty h(s)\). Consecutive factors \(c_n+20\epsilon\) have product \(<.97\) and each is \(<1.02\), so \(\sum E_n\le70(100+20\cdot1100)\epsilon<2\cdot10^{-14}\).
+
+For \(s=4(b_s-10^{-7})\) strictly between 2 and 3, the upper Rosser model is therefore at most
+\[
+ V(z)\left(\frac{2e^\gamma}{4(b_s-10^{-7})}+2\cdot10^{-14}\right).
+\]

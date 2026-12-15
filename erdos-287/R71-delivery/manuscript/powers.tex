@@ -1,0 +1,98 @@
+\section{Power comparisons and the cost of summation}\label{powers}
+We record enough of the exponent calculation to reproduce it using
+only rational arithmetic. Write \(q_0=\theta,\ Q=x^\theta\),
+\(\xi\) for the modulus block exponent and
+\(s'=\xi-\rho\) for the ideal exponent of \(S\). The four variables
+in order are \(q_0,\xi,z,\rho\). Use
+\[
+ \begin{gathered}
+ 0\le q_0\le2\delta,\qquad l_0=1/2-q_0-\tau\le \xi\le b,\qquad
+ \sigma=.2891+(\xi-l_0)/3,\\
+ \xi-s_0\le\rho\le b-s_0,\qquad
+ \begin{cases}
+ \sigma\le z=m\le q_0+\xi,\quad s_0=\sigma-3q_0-\tau&\text{in I},\\
+ 1-3\sigma\le z=\nu\le 1/4,\quad s_0=\nu-\tau&\text{in II}.
+ \end{cases}
+ \end{gathered}
+\]
+Let \(m,\nu\) be the ideal exponents of \(M_b,V\) with \(m+\nu=1\).
+In the following display all entries are exponents, including
+\(K=\nu-s'\). Let \(h=q_0+\rho+s'-m\) in I. In II use
+\(h=2q_0+2\rho+s'-m\) and \(h=2q_0\) separately.
+The determinant-zero count is \(d_0\), the squared outer prefactor
+is \(f\), the coefficient norm is \(a\) and the target is \(t\).
+Thus the logarithmic entries are
+\[
+\begin{array}{c|cc}
+ &\mathrm{I}&\mathrm{II}\\ \hline
+ (U,V',T',C,D') & (q_0,2\rho,\rho+h,s',\nu)&(q_0+2\nu,q_0,K+\nu+h,\rho+\nu,\rho)\\
+ f&1+q_0+m-2\rho-s'&2q_0+K+m+1-2\rho-2s'\\
+ d_0&q_0+s'+\nu+\rho+h&K+2q_0+2\rho+2\nu+h\\
+ a&\rho+h-q_0/2&\nu+h-q_0\\
+ t&1&m+2\nu-s'
+\end{array}
+\]
+Write \(l=U+V',\ p=V'+C-D'\).
+For the four costs in order compute \((f+e)/2-t\) with
+\[
+ \begin{aligned}
+ e_{\rm diag}&=d_0,\qquad e_{\rm zero}=a+D'+(U+T')/2,\\
+ e_{\rm reg}&=a+D'+U+(V'+p)/2,\qquad
+ e_{\rm exc}=e_{\rm reg}+\tfrac7{64}
+ \begin{cases}2C+V'-31l/16&\mathrm{I},\\2C-U&\mathrm{II}.\end{cases}
+ \end{aligned}
+\]
+The actual nonzero estimate uses the larger of the last two. Each
+quantity is affine, with affine endpoints depending on the earlier
+coordinates only. Maximizing first in the last coordinate and working
+backwards reduces the calculation to sixteen corners. For the auxiliary
+tests involving \(\max(0,p)\) check both affine pieces. The following
+are outward upper bounds for the error relative to \(x\) in I and
+to \(R_*\) inside the first square in II, after the last square root.
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Term&I&II natural&II padded\\\midrule
+Diagonal &$-.000000000025$&$-.0001319999$&$-.02045799$\\
+Completed zero &$-.026841$&$-.14344$&$-.17393$\\
+Regular &$-.00441899$&$-.03902$&$-.05935$\\
+Exceptional &$-.0000200546$&$-.0071826$&$-.0275086$\\\bottomrule
+\end{tabular}
+\end{center}
+The companion certificate D01--D27 includes the auxiliary tests and the
+counterfactual extra factor of \(Q\) in (T3). In ordinary lengths the
+bounds are as follows.
+
+For reproducibility let \(Q,R,S\) be the lengths of \(q\),\(r\),\(s\). Ideal Type I has \(M_b V=x,\ H_0=QRS/M_b\). The exponent of \(QH_0/R\) is at most \(-\tau\), and \(R/Q\ge x^{.2109}\). The completed \(L=QR^2\) and \(P_0=R^2SM_b/x\) satisfy
+\(\max(1,P_0)/L^{375/512}\le x^{-.02755}\). Type II has \(K=V/S,\ H_0=Q^2 R^2 S/M_b\). Then \(Q^4/S\le x^{-.08575}\), \(Q^2H_0/S\le x^{-.0023599}\). Thus after keeping \(H_*=\max(a_x^3H_0,Q^2)\) with the actual lengths, \(Q^2H_*\le S\). For both types at ideal lengths the Poisson ratio \(\max(1,P_0)/L\le x^{-.09}\), the absolute determinant length relative to \(L\) is \(\le x^{-\tau}\), and \(C/\sqrt U>x^{.24}\) in spectral variables. In Type II \(\nu>.089,\ s'>.089,\ M_b\ge x^{.75}\) at ideal lengths, so \(F g s\le V e^{-3\sqrt v}\) for \(g\le e^{4v^{1/16}}\), and \(u s q_1r_1<x^{.56}\) for \(u\le e^{v^{1/16}}\). In particular the short character estimate is used on an actual long enough factor, and the mixed Poisson cutoff has a power margin.
+
+We now allow for all length perturbations. Write \(a_x=x^{10^{-18}},\ b_x=x^{10^{-23}}\).
+
+\par\smallskip\noindent\textbf{1.} Work first with actual dyadic lengths. All stripped factors and their enumeration are bounded by (D2) as specified in the two box proofs. For spectral \(U,V',C,D'\) the additional multiplicative change from stripping, rescaling and passing to dyadic blocks is between \(b_x^{-10}\) and \(b_x^{10}\) per variable. This includes factors \(BF,\ell^2,\Delta,\ell_i\), the rough divisor and the fixed \(A\). To see this for the product variables, for example \(u=\Delta q_1\ell_1 nn'\) has size within a factor \(8\Delta\ell_1\) of \(QV^2\) in either direction. A split into at most \(O((2+v)^2)\) dyadic \(u\) and \(v'\) blocks makes the two supports exact. \(c\) and \(d\)' use the smooth intervals of ratio four directly. The upper length of the determinant has the same extra \(b_x^{10}\) allowance \emph{in addition to} the padded or natural cutoff. Its dyadic subblocks need only an upper bound.
+\par\smallskip\noindent\textbf{2.} Relative to the actual unstripped formulas, the completed prefactor \(D'U\sqrt{V'P_0}\), \(P_0=V'C/D'\), costs at most \(b_x^{40}\). The arguments of the exceptional multipliers cost at most \(b_x^{80}\), before taking powers \(7/64\). Logs, dyadic partitions, signs, \(e^{10^7}\), level divisor counts and the zero-term constant cost \(<b_x^{20}\) by (D2). The upper frequencies are at most \(10a_x^3\max(1,P_0)\), and \(P_{\rm freq},T_{\rm freq}\le a_x^5 L\), using the margins above. Thus \(Y_{\rm trace}\ge a_x^{-5}C/\sqrt U>10^7\). The factors \(\sqrt{(1+P_{\rm freq}/L)(1+T_{\rm freq}/L)}\le 2a_x^5\). The zero term involves a square root of the cutoff. The cost per unit norm on either part, including the change from \(H_0\) to \(a_x^3 H_0\) in the natural branch, is \(<a_x^{10}\). The tails \(x^{-270}\) per norm and \(x^{-100}\) per configuration save at least \(x^{-60}\) after polynomial prefactors here (the five lengths are \(<x^3\), Cauchy prefactors \(<x^{10}\), norms \(<x^{10}\)).
+\par\smallskip\noindent\textbf{3.} For I the squared prefactor costs \(a_x^{30}\) and the norm at most \(a_x^3 b_x^{20}\), after the compensation for \(H_*<Q\). The diagonal costs \(a_x^3 b_x^{40}\) besides its prefactor. For II the squared prefactor in (T3) costs \(b_x^{200}\), the squared norm (T4) costs \(4 b_x^{60}a_x^6\), and the determinant zero costs \(b_x^{40}a_x^3\). These and all spectral costs fit \(a_x^{60}\) prior to taking the last square root. In particular \(b_x^{10000}<a_x\).
+\par\smallskip\noindent\textbf{4.} Each physical \(M_b,V,R,S\) differs from its ideal value by at most \(a_x^5\), even at an I frequency clipped to \(m=\theta+\xi\), since the ratio of the actual product to \(x\) is in \([e^{-2v^{.02}},1]\), and a retained \(h\) forces \(M_b\le a_x^3 QRS\). These perturbations preserve all auxiliary tests above (their log errors are \(<100\cdot10^{-18}\)). Replacing lengths in the relative monomials costs at most \(a_x^{200}\), using absolute degree at most 40. For example the II prefactor has degree at most 10, the norm before squaring at most 9, the completed regular factor at most 9, the exceptional multiplier at most 2, and dividing by \(R_*^2\) adds 8. These bounds follow by substituting \(K=V/S\) and one natural or padded cutoff. The I fourth-power monomials have absolute degree \(<20\). We reserve \(a_x^{1000}\) overall, with \(1000\cdot10^{-18}<\tau/4\). Every entry therefore retains \(\ge\tau/4\) in the saving exponent. The absolute exponential errors in the earlier stages are charged separately, never multiplied by \(a_x^{1000}\).
+
+\subsection{Simultaneous corner}
+
+At \(\theta=2\delta,\ \xi=b\), let \(\sigma\) be the local splitting value, \(d'=(7/32)(31/16)\), \(D'=4-2d'\). The I exceptional fourth-power exponent at \(m=\sigma,\ \rho=b-\sigma+3\theta+\tau\) and II natural diagonal at \(\nu=1-3\sigma,\ \rho=b-\nu+\tau\) are
+\[
+ (14-7d')2\delta+(4+7/16-2d')b-1-D'\sigma+(3-2d')\tau,
+ \qquad 6\delta+b+1.5\sigma-1+1.5\tau .
+\]
+Add \(2D'/3\) times the second to the first, retaining the full \(\tau\) term. Negativity requires
+\[
+ 8877\delta+1457b+1358\tau<794,
+\]
+with slack .0915519321 for the chosen row. The II diagonal exponent at this capacity and at arbitrary \(\xi\) contains \(1.5\sigma-\xi/2\), constant along the chosen slope \(1/3\). Thus the low and high \(\xi\) cases have the same critical value. An additional factor of \(Q\) inside the square at the high corner would change the relative exponent to \(+.0003920001\).
+\subsection{Completion of the signed estimate}
+We finish Proposition~\ref{signed}. Insert the two box bounds, count the
+Fourier and interval costs, and add the earlier errors. The signed
+discrepancy divided by \(x\) is at most
+\[
+ e^{-Z/6}+x^{-1/2}+E_0(e^{-v^{.02}}+e^{-v^{.01}/2})+
+ e^{12v^{.01}}\left(e^{-v^{1/30}/4}+e^{-v^{1/16}/40}\right).
+\]
+Here the discarded products and bands include their divisor factors.
+In (D0), \(v^{1/30}/4,v^{1/16}/40>14v^{.01}\),
+\(\log E_0<v^{.01}/100\) and \(Z/6>2v^{.01}\).
+The sum is \(<e^{-v^{.01}/4}\), proving (D1).
