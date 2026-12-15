@@ -1,0 +1,31 @@
+# Sparse Egyptian fractions on a prescribed lattice
+
+**DCYYSOFT** · Research preprint · 15 December 2026
+
+[Read the paper (PDF)](Sparse-Egyptian-Fractions.pdf) · [LaTeX source](Sparse-Egyptian-Fractions.tex)
+
+How few denominators can serve an entire interval of rational targets? The same set must work for every target, although each target may use a different subset.
+
+Let $D=4M^{2/3}$ and let $\Lambda$ be the least common multiple of the positive integers up to $D$. Choose a nonempty set $H$ of integers in $[M/2,M]$ and put $h=\sum_{n\in H}1/n$. We require every multiple of $1/\Lambda$ in $[h/3,2h/3]$ to be a reciprocal subset sum of $H$.
+
+The manuscript gives the following asymptotic for the minimum size, where $u>1$ satisfies $u^5=u+1$.
+
+$$
+\min |H| \sim \frac{4M^{2/3}}{\log(u+u^{-2})}.
+$$
+
+The paper also studies the distribution of near minimizers and shows how to impose parity and prime-power restrictions on the denominators and their neighbors while retaining the leading constant. The bounds on the remainder have different orders.
+
+## Verification and scope
+
+This is an AI-assisted preprint. OpenAI models contributed to mathematical development, drafting and internal checks. The manuscript has not undergone journal peer review. Work on a Lean formalization of the finite counting argument is in progress. This version makes no claim of machine verification or of solving Erdős problem 287.
+
+## Build
+
+The source includes its bibliography. With Tectonic 0.17.0 installed, run
+
+```sh
+tectonic --untrusted Sparse-Egyptian-Fractions.tex
+```
+
+The first build may fetch TeX resources. To verify the distributed files on macOS, run `shasum -a 256 -c SHA256SUMS` before rebuilding.

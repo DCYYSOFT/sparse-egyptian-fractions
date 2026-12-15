@@ -1,0 +1,557 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.06in,top=1.05in,bottom=1.08in,headheight=15pt,headsep=18pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{RGB}{25,54,76}
+\definecolor{link}{RGB}{17,91,105}
+\usepackage[colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,
+  pdftitle={Sparse Egyptian fractions on a prescribed lattice},
+  pdfauthor={DCYYSOFT},pdfsubject={Sharp cardinality and stability for reciprocal subset sums}]{hyperref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{DCYYSOFT}}
+\fancyhead[R]{\small\color{ink}\textit{Sparse Egyptian fractions on a prescribed lattice}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\renewcommand{\abstractname}{Abstract}
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{1.8em}
+\clubpenalty=5000
+\widowpenalty=5000
+\displaywidowpenalty=5000
+\raggedbottom
+\newtheoremstyle{main}{9pt}{9pt}{\normalfont}{}{\bfseries\color{ink}}{.}{.55em}{}
+\theoremstyle{main}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\sect}[1]{\section{\texorpdfstring{\color{ink}#1}{#1}}}
+\newcommand{\parthead}[1]{\par\medskip\noindent{\bfseries\color{ink}#1.}\enspace\ignorespaces}
+\newcommand{\lcm}{\operatorname{lcm}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries\color{ink} Sparse Egyptian fractions on a prescribed lattice\par}
+\vspace{6pt}
+{\large Sharp cardinality, stability and forbidden neighbors\par}
+\vspace{12pt}
+{\large\scshape DCYYSOFT\par}
+\vspace{3pt}
+{\small 15 December 2026\par}
+\end{center}
+\begin{abstract}
+Let \(D=4M^{2/3}\) and let \(\Lambda\) be the least common multiple of the positive integers up to \(D\). We ask how few distinct denominators in \([M/2,M]\) suffice to represent, by reciprocal subset sums, every point of \(\Lambda^{-1}\mathbb Z\) in the middle third of the range of those sums. The minimum is \((C^{-1}+o(1))D\), where \(C^{-1}=1.556461234\ldots\). The same asymptotic holds for even divisors of \(\Lambda\) subject to prime-power exclusions on each denominator and its neighbors. A finite entropy estimate forces every asymptotically optimal set to concentrate at the two endpoints in a unique proportion. We bound the excess over \((\log\Lambda)/C\) from both sides. The construction controls weight and residue simultaneously in each large prime layer, then uses sixth powers to complete the exact sum.
+\end{abstract}
+\sect{The problem and main results}
+A single set of denominators can produce many distinct reciprocal sums. Requiring those sums to contain every point of a specified lattice in an interval is more restrictive. We study the cost in cardinality when the denominators must also lie within a factor of two of one another. The target interval moves with the set itself.
+
+All logarithms are natural except \(\log_2\), which denotes base two. Let \(M\ge2\) be an integer, \(X=\log M\), \(D=4M^{2/3}\), and write
+\[
+ \Lambda=\operatorname{lcm}(1,\ldots,\lfloor D\rfloor),\qquad
+ \Psi=\log\Lambda,\qquad R(H)=\sum_{n\in H}1/n .
+\]
+Write \(P^*(n)\) for the largest prime power dividing \(n\), with \(P^*(1)=1\). For \(b=2,10\), let
+\[
+ F_b=\{1\le n\le M:P^*(n)>M/X^b\}
+ \ \cup\ \{1\le n\le M:\ell^a\mid n\text{ for some prime }\ell,\ a\ge2,\ \ell^a>D\}.
+\]
+
+A nonempty set \(H\) of integers in \([M/2,M]\) has \emph{central coverage} if, writing \(h=R(H)\),
+\[
+  k\in\mathbb Z,\quad \Lambda h/3\le k\le2\Lambda h/3
+   \quad\Longrightarrow\quad
+   \exists J\subseteq H\quad R(J)=k/\Lambda . \tag{CC}
+\]
+Let \(m_0(M)\) be the minimum cardinality under (CC) alone. For \(m_b(M)\), \(b=2,10\), impose also that every \(n\in H\) is even, \(n\le M-2\), \(n\mid\Lambda\), and \(n-1,n,n+1\notin F_b\). An empty class has minimum \(+\infty\).
+
+Define
+\[
+ g(z)=\log(1+e^{-z})+z/3,\qquad
+ g(z_0)=g(2z_0)=C,\qquad \tfrac12\log 2<z_0<\log 2 .
+\]
+The root exists and is unique. Indeed \(g'(z)=1/3-1/(1+e^z)\), so \(g(z)-g(2z)\) decreases strictly between the stated endpoints, with opposite signs there. Set
+\[
+ x_j=(1+\exp(jz_0))^{-1}\quad (j=1,2),\qquad
+ A_*=(x_1-1/3)+2(1/3-x_2),\qquad \theta=2(1/3-x_2)/A_* .
+\]
+Here \(x_2<1/3<x_1\), so \(A_*>0\) and \(0<\theta<1\). Numerically
+\[
+ z_0\simeq0.4640903933,\quad C\simeq0.6424830750,\quad
+ C^{-1}\simeq1.5564612345,\quad \theta\simeq0.6551315033 .
+\]
+
+\begin{theorem}[Minimum size]
+For all sufficiently large \(M\), \(m_0\le m_2\le m_{10}<\infty\). Each of these three minima satisfies
+\[
+ m_b=(C^{-1}+o(1))D,\qquad
+ \frac{D^2\log D}{M}\ll C m_b-\Psi\ll\frac{D}{\log X}
+ \qquad (b=0,2,10). \tag{T1}
+\]
+A single set at a given \(M\) serves every target in (CC). For either restricted class, every such set has \(\operatorname{lcm}(H)=\Lambda\) for large \(M\). Its points are pairwise nonadjacent and at distance at least two from both \(m\) and \(M\) simultaneously for every integer \(M/e^2<m\le M/e+1\), since \(M/2-M/e-1>2\) eventually.
+
+\end{theorem}
+The exact order of the remainder in (T1) remains open. The finite lower estimate~(2.5) is stronger for even denominators.
+\begin{theorem}[Stability]
+For any sequence \(M\to\infty\) and any nonempty sets \(H\subseteq[M/2,M]\cap\mathbb Z\) satisfying (CC) and \(r/D\to C^{-1}\), where \(r=|H|\), the empirical distribution of \(M/n\) converges to
+\(\theta\delta_1+(1-\theta)\delta_2\). In particular, for every fixed \(0<\rho<1/4\),
+\[
+ \frac{|H\cap[(1-\rho)M,M]|}{r}\longrightarrow\theta,\quad
+ \frac{|H\cap[M/2,(1/2+\rho)M]|}{r}\longrightarrow1-\theta .
+\]
+In addition, \(Mh/D\to (2-\theta)/C\simeq2.0932356806\). Thus \(h\sim [4(2-\theta)/C]M^{-1/3}\), with coefficient approximately \(8.3729427225\). For actual minimizers, the two fraction errors are \(O((\log X)^{-1/2}+1/(\rho\log X))\) uniformly for \(0<\rho<1/4\). For arbitrary near minimizers the error is bounded in terms of their own deficit in~(2.4).
+\end{theorem}
+
+\subsection{Relation to earlier work}
+For \(y\ge1\) write \(K_y=\lcm(1,\ldots,\lfloor y\rfloor)\).
+Chen \cite[Theorem 3.2]{ChenI} constructs a fixed set of divisors of \(K_y\) representing every point of \(K_y^{-1}\mathbb Z\) in \([1/4,1/2]\), with largest denominator \(O(y(\log y)^{12})\). His Theorem 1.4 optimizes height. The reduction modulo a prime near \(y\) in its proof also underlies our count of multiples in Section~2.3.
+Chen \cite[Lemma 3.1]{ChenII} obtains disjoint sets on a prescribed grid with vanishing reciprocal mass. Both constructions already imply coverage of the middle third of their own ranges, as we explain in Section~11. A further adaptation gives mass asymptotic to any prescribed positive constant times \(y^{-1/2}\). Our question concerns the cost of simultaneous coverage at a prescribed dyadic location.
+
+For an interval with endpoints in fixed proportion, Chen \cite[Lemma 3.1]{ChenIII} obtains central coverage on the lattice determined by a pruned set, starting with at least \(cM(\log M)^{-1/20}\) denominators for fixed \(c>0\). Chen and Ai \cite[Theorem 1.1 and Lemma 9.1]{CA} give a multivariate local limit theorem with a dense set of reserved denominators and a modular coverage theorem allowing deletions. Li and Zhang \cite[Proposition 3.6]{LZ} extract a lattice interval from a set of large reciprocal mass. Croot \cite[Proposition 2]{Croot} and Liu and Sawhney \cite[Lemma 4.1]{LS} use smooth denominators to represent prescribed rational targets. These results differ in the source of the lattice, the range of the target or the cost assigned to the supporting set.
+
+The entropy argument for arbitrary positive weights in the proof of Conlon et al.\ \cite[Lemma 1]{CF} yields the basic tilted bound in Section~2.1. We sharpen it by counting an antichain and quantify both the concentration of weights and the proportions at the endpoints. The strategy of extending a large set of residues to the entire group by additional choices has a precedent in Erd\H{o}s and R\'enyi \cite[Section 2, Theorem 2]{ER}. Here a single set of extra choices must work for many simultaneous cardinality constraints under a nonuniform sampling law.
+
+\subsection{Plan of the proof}
+The large primes \(p\in(\sqrt M,D]\) account for the leading cost. For each such prime we choose denominators \(pj\) in two short windows. A subset of the block must realize any prescribed sum of inverses of \(j\) modulo \(p\), while approximating a prescribed fraction of the block's reciprocal mass. The fractions of points placed in the two windows come from the equality case of the entropy bound. The number of possible subsets with the required counts is just large enough to make an averaging argument effective.
+
+Sections~3 and~4 construct these blocks with a fixed excess. Section~5 treats the remaining prime powers above a logarithmic cutoff. Section~6 removes the smaller prime powers in groups of six exponents. The final rational error then becomes an integer after multiplication by a fixed sixth power, and Section~7 represents that integer exactly. Section~8 tracks the running error and proves the leading upper bound. Section~9 enlarges the forbidden set. Section~10 replaces the fixed-excess completion by a sequence of translations, giving the quantitative upper bound. The estimates hold for sufficiently large \(M\) without an explicit threshold.
+
+\sect{A finite entropy bound and stability}
+
+\subsection{Counting subsets in a unit interval}
+
+Write \(w_n=M/n\in[1,2]\), \(V=\sum w_n=Mh\) and \(r=|H|\). Throughout the finite argument assume (CC), \(r\ge3\), \(\Lambda\ge M\). In the asymptotic problem these last two conditions hold automatically for large \(M\). Indeed \(\Psi\sim D\) by the prime number theorem, and even \(V\ge1\) gives at least \(\Lambda/(3M)-1\) targets in the full band, each requiring a distinct subset.
+
+Let \(K=\lfloor\Lambda/M\rfloor\), \(I=[(\log 2)/2,\log 2]\), and
+\[
+ P_r=\min\left(1,\sqrt{\frac{5}{2(r+1)}}\right),\qquad
+ G(z)=\frac1r\sum_{n\in H}g(zw_n),\qquad
+ E=C-\frac{\log K-\log(2P_r)}{r}.
+\]
+The estimates below also hold with \(P_r=1\), dropping the antichain improvement below. Then for every \(z\in I\),
+\[
+                 C-E\le G(z). \tag{2.1}
+\]
+In particular the right side at \(z_0\) is at most \(C\), so \(E\ge0\).
+
+To prove this, use the half-open strip \([V/3,V/3+1)\) inside \([V/3,2V/3]\). It contains at least \(K\) points of spacing \(M/\Lambda\). Under independent inclusion with probability \(p_n=(1+e^{zw_n})^{-1}\), the probability of a particular subset of scaled weight \(s\) is \(e^{-z(s-V/3)-rG(z)}\). Choosing one witness per grid point shows that the strip has probability at least \(K e^{-z-rG(z)}\). Bounding it by 1 and using \(e^z\le2\) already proves the elementary version.
+
+For the improvement, activate each index independently with probability \(2p_n\in[2/5,1]\), then toss independent fair coins on the active set. This produces the same subset law. With \(j\) active indices the strip subsets are an antichain, since strict containment increases weight by at least one. A uniformly permuted maximal chain hits each \(k\)-set with probability \(1/\binom jk\) and meets the antichain at most once. The probability of the antichain under uniform subset sampling is therefore at most
+\(\binom j{\lfloor j/2\rfloor}2^{-j}\le(j+1)^{-1/2}\). For this last inequality the normalized central coefficient drops by \((2a+1)/(2a+2)\) from \(2a\) to \(2a+1\) and stays constant to \(2a+2\). Induction uses \((2a+1)(2a+3)\le(2a+2)^2\).
+For the random number \(J\) of active indices,
+\[
+ \mathbb E(1+J)^{-1}=\int_0^1\prod_n(1-2p_n+2p_n t)\,dt
+ \le\int_0^1(3/5+2t/5)^r\,dt\le\frac{5}{2(r+1)} .
+\]
+Cauchy--Schwarz proves the claimed bound \(P_r\) on strip probability. This argument uses only finite sums and an integral of a polynomial.
+
+In particular, since \(K\ge\Lambda/(2M)\),
+\[
+ 0\le E\le\frac{Cr-\Psi+X+\log(4P_r)}r . \tag{2.2}
+\]
+This formulation keeps the finite \(\log\Lambda\) and accounts for the scaling \(M/\Lambda\). Replacing \(\Psi\) by \(D\) at finite \(M\) would require a separate prime-counting error. Equation (2.2) implies \(r\ge(C^{-1}-o(1))D\).
+
+\subsection{Endpoint concentration and the mixture}
+
+Let \(a=2-V/r\in[0,1]\), \(d(w)=\min(w-1,2-w)\), and
+\[
+ Q=\frac1r\sum (w_n-1)(2-w_n),\qquad
+ \kappa=2(C-g(3z_0/2))>0,\qquad c_0=(\log 2)^2/36 .
+\]
+Define the entropy deficit \(\mathcal D=C-\min_{z\in I}G(z)\). We have the following finite bounds
+\[
+ \begin{aligned}
+ c_0 Q+\frac{A_*^2}{2}(a-\theta)^2&\le\mathcal D\le E,\\
+ \kappa\,\frac1r\sum d(w_n)&\le C-G(z_0)\le\mathcal D .
+ \end{aligned} \tag{2.3}
+\]
+The second follows by the chords of the concave function \(C-g(z_0w)\) on \([1,3/2]\) and \([3/2,2]\). Its endpoint values are zero and its midpoint value is \(\kappa/2\).
+
+For the first, put \(F_a(z)=a g(z)+(1-a)g(2z)\). The chord of \(w\mapsto g(zw)\) at 1 and 2, averaged over the weights, is exactly \(F_a(z)\). The second derivative of \(g(zw)\) in \(w\) is \(z^2g''(zw)\), where \(g''(u)=1/(4\cosh^2(u/2))\). This is minimized in \(w\) at 2 and then in \(z\in I\) at \((\log 2)/2\), since \(z^2/(4\cosh^2 z)\) increases there by \(z\tanh z<1\). The minimum is \((\log 2)^2/18=2c_0\). Applying the convex chord inequality after subtracting \(c_0 w^2\) gives \(G(z)\le F_a(z)-c_0 Q\).
+
+Now \(F_a(z_0)=C\), \(F_a'(z_0)=A_*(\theta-a)\), and \(0<F_a''\le1\). Its minimum is in \(I\) by the signs of the derivatives at the endpoints. If \(b=F_a'(z_0)\), the point \(z_0-b\) is between \(z_0\) and that minimizer by the mean value theorem and the upper curvature bound. Hence \(F_a(z_0-b)\le C-b^2/2\) by Taylor's inequality. Combining this with the chord bound proves (2.3), even when the minimizer is an endpoint.
+
+The following consequences use no parity, smoothness or separation. The average weight and the proportion \(\widehat a\) rounded to 1 by nearest-endpoint rounding (ties to 1) satisfy
+\[
+ |V/r-(2-\theta)|\le\frac{\sqrt{2E}}{A_*},\qquad
+ |\widehat a-\theta|\le\frac{\sqrt{2E}}{A_*}+\frac E\kappa .
+\]
+For the second estimate, the difference between the rounding indicator and \(2-w\) is \(d(w)\) in absolute value. For either denominator window in Theorem 2 the fraction error from its limiting proportion is at most
+\[
+                  \frac{\sqrt{2E}}{A_*}+\frac{E}{\kappa\rho}.
+ \tag{2.4}
+\]
+Indeed the corresponding weight cutoffs are \(1/(1-\rho)\) and \(2/(1+2\rho)\), both at distance at least \(\rho\) from either endpoint. For a cutoff \(v\) with this property,
+\(|{\bf1}_{w\le v}-(2-w)|\le (w-1)(2-w)/\rho\), by separating \(w\le v\) and \(w>v\). The same inequality holds for \({\bf1}_{w\ge v}\) against \(w-1\). The product is bounded by \(d(w)\). This argument covers the case when the second cutoff is below \(3/2\).
+
+For a near minimizer as in Theorem 2, (2.2) gives \(E=o(1)\). Rounding changes each continuous test function by \(o(1)\) on average, by uniform continuity and the mean distance bound. The rounded shares converge to \(\theta,1-\theta\). This proves the distributional statement and the mass limit by \(V/r\to2-\theta\) and \(r/D\to1/C\). Shrinking windows work whenever \(E/\rho\to0\). No uniform rate of near optimality is assumed for these sequences.
+
+\subsection{The cost of spacing in large prime layers}
+
+There is another finite obstruction to equality. Assume additionally \(D\le M\) and suppose the central band contains at least \(\lfloor D\rfloor\) consecutive grid points, as it does for large \(M\). For every prime \(\sqrt M<p\le D\) let \(r_p\) count multiples of \(p\) in \(H\) and \(l_p=\lceil\log_2 p\rceil\). Then \(r_p\ge l_p\). Indeed multiply the rational subset equality by \(p\) and reduce modulo \(p\) in rationals with denominators prime to \(p\). The right side has the form \(k/(\Lambda/p)\) with unit denominator since \(p^2>M\ge D\) for large \(M\). All residues occur. Only the \(p\)-multiples on the left contribute, so \(2^{r_p}\ge p\). This proof works even when some \(n\nmid\Lambda\).
+
+If \(0\le s\le1/2\), the condition \(d(M/n)\le s\) puts \(n/M\) in \([1/(1+s),1]\) or \([1/2,1/(2-s)]\). The combined length of these intervals is
+\[
+ L(s)=\frac{s}{1+s}+\frac{s}{2(2-s)}\le\frac54s .
+\]
+Indeed \(L(s)/s\) extends to \(5/4\) at zero and has derivative
+\(-1/(1+s)^2+1/(2(2-s)^2)<0\) on \([0,1/2]\).
+Let \(\tau=1\) in general, or take \(\tau=2\) when all denominators are even.
+The eligible multiples of \(p\) are spaced by at least \(\tau p\), since \(p\) is odd.
+At most \(2+5sM/(4\tau p)\) occur in the two closed intervals after rescaling by \(M\).
+Thus the \(j\)-th smallest distance, with ties counted, is at least
+\(4\tau p(j-2)_+/(5M)\), where \(x_+=\max(x,0)\).
+No two such prime layers share a denominator, since their primes exceed \(\sqrt M\).
+Summing this bound up to \(l_p\) and applying (2.3) gives
+\[
+ Cr\ge\log K-\log(2P_r)
+ +\frac{2\tau\kappa}{5M}\sum_{\sqrt M<p\le D}p(l_p-1)_+(l_p-2)_+ . \tag{2.5}
+\]
+In particular by partial summation of the prime number theorem,
+\(\sum_{p\le D}p(\log p)^2\sim D^2\log D/2\). Rounding the logarithms contributes \(O(D^2)\) and the primes up to \(\sqrt M\) contribute \(O(M\log M)\). Since \(X=o(D^2\log D/M)\), the lower remainder in (T1) follows, more precisely
+\[
+ \liminf_{M\to\infty}\frac{Cr-\Psi}{D^2\log D/M}
+ \ \ge\ \frac{\tau\kappa}{5(\log 2)^2}.
+\]
+Here \(\tau=2\) applies along any sequence of all-even covering sets. The coefficient is approximately \(0.00496857\) in general and \(0.00993715\) for those sets. Its optimality is open.
+
+\subsection{Realizing the limiting entropy}
+
+Write \(B(x)=-x\log x-(1-x)\log(1-x)\). Then
+\[
+ \theta B(x_1)+(1-\theta)B(x_2)=C
+\]
+using \(\theta(x_1-1/3)+2(1-\theta)(x_2-1/3)=0\) and \(B(x_a)=\log(1+e^{-a z_0})+a z_0 x_a\) for \(a=1,2\). For \(1/3\le u\le2/3\), interpolate linearly from \((x_1,x_2)\) to \((1-x_1,1-x_2)\) as \(u\) runs between the endpoints. The resulting pair \(y_i(u)\) gives weighted fraction \(u\) for the mixture of weights 1 and 2. Its average entropy is at least \(C\) by concavity. For fixed \(0<\epsilon<1/10\), extend the same affine functions to
+\[
+ I_\epsilon=[1/3-\eta,2/3+\eta]
+\]
+with \(\eta=\epsilon/32\). Each \(x_j\) belongs to \((1/5,1/2)\) and each slope has magnitude \(3(1-2x_j)<2\). Thus the extended coordinates belong to \([1/6,5/6]\). There \(|B'|\le\log5<2\), so the average entropy decreases by at most \(4\eta\le C\epsilon/4\), using \(C\ge g(\log 2)>1/2\). The identity
+\[
+ \theta y_1(u)+2(1-\theta)y_2(u)=u(2-\theta)
+\]
+holds by the definition of \(\theta\) at \(1/3\), complementation at \(2/3\), and affine dependence throughout the extended interval.
+
+\sect{Candidate denominators and the cost of avoidance}
+
+First use \(F=F_2\) and put \(W=X^{34}\). For each prime power \(W<q=p^a\le D\), take candidates \(n=qj\in[M/2,M-2]\) even, with \(p\nmid j,\ P^*(j)<q\). Their unique largest prime power is \(q\), so different layers are disjoint. These centers avoid \(F\) and divide \(\Lambda\). Exclude all sixth powers from these layers, and exclude centers adjacent to \(F\). All remaining points are even, so isolation across layers costs nothing.
+
+Write \(N=M/q\ge M^{1/3}/4\). First restrict to \(M/2\le qj\le M-2\), so that both neighbors are in \([1,M]\). Among these endpoint-valid indices we bound losses without imposing parity or smoothness.
+
+\begin{itemize}
+\item If \(qj\pm1=ir\) with \(r>M/X^2\) prime, then \(i\le X^2\), \((i,q)=1\) and \(r\) belongs to one reduced class modulo \(q\). By Montgomery and Vaughan \cite[Theorem 2, (1.10)]{MV} with initial endpoint 1 and length \(M/i>q\) and this reduced class, each sign costs at most \(4N/(i\log(N/i))\), since \(\varphi(q)\ge q/2\). For both cutoffs \(i\le X^{10}\) gives \(\log(N/i)\ge X/3-\log4-10\log X\). Summing gives \(O(N\log X/X)\).
+\item For each prime \(r\) take its least power \(R_r=r^b>D\) with \(b\ge2\), keeping only \(R_r\le M\). Summing the integer tails beyond \(D^{1/b}\) gives
+\[
+ \sum_r R_r^{-1}\ll D^{-1/2}+X D^{-2/3}\ll M^{-1/3}.
+\]
+In particular the set \(A\) of multiples of these powers up to \(M\) has size \(O(M^{2/3})\). The base \(p\) is impossible for a neighbor. For \(q\le\sqrt M\), the others cost at most \(O(NM^{-1/3}+\sqrt M/X)=o(N)\) using \(N/R_r+1\) per sign. For \(q>\sqrt M\), split at \(U=M^{1/3}X^{1/3}\). Bases \(r\le U\) cost \(O(U/X)\) as \(R_r>N\). For larger bases only squares occur. Write \(qj\pm1=ir^2\) with \(i\le M/U^2\). There are at most four roots modulo \(q\) for each sign and \(i\), by the unit group of a prime power, and each occurs at most once since \(r\le\sqrt M<q\). Total loss here is \(O(NX^{-2/3})\).
+\item The initial endpoint exclusion costs \(O(1)\) indices, and sixth powers cost \(O(M^{1/6})\).
+
+\end{itemize}
+\parthead{Prime layers \(q=p>\sqrt M\)} Set \(\delta=X^{-1/5}\). Use the two windows \(n/M\in[1-\delta,1]\) and \(n/M\in[1/2,1/2+\delta]\), retaining the endpoint exclusions. The weights in window \(i\) are \(i+O(\delta)\), \(i=1,2\). Here \(j=2l\le N<p\), so the cofactor conditions hold automatically. Each window has \(\asymp\delta N\) candidates after removal of \(o(\delta N)\) indices.
+
+Write \(e_p(v)=\exp(2\pi\mathrm{i}v/p)\). The uniform probability law on the surviving residues \(j^{-1}\bmod p\) in either window has
+\[
+ \max_{b\ne0}\left|\mathbb E e_p(bj^{-1})\right|\le\beta_M=o(1).
+ \tag{3.1}
+\]
+For \(b\ne0\bmod p\), Bourgain and Garaev \cite[Theorem 16]{BG} give the uniform estimate
+\[
+ \left|\sum_{1\le l\le Y} e_p\big((b/2)l^{-1}\big)\right|
+ \ll Y\,\frac{(\log\log p)^3\log p}{(\log Y)^{3/2}},
+\]
+where \(b/2\) is evaluated modulo \(p\). Both endpoints have \(Y\asymp N\), \(\log N\asymp X\), and \(Y<p\). Subtract the two initial sums, divide by \(\asymp\delta N\), then charge the deleted indices trivially. The normalized bound is \(O((\log X)^3/(\delta\sqrt X))+o(1)\). This step uses cancellation on polynomial-length initial intervals only. More explicitly the deleted fraction is
+\[
+ O(X^{-4/5}\log X+X^{-2/3+1/5}+X^{1/5}M^{-1/6}).
+\]
+Consequently \(\beta_M=X^{-1/4}\) is admissible for all sufficiently large \(M\), for either cutoff.
+
+\sect{Weight and residue in a large prime layer}
+
+Fix \(0<\epsilon<1/10\). For each prime \(\sqrt M<p\le D\) we construct a fixed block of
+\[
+ r+o(r)\quad\text{points},\qquad r=\lceil(1+\epsilon)\log p/C\rceil,
+\]
+with total weight \(V_p\). For every \(u\in I_\epsilon\) and every residue modulo \(p\), some subset realizes that residue as a sum of \(j^{-1}\) and has weight \(uV_p+o(X)\), uniformly. All error estimates in this section are uniform over the prime layers for fixed \(\epsilon\).
+
+Draw \(r_1=\lfloor\theta r\rfloor\) independent points in window 1 and \(r_2=r-r_1\) in window 2, uniformly with replacement. For every pair of counts \(k_i\) obtained by rounding \(r_i y_i(u)\) to the nearest integer, form the family \(\mathcal B\) of all subsets of the labelled draws with those counts. There are at most \((r+1)^2\) families. Stirling's formula and Section~2 imply
+\[
+ \log|\mathcal B|\ge rC(1-\epsilon/4)-O(\log r)
+ \ge (1+\epsilon/2)\log p .
+\]
+For a realized sample let \(\nu\) be the probability distribution of the residue from a uniform member of this family. For each nonzero character,
+\[
+ \mathbb E|\widehat\nu(b)|^2
+ \le |\mathcal B|^{-2}\sum_{S,T\in\mathcal B}\beta_M^{|S\triangle T|}
+ \le (1+\beta_M)^r/|\mathcal B|.
+\]
+Here \(\widehat\nu(b)=\sum_v\nu(v)e_p(bv)\). Common indices cancel in the phase difference, and each remaining draw contributes a factor of modulus at most \(\beta_M\) by independence. For each fixed \(S\) the sum over \(T\) is bounded above by the sum over every possible symmetric difference. If the missing fraction is \(d\), Parseval gives
+\[
+ d\le p\sum_{v\bmod p}|\nu(v)-1/p|^2
+   =\sum_{b\ne0}|\widehat\nu(b)|^2 .
+\]
+Thus \(\mathbb E d\le p^{-\epsilon/2+o(1)}\). With probability tending to one, all families miss a fraction at most \(p^{-\epsilon/4}\) by Markov and a union bound.
+
+Take \(\beta_M\) positive, enlarged to at least \(1/X\) if necessary. Independently draw \(K=\lceil12/\epsilon\rceil\) additional groups each of \(t=\lceil 3\log p/\log(1/\beta_M)\rceil=o(X)\) points from window 1. The sum of each whole group has point probabilities at most \(1/p+\beta_M^t\le2/p\) by inversion. Conditional on a good main sample, a fixed desired residue fails to lie in any of the \(K\) translates of a given family with probability at most \((2p^{-\epsilon/4})^K\). Summing over \(p(r+1)^2\) tests gives \(o(1)\). The probability of any repeated draw in the entire experiment is \(O_\epsilon(X^2/(\delta N))=o(1)\) before conditioning. Hence a distinct successful sample exists for each layer separately. Combining the samples costs no further probability bound since their candidate sets are disjoint and even.
+
+Use the corresponding main subset and one whole translating group. Indeed the main subset has weight \(k_1+2k_2+O(\delta r)=u(r_1+2r_2)+O(1+\delta r)\), by the affine interpolation in Section~2. The approximation error in weight is \(O_\epsilon(1+\delta r+Kt)=o(X)\), including the unused groups in \(V_p\). This proves the asserted uniform block property. In particular \(V_p\asymp X\).
+
+\sect{The remaining large prime powers}
+
+\parthead{A sampling criterion} We use blocks with \(r_q\) correction points and \(100r_q\) disjoint free points. The correction points ensure modular coverage after any choice among the free points. The latter will control the real sum in Section~8.
+
+For values \(a_j\bmod m_0\), put \(f_b(j)=\|ba_j/m_0\|\), the distance to the nearest integer. If for every nonzero \(b\bmod m_0\) the sum of \(2f_b(j)^2\) on the corrections exceeds \(\log m_0\), their subset sums cover all residues. Indeed for a fair independent subset the modulus of each nontrivial characteristic coefficient is
+\(\prod_j|\cos(\pi ba_j/m_0)|\le\exp(-2\sum_j f_b(j)^2)<1/m_0\).
+Inversion gives positive mass everywhere. If a fixed positive proportion of candidates have \(f_b\ge d\) for each \(b\), a uniform sample of \(r_q\) distinct candidates retains at least half the expected number for every \(b\) with positive probability whenever \(r_qd^2/\log m_0\) is sufficiently large and \(r_q\) is sufficiently large. For completeness, suppose the fraction of candidates with \(f_b\ge d\) is at least \(c\). If \(H_b\) counts such points in the sample, the mean of \(2^{-H_b}\) is the normalized elementary symmetric sum of order \(r_q\) of the factors \(1/2\) on those points and \(1\) elsewhere. By Maclaurin's inequality this is at most \((1-c/2)^{r_q}\). Hence
+\(\Pr(H_b<cr_q/2)\le\exp(-cr_q/8)\) by Markov's inequality. It suffices that \(m_0e^{-cr_q/8}<1\) and \(cr_qd^2>\log m_0\). All free points are chosen afterwards among unused candidates. Here \(a_j=j^{-1}\bmod p\) and \(m_0=p\), with \(m_0\) a local modulus distinct from the minimum \(m_0(M)\).
+
+\parthead{A density estimate for products} For fixed \(l\ge2\) and large \(Y\), take \(l-1\) different primes other than \(p\) in
+\([Y^{1/l},Y^{1/l+1/(4l^2)}]\), with product \(T\). Then
+\(Y^{3/(4l)}\le Y/T\le Y^{1/l}\).
+The sum of \(1/T\) over such unordered products is bounded below by a positive constant. Indeed the sum of reciprocal primes tends to \(\log(1+1/(4l))\) by the prime number theorem, and repeated factors or one excluded prime have vanishing contribution. For fixed \(0<c_1<c_2\le 1.1\), there are \(\gg Y/T\) integers \(u\in[c_1Y/T,c_2Y/T]\) coprime to \(pT\), by removing multiples of each prime. The products \(Tu\) have bounded multiplicity since each has at most \(l+1\) prime factors of size at least \(Y^{1/l}\). This yields \(\gg Y\) distinct products, uniformly in \(p\).
+
+\parthead{The remaining powers \(q>M^{1/100}\)} For \(q\le\sqrt M\) take \(j=b_0Tu\) from the observation with \(b_0=2\) for odd \(p\), \(b_0=1\) for \(p=2\), \(Y=N/b_0,\ l=200,\ c_1=1/2,\ c_2=1\). The extra factor 2 increases the largest possible prime power by at most a factor of two, still below \(q\). For \(q>\sqrt M\) remaining here, \(q\) is a proper power. All \(j\in[N/2,N]\) with \(p\nmid j\) and \(qj\) even work before the exclusions since \(N<q\). Either way \(\gg N\) survive Section~3. We have \(p\le N\) in the first case and \(p\le\sqrt D\le8N\) in the second. Thus any residue class contains at most \(9N/p\) indices. Inversion and multiplication by \(b\ne0\) permute the units, so at most \(18d N\) candidates satisfy \(f_b<d\). Take a sufficiently small constant \(d\) and \(r_q=\lceil X^2\rceil\).
+
+\parthead{Layers with \(W<q\le M^{1/100}\)} Set \(b_0\) as above. We require a squarefree odd \(s\) coprime to \(p\), with
+\[
+ V=N/(b_0s)\in[X^{29},X^{31}],
+ \qquad j=b_0su,\qquad V/2\le u\le V .
+\]
+First choose \(k=\lfloor0.88\log(N/b_0)/\log(2X^8)\rfloor\) distinct primes from \([X^8,2X^8]\) excluding \(p\). Their product is at most \((N/b_0)^{0.88}\). By the prime number theorem and \(\binom{n}{k}\ge(n/k)^k\) the log number of choices is at least \((0.88\cdot7/8-o(1))\log(N/b_0)>0.74X\). Multiply by fresh primes from \([X^{3/2},X^2]\) other than \(p\) until \(V\le X^{31}\). There are enough for the \(O(X/\log X)\) steps and \(V\ge X^{29}\). The first prime set can be recovered from \(s\). For each element of \(A\) in Section~3, each sign and each \(u\le X^{31}\), at most one value of \(s\) gives that neighbor. The number spoiled is \(O(X^{31}M^{2/3})=o(M^{0.74})\). Fix a survivor.
+
+Choose distinct primes \(B_1,B_2\in(X^4,8X^4]\) different from \(p\). Impose \(qb_0su\equiv 1\bmod B_1,\ qb_0su\equiv-1\bmod B_2\), also \(u\equiv1\bmod p\) if \(p\le100\). This gives one unit class of step \(R=B_1B_2\) or \(pB_1B_2\), with \(R\asymp X^8\). Write \(J=V/R\gg X^{21}\). Among \(J/2+O(1)\) possibilities, we make the following deletions.
+\begin{itemize}
+
+\item \(p\mid u\), at cost at most \(J/200+O(1)\),
+\item \((s,u)>1\), at cost \(O(X(J/X^{3/2}+1))\),
+\item the two congruences lifting the indicated signs to \(B_i^2\), at cost \(O(J/B_1+J/B_2+1)\),
+\item sixth powers \(qb_0su\) and endpoint violations, at cost \(O(V^{1/6}+1)\), since the exponents of \(u\) modulo 6 are prescribed for a sixth power.
+
+\end{itemize}
+At least \(0.48J\) remain. Each neighbor has its designated prime \(>X^2\) exactly once. A different prime power exceeding \(M/X^2\) cannot divide that neighbor by size. The cofactor has \(P^*(j)\le 2\max(2X^8,X^{31})<q\).
+
+For a nonzero frequency, absorb \((b_0s)^{-1}\) into its numerator \(1\le b'<p\). If \(\|b'u^{-1}/p\|<d=1/(RX)\), writing the centered residue as \(z\) gives \(uz=b'+hp\) with \(|h|\le dV+1\). The lcm of all such \(u\) divides a product of nonzero \(|b'+hp|\), with log \(O((dV+1)X)=O(J)\). But any \(0.47J\) or more remaining terms have lcm at least
+\[
+ (V/2)^{0.47J}/\lfloor J/2\rfloor! .
+\]
+For every prime outside \(R\), choose a term of maximum valuation. The valuations at the other terms are bounded by those of their index differences from that term. Absolute differences to the left and right have product dividing two factorials whose arguments sum to at most \(\lfloor J/2\rfloor\). Primes in \(R\) do not occur. Hence the log lcm is at least \(J(0.47\log(V/2)-0.5\log J)>2J\log X\). This proves there are at least \(J/100\) far candidates for each frequency. Use \(r_q=\lceil X^{19.5}\rceil\), since \(r_qd^2\gg X^{1.5}\) and \(101r_q=o(J)\).
+
+\sect{Sixth-power blocks}
+
+\parthead{A common denominator} Take \(Z=\lfloor X/100\rfloor\) and \(L_0=\operatorname{lcm}(1,\ldots,Z)\). Starting with \(L_0\), multiply by successive primes in \((Z,X]\) until the next multiplication would exceed \(M^{1/6}X/1000\). The prime number theorem guarantees a crossing, since \(\log L_0\sim X/100\) and the available log product exceeds \(X/6\). Fill the remaining ratio, at most \(X\), from below by a power of two. The added power of two is at most \(X\), and the largest power of two dividing the original integer is at most \(Z\). The resulting integer \(L\) satisfies
+\[
+ L_0\mid L,\quad P^*(L)\le X^2,\quad d_0=L/M^{1/6}\in[X/2000,X/1000].
+\]
+For each prime \(p\le W\) in decreasing order set \(v=v_p(L)\) and process
+\[
+ a=\lceil\lfloor\log_p W\rfloor/6\rceil,\ldots,v+1
+\]
+in decreasing order, skipping empty ranges. Set \(T=p^{a-v}d_0\). Candidates are
+\[
+ n=(p^{a-v}L/d)^6,\quad T\le d\le1.1T,\quad d\mid L,\quad p\nmid d .
+\]
+Keep even \(n\le M-2\). All have \(n\ge M/1.1^6>M/2\). The only valuation exceeding its value in \(L^6\) is the one at \(p\), where \(v_p(n)=6a\). This identifies the block. All prime powers are at most \(W^6<D\). For each such sixth power \(t^6\), use
+\[
+ t^6-1=(t^3-1)(t^3+1),\qquad t^6+1=(t^2+1)(t^4-t^2+1).
+\]
+The gcds divide 2 and 3 respectively. Each neighboring prime power is at most \(3(M^{2/3}+1)<D\), proving avoidance.
+
+\parthead{Number of candidates} There are \(\gg T\) candidates. Apply the density observation in Section~5 with \(Y=T,\ l=160,\ c_1=1,\ c_2=1.1\). Since \(T\le X^{35}\), each of the 159 chosen primes and the individual cofactor \(u\) is below \(Z\). The primes are distinct and \(u\) is coprime to their product, so the product of all 160 factors divides \(L_0\), even when it exceeds \(Z\). For odd \(p\), excluding \(2^{v_2(L)}\mid d\) loses \(O(T/X+1)=o(T)\) since \(2^{v_2(L)}> Z/2\). For \(p=2\) evenness is automatic. Endpoint losses are \(O(1)\).
+
+\parthead{Uniform separation of the phases} Use residues \(d^6\bmod p^6\). For every nonzero character, in lowest terms \(b/p^s\) with \(1\le s\le6\), at least \(cT\) candidates have \(\|bd^6/p^s\|\ge c\) for a uniform \(c>0\). For bounded \(p\) the distance is at least \(p^{-6}\). Along any sequence with \(p\to\infty\) the phases on the \emph{full} interval are equidistributed. We verify the required exponential sum estimate.
+
+For a fixed nonzero integer multiplier \(h\), the reduced denominator \(Q=p^s\) is eventually coprime to \(720hb\). On an integer interval of length \(Y\), five Weyl differences of \(f(d)=hbd^6/Q\) give
+\[
+ \left|\sum e^{2\pi\mathrm{i} f(d)}\right|^{32}
+ \le (2Y)^{26}\!
+ \sum_{|u_1|,\dots,|u_5|<Y}
+ \min\!\left(Y,\frac{1}{2\|720hb u_1\cdots u_5/Q\|}\right).
+\]
+The value at zero distance is \(Y\). Squaring at each step, Cauchy--Schwarz on the existing shifts and expanding one new difference gives outer exponent \(b_{j+1}=2b_j+j,\ b_0=0\). The final linear sum is geometric. Zero shifts contribute \(O(Y^5)\) inside the sum. For nonzero products the multiplicity is \(O_\xi(Y^\xi)\) for any \(\xi>0\) by the elementary divisor bound, and each complete period costs \(O(Y+Q\log(2Q))\). Thus the normalized 32nd power is
+\[
+ \ll_\xi Y^{-1}+Y^\xi(1+Y^5/Q)(Y+Q\log(2Q))/Y^6 .
+\]
+If \(Q\le\sqrt T\), apply this with \(Y=Q\) on full periods, the remaining fraction being \(O(T^{-1/2})\). Otherwise take \(Y\asymp T\), using \(Q/T^6\le d_0^{-6}\ll T^{-6/35}\) and \(1/Q<T^{-1/2}\). Taking \(\xi=1/100\) gives decay, also with \(6/103\) in place of \(6/35\). Weyl's criterion proves the assertion. An arc of sufficiently small fixed length then contains fewer points than half the lower bound for the candidate count. A subsequence argument combining bounded and growing \(p\) gives the uniform claim.
+
+By the sampling criterion of Section~5, \(r_*=\lceil C_0\log X\rceil\) correction points suffice for large absolute \(C_0\), since \(p^6\le X^{204}\). Reserve \(100r_*\) other free points per block. In the very first block reserve an additional \(\lceil X^{21}\rceil\) free points. The largest prime \(p\le W\) exceeds \(W/2\), does not divide \(L\), and gives \(T\gg X^{35}\), so these fit.
+
+\sect{Final integer fill}
+
+Use the separate set \(n=(L/j)^6\) for integers \(d_0\le j\le1.1d_0\) with \(n\le M-2\). Write \(\mathcal J\) for the retained indices. They divide \(L_0\) and are smaller than \(2^{v_2(L)}\), so all these denominators are even. They divide \(L^6\), unlike those in Section~6. They obey the same neighbor bound. Only \(O(1)\) indices were deleted. Put
+\[
+ \mu=\tfrac12\sum_{\mathcal J}j^6,\qquad
+ \sigma^2=\tfrac14\sum_{\mathcal J}j^{12}\asymp d_0^{13}.
+\]
+Every integer \(t'\) with \(|t'-\mu|\le C' d_0^6\log d_0\) is a subset sum of these \(j^6\), for each fixed \(C'>0\) and sufficiently large \(M\).
+
+\parthead{Away from zero} For fixed \(\gamma>0\) and \(\gamma/d_0^6\le|\alpha|\le1/2\),
+\[
+ \sum_{\mathcal J}\|\alpha j^6\|^2\gg_\gamma d_0.
+\]
+Otherwise on a sequence the distances are uniformly \(o(1)\) off \(o(d_0)\) exceptions, by taking a threshold equal to the fourth root of the mean square plus \(1/d_0\). For every \(1\le h'\le H_0=\lfloor d_0/120\rfloor\) a progression of seven good indices with this step exists, since at least \(0.05d_0-O(1)\) starts are possible and only \(o(d_0)\) are spoiled. Sixth differences yield \(\|720\alpha(h')^6\|=o(1)\) uniformly. Write \(720\alpha=b+\beta\) with integer \(b\) and \(\beta=o(1)\) from step one. If \(|\beta|H_0^6\ge c>0\) on a subsequence, use \(h'=\lfloor(c'/|\beta|)^{1/6}\rfloor\) with \(0<c'<\min(c,1/4)\) to contradict uniformity. Thus \(\alpha=b/720+o(d_0^{-6})\). Good indices \(j\equiv1\bmod720\) force \(720\mid b\), impossible in the stated range.
+
+\parthead{The central integral} For a fair random subset, the probability of \(t'\) is
+\[
+ \int_{-1/2}^{1/2}e^{2\pi\mathrm{i}(\mu-t')\alpha}
+       \prod_{\mathcal J}\cos(\pi\alpha j^6)\,d\alpha .
+\]
+Outside \(|\alpha|<\gamma/d_0^6\) the integral is exponentially small in \(d_0\). Choose \(\gamma\) so small that the remaining arguments have \(|\alpha j^6|<1/4\). On putting \(u=\sigma\alpha\) the product is bounded by \(e^{-8u^2}\) and tends pointwise to \(e^{-2\pi^2u^2}\) by the Taylor expansion of log cosine and \(\sum j^{24}/\sigma^4=O(1/d_0)\). The phase tends to one uniformly for the indicated targets at every fixed \(u\). Dominated convergence makes the probability times \(\sigma\) tend to \(1/\sqrt{2\pi}\). This proves the fill, including the case of half-integral \(\mu\).
+
+\sect{Assembly and tracking}
+
+Fix all the blocks before specifying the target. Their union \(H\) is disjoint by the largest prime power rule, the exclusion of sixth powers from Sections~3--5, and the excess-exponent rule in Section~6. All denominators are even, so no two are consecutive. Each denominator divides \(\Lambda\).
+
+For \(t=k/\Lambda\in[h/3,2h/3]\) track the residual \(t\) minus the chosen reciprocal sum. At a layer \(q=p^a\) above \(W\), the residual has denominator exponent at \(p\) at most \(a\). Multiplying by \(q\) therefore gives a rational with denominator a unit modulo \(p\). Match its residue by sums of \(j^{-1}\) and subtract the corresponding reciprocals. This lowers the exponent to at most \(a-1\).
+
+\parthead{Order of elimination} Process all prime layers \(p>\sqrt M\) from Section~4 first. No other layer contains such a prime. Indeed for a proper power \(q>\sqrt M\) its base and cofactor are at most \(\sqrt M\), and for \(q\le\sqrt M\) use the largest-prime-power condition. Distinct large prime layers also have cofactors below \(\sqrt M\). Next process the layers of Section~5 in decreasing \(q\), so smaller cofactors in the sense of \(P^*\) cannot restore a cleared layer. This ordering avoids interleaving blocks of real capacity \(\asymp X\) with errors of order \(X^2\).
+
+The residual denominator now has prime powers at most \(W\). For the blocks in Section~6, follow the indicated order, multiplying the current residual by \(p^{6a}(L/p^v)^6\) for the congruence modulo \(p^6\). The factor \((L/p^v)^6\) is a \(p\)-unit. The factor \(p^{6a}\) clears the possible \(p\)-denominator so the product with the residual can be reduced. Each chosen reciprocal then contributes \(d^6\). The initial exponent bound is \(\max(\lfloor\log_p W\rfloor,6v)\), covered by \(6a\) whenever this prime needs work. After subtraction the exponent is at most \(6(a-1)\). Other prime exponents never rise above the maximum of their previous value and their value in \(L^6\). At completion the residual times \(L^6\) is integral.
+
+\parthead{Controlling the real sum} We now make the choices of residues compatible with the target mass. Use weights \(M/n\), put \(\lambda=t/h\), and let \(e\) be selected weight minus planned weight so far.
+
+\begin{enumerate}
+\item Each block in Section~4 has plan \(\lambda V_p\). Starting at \(e=0\), apply Section~4 with \(u=\lambda-e/V_p\) and the required residue. Since \(V_p\gg X\) and the outgoing error is uniformly \(o(X)\), induction keeps \(u\) inside \(I_\epsilon\) and no errors accumulate.
+\item In Sections~5 and~6 let \(U_i,C_i\) be the free and correction weights, and let \(U_*\) be the final weight in Section~7. Put \(U=\sum U_i,\ Z'=\sum C_i+U_*\). Use plan \(\lambda' U_i+C_i/2\) for each block, and \(U_*/2\) at the end, where
+\[
+ \lambda'=\big(\lambda(U+Z')-Z'/2\big)/U.
+\]
+Then all plans together sum to \(Mt\). Since \(\lambda'=\lambda+(\lambda-1/2)Z'/U\), \(C_i\le0.02 U_i\) and \(U_*=O(X)=o(U)\), one has \(1/4\le\lambda'\le3/4\). For \(|e|\le U_i/4\) a prefix of the free points attains \(\lambda' U_i-e\) to within 2. Recompute the residual and choose a suitable correction subset. The outgoing error is at most \(2+C_i/2\le2+r_i\), where \(r_i\) counts the corrections. The first block in Section~5 absorbs \(o(X)\). The correction counts there rise from \(\lceil X^2\rceil\) to \(\lceil X^{19.5}\rceil\), and the extra \(X^{21}\) free points absorb the drop entering Section~6. Within each constant-size regime \(U_i\ge100r_i\) suffices.
+\item Just before Section~7 the error is \(O(\log X)\). Multiplying the residual \(s\) by \(L^6\) gives exactly \(L^6s=d_0^6(U_*/2-e)=\mu-d_0^6 e\), an integer within \(O(d_0^6\log X)=O(d_0^6\log d_0)\) of \(\mu\), since \(L^6/M=d_0^6\). Section 7 completes the exact sum.
+
+\end{enumerate}
+\parthead{Counting denominators}
+The prime layers use
+\[
+ \sum_{\sqrt M<p\le D}\big((1+\epsilon)\log p/C+o(X)\big)
+ =((1+\epsilon)/C+o(1))D
+\]
+points by the prime number theorem, including rounding. The other layers above \(M^{1/100}\) use \(O((\sqrt M+\sqrt D\,X)X^2)=o(D)\), counting proper powers by exponent. The lower layers in Section~5 use \(O(M^{1/100}X^{19.5})=o(D)\). Sections 6--7 cost only a fixed power of \(X\). This proves the upper bound with arbitrary fixed excess. Finally for any nonempty covering set of divisors, \(\Lambda h\ge\Lambda/M\to\infty\), so the covered band contains two consecutive grid points. Their difference is \(1/\Lambda\), a signed sum of reciprocals in \(H\). Thus \(\Lambda\mid\operatorname{lcm}(H)\), and individual divisibility supplies the reverse. Taking the limsup at each fixed \(\epsilon\), then sending \(\epsilon\) to zero, proves the leading term for \(F_2\). Finiteness of the candidate interval gives a minimizing set.
+
+\sect{Enlarging the forbidden set}
+
+The same sharp leading constant holds for \(F_{10}\). Set \(Y_0=X^3\) and \(W=Y_0^{34}=X^{102}\). In Section~3 sum the same prime progression bound to \(i\le X^{10}\), still costing \(O(N\log X/X)\). Sections 2 and 4 are unchanged.
+
+We retain \(X=\log M\) for all logarithmic estimates, in particular \(\log p\le X\) and \(\log|b'+hp|=O(X)\) in Section~5. Only the small-layer design scales in the last part of Section~5 and their transition budgets change. Use \(V\in[Y_0^{29},Y_0^{31}]\), first primes in \([Y_0^8,2Y_0^8]\), subsequent primes in \([Y_0^{3/2},Y_0^2]\), and \(B_i\in(Y_0^4,8Y_0^4]\). Use \(d=1/(RY_0)\), \(r_q=\lceil Y_0^{19.5}\rceil\). The number of factors of \(s\) remains \(O(X/\log Y_0)\). The initial log count is at least
+\[
+ (0.88(8-\log X/\log Y_0)/8-o(1))\log(N/b_0)\ge(0.7623-o(1))X,
+\]
+since the available prime count is \(\gg Y_0^8/\log Y_0\) and \(k=\lfloor0.88\log(N/b_0)/\log(2Y_0^8)\rfloor\). The deletion count \(O(Y_0^{31}M^{2/3})\) is affordable. The designated primes exceed \(X^{12}\), and thus \(X^{10}\). The near-frequency product has log \(O((J/Y_0+1)X)=O(J)\), against the progression lower bound \(2J\log Y_0\). The squared-distance budget is \(\gg Y_0^{1.5}\).
+
+We keep \(Z,L,d_0\) and the last integer fill unchanged. In Section~6 the new \(T\le X^{103}\) still satisfies \(103(1/160+1/(4\cdot160^2))<1\), and \(Q/T^6\ll T^{-6/103}\) gives the required decay with \(\xi=1/100\). Increase the absolute constant in \(C_0\log X\) if necessary since \(p^6\le X^{612}\). The sixth-power neighbors remain below \(D<M/X^{10}\). In Section~8 the last ordinary count is now \(\lceil X^{58.5}\rceil\), absorbed by \(\lceil Y_0^{21}\rceil=\lceil X^{63}\rceil\) extra free points at the first sixth-power block, where \(T\gg X^{103}\). The \(X^2\) blocks and the \(C_0\log X\) scale keep their original variables. All changed costs remain \(o(D)\).
+
+\sect{A rate via successive translations}
+
+Here we replace the completion step of Section~4. The proof with fixed \(\epsilon\) alone would give no rate. Let \(L_X=\log X\), and for this section only take
+\[
+ \epsilon=4096/L_X,\qquad \eta=\epsilon/32,\qquad \beta=X^{-1/4}.
+\]
+Require \(M\) large enough that \(\epsilon<1/10\) and the estimates below hold. The large numerical coefficient is chosen for the proof. It has no computational significance.
+
+\begin{lemma}[Simultaneous translation] Let \(\mu\) be a probability on \(\mathbb F_p\) with \(\max_{b\ne0}|\widehat\mu(b)|\le\beta\). Suppose several attainable sets have respective missing sets \(E_j\), with fractions \(d_j=|E_j|/p\) and \(T=\sum_j d_j\le\beta\). Adding a point \(a\) that may be used or skipped replaces \(E_j\) by \(E_j\cap(E_j+a)\). If disallowed draws have probability at most \(1/2\), one allowed draw yields \(T_{\rm new}\le4\beta T\) for the sum of the new missing fractions.
+\end{lemma}
+\begin{proof}
+For a fresh draw \(a\) from \(\mu\),
+\[
+ \mathbb E_a\frac{|E_j\cap(E_j+a)|}p
+ \le d_j^2+\beta(d_j-d_j^2).
+\]
+Indeed expand the autocorrelation of the indicator using coefficients \(p^{-1}\sum_x{\bf1}_{E_j}(x)e_p(bx)\). Each nonconstant squared modulus is multiplied by a character average of modulus at most \(\beta\). Those squared moduli sum to \(d_j-d_j^2\) by Parseval. Consequently \(\mathbb E T_{\rm new}\le T^2+\beta T\le2\beta T\). If the disallowed draws have probability at most \(1/2\), then some allowed draw has \(T_{\rm new}\le4\beta T\), by conditioning and nonnegativity. This proof permits the disallowed set to depend on all earlier selections. It uses the Fourier bound on the original measure before conditioning.
+\end{proof}
+
+\parthead{Initialization} Use the two windows and the rounded families of Section~4. Write \(r\) for the main count in that section. We have \(X/2\le r\le3X\) eventually since \(X/2<\log p<X\) and \(1/2<C<1\). The compact coordinate bounds in Section~2.4 make the Stirling loss \(O(\log X)\) uniform. The available entropy margin \((\epsilon-\epsilon^2)\log p/4\) dominates that loss, so \(\log|\mathcal B|\ge(1+\epsilon/2)\log p\). The second moment in Section~4 gives for the sum of missing fractions of all families
+\[
+ \mathbb E T\le(r+1)^2\exp\{r\beta-(\epsilon/2)\log p\}=o(\beta),
+\]
+since \(X^{3/4}=o(X/L_X)\). The unconditional collision probability is \(O(X^2/(\delta N))=o(1)\). Thus we may fix distinct main points with \(T\le\beta\).
+
+\parthead{Iteration} Use the original uniform draw from window 1 with residue \(a=j^{-1}\) as the law \(\mu\), forbidding only points already used. For up to
+\[
+ t_p=\left\lceil12\log p/L_X\right\rceil
+\]
+steps the forbidden probability is \(O(X/(\delta N))=o(1)\) by Section~3. At each step the complement of the new missing set consists of all sums from the given main family and an arbitrary subset of the extra points fixed so far. The lemma chooses one common new point for all families. For large \(M\), \(4\beta\le X^{-1/8}\). Thus the sum of missing fractions after \(t_p\) steps is at most \(\beta p^{-3/2}<1/p\), hence zero. If completed early, stop or add unused points arbitrarily. Only \(O(X/L_X)\) extras have been used. All points of all blocks are fixed before the target is given.
+
+\parthead{Error and cardinality} The window error in each weight is at most \(4\delta\). Rounding the two counts and replacing \(\theta r\) by \(r_1\) cost at most 4 in the planned weight difference. Indeed the count errors cost at most \(3/2\), and the floor error uses the difference \((y_1-u)-2(y_2-u)\), of absolute value at most 2 since it equals \(y_1+u-2y_2\) with all coordinates in \([0,1]\). The main selection thus differs from \(u\) times the main block weight by at most \(4+8\delta r\). Every optional extra point changes that difference by at most 2. Consequently the outgoing error in Section~8 is at most
+\[
+ 4+8\delta r+2t_p\le40X/L_X
+\]
+eventually, uniformly over targets and layers. Dividing by the next block weight, at least \(X/2\), gives at most \(80/L_X<\eta=128/L_X\). This verifies the induction with a shrinking real allowance. The first ordinary block still absorbs the last such error.
+
+Each prime block costs at most \(\log p/C+O(X/L_X)\). Summing the main terms costs at most \(\Psi/C\), since \(\Psi\) counts all prime powers through \(D\). Summing the errors costs \(O(D/L_X)\). The cost of all other blocks in Sections~5--9 is bounded by
+\[
+ O\big((\sqrt M+\sqrt D\,X)X^2+M^{1/100}X^{58.5}+X^{O(1)}\big),
+\]
+which is \(o(D/L_X)\) even for \(F_{10}\). This proves the upper remainder of Theorem 1. Together with (2.2) and \(m_b\asymp D\) it implies \(E=O(1/L_X)\) for each minimizer. Equation (2.4) proves the rate in Theorem 2. In fact the same rates apply to every covering set with \(Cr\le\Psi+O(D/L_X)\).
+
+\sect{Comparison of grids and limitations}
+\subsection{Central coverage in the constructions of Chen}
+The statements of Chen \cite[Theorem 3.2]{ChenI} and \cite[Lemma 3.1]{ChenII} give absolute target intervals. The proofs also give central coverage for the mass of each constructed set. We record the deduction to distinguish the roles of the mesh, mass and location.
+
+For prime powers \(q=s^a\) define the set
+\[
+ R_J=\{K_q/u:q=s^a\le J,\ s\text{ prime},\ 1\le u<s\}.
+\]
+The largest prime power dividing each of these integers is \(q\). Distinct layers are disjoint. Its mass \(A_J=R(R_J)\) satisfies
+\[
+ 1\le A_J=\sum_{q=s^a\le J}\frac{s(s-1)}{2K_q}<4/3\qquad(J\ge3).
+\]
+Indeed \(A_3=1\) and \(A_{20}=999013/765765\). Each \(\binom qj\) divides \(K_q\) since every prime-power level in the factorial valuation contributes at most one. Thus \(K_q\ge2^q/(q+1)\), and the tail is at most \(\sum_{q\ge21}q^3/2^{q+1}<0.006\), by a successive ratio less than \(3/5\).
+
+Every grid point of \(K_J^{-1}\mathbb Z\) in \([0,1)\) is a subset sum of reciprocals from \(R_J\), as in \cite[Lemma 3.1]{ChenI}. At each jump \(K_q=sK_{q-1}\), in decreasing order of \(q\), subtract \(u/K_q\) for the current numerator modulo \(s\), omitting a zero digit. The remaining value is integral at the end. The maximum total subtracted telescopes to \(1-1/K_J\), so this integer is zero.
+
+In the first construction use \(J=\lfloor(\log y)/2\rfloor,\ t=1\). In the second put \(\ell=\log N,\ y=N/(4\lceil\ell^{1000}\rceil),\ J=\lfloor\ell/10\rfloor\) and take the prime \(t\) used for the given label in \cite[Lemma 3.1]{ChenII}. For either construction the bottom set is \(tR_J\). The remaining layers \(P\) have \(tR(P)=o(1)\) and reduce any grid target to the \(K_J^{-1}\)-grid by subtracting at most \(R(P)\). The total mass is \(h=A_J/t+R(P)\). Thus the whole middle third lies in \([R(P),1/t)\) eventually. The remaining value \(r'\) satisfies \(0\le tr'<1\) and \(K_Jtr'\in\mathbb Z\). Applying the digit argument to \(tr'\) completes the representation.
+
+\subsection{A change of scale}
+Even the leading mass can be prescribed without the dyadic condition. Fix \(A>0\), write \(A_\infty=\lim_J A_J\), and choose a prime \(t\sim (A_\infty/A)\sqrt y\). In the construction of \cite[Theorem 3.2]{ChenI} remove just the layer indexed by the largest power of \(t\) up to \(y\). All remaining denominators divide \(K_y/t\). In fact \(t>J\), and every auxiliary prime \(v\) in a layer \(qv\) is at most \(2\lceil(\log y)^{12}\rceil<t\). The retained prime powers are closed under taking lower powers.
+
+At a remaining layer \(q=s^a>J\), let \(L'\) be the lcm of the unprocessed powers. Then \(v_s(L')=a\) and \(qv\mid L'\), since \(v<q\) is a retained prime distinct from \(s\). The contribution of \(1/(qv)\) to the numerator modulo \(s\) is \((L'/q)v^{-1}\), with invertible prefactor. The inverse subsets cover all residues by \cite[Lemma 2.1]{ChenI}. Thus we may divide the current denominator bound by \(s\), reaching \(K_J\) at the end. The preceding central coverage argument applies on the reduced grid. Multiplying every retained denominator by \(t\) now gives the full \(K_y^{-1}\)-grid and mass \((A+o(1))/\sqrt y\).
+
+The resulting set has \(\asymp y(\log y)^9\) points, since at each retained \(q>J\) the construction takes \(\lceil(\log q)^{10}\rceil\) positions. In particular for \(y=D\) each multiple of a prime \(p\in(y/2,y]\) in the rescaled set has the form \(tpv\), with \(v\ge(\log p)^{12}\). All exceed \(M=y^{3/2}/8\) eventually. Truncation loses the entire contribution of those primes. These comparisons concern the specified constructions and do not establish priority.
+
+\subsection{Restrictions on the choice of subsets}
+Central coverage concerns a discrete interval. For example \(1/\Lambda<1/M\) is too small to be any positive subsum for large \(M\). The result also requires freedom to choose the subset. If a surrounding configuration of reciprocal mass \(S\) already meets a requirement of leaving no two consecutive sites empty outside the set, and both neighbors of every site in the set are occupied, then \(1-S\) can be supplied whenever it lies in the covered band and \(\Lambda(1-S)\) is integral. A missing neighbor can force the adjacent site to be used. The theorem gives no coverage guarantee after imposing such constraints.
+
+\begin{thebibliography}{99}
+\small
+\bibitem{BG} J. Bourgain and M. Z. Garaev.
+Sumsets of reciprocals in prime fields and multilinear Kloosterman sums.
+\href{https://arxiv.org/abs/1211.4184}{arXiv:1211.4184}, Theorem 16.
+
+\bibitem{ChenI} P. Chen.
+Sharp two-term capacity asymptotics for Egyptian fractions via rational grid representations.
+\href{https://hexagonmath.org/2611.01225v1}{Hexagon 2611.01225v1}, 2026.
+
+\bibitem{ChenII} P. Chen.
+Sharp second-order entropy asymptotics for disjoint Egyptian fraction representations.
+\href{https://hexagonmath.org/2611.01226v1}{Hexagon 2611.01226v1}, 2026.
+
+\bibitem{ChenIII} P. Chen.
+Second-order extremal asymptotics for unit fractions and Dickman phase transitions.
+\href{https://hexagonmath.org/2611.01294v1}{Hexagon 2611.01294v1}, 2026.
+
+\bibitem{CA} P. Chen and M. Ai.
+Robust multivariate local limit theorems for reciprocal subset sums.
+\href{https://hexagonmath.org/2611.01295v1}{Hexagon 2611.01295v1}, 2026.
+
+\bibitem{CF} D. Conlon, J. Fox, X. He, D. Mubayi, H. T. Pham, A. Suk and J. Verstra\"ete.
+A question of Erd\H{o}s and Graham on Egyptian fractions.
+\emph{Discrete Analysis} (2025), article 28.
+\href{https://arxiv.org/abs/2404.16016}{arXiv:2404.16016}.
+
+\bibitem{Croot} E. S. Croot III.
+On unit fractions with denominators in short intervals.
+\href{https://arxiv.org/abs/math/9904181}{arXiv:math/9904181}.
+
+\bibitem{ER} P. Erd\H{o}s and A. R\'enyi.
+\href{https://www.renyi.hu/~p_erdos/1965-15.pdf}{Probabilistic methods in group theory}, 1965, Section~2, Theorem~2.
+
+\bibitem{LZ} H. Li and Z. Zhang.
+Improved bounds for unit fractions.
+\href{https://arxiv.org/abs/2612.04037}{arXiv:2612.04037}.
+
+\bibitem{LS} Y. P. Liu and M. Sawhney.
+On further questions regarding unit fractions.
+\href{https://arxiv.org/abs/2404.07113}{arXiv:2404.07113}.
+
+\bibitem{MV} H. L. Montgomery and R. C. Vaughan.
+\href{https://personal.science.psu.edu/rcv4/personal/Publications/large_sieve.pdf}{The large sieve}.
+\emph{Mathematika} \textbf{20} (1973), 119--134, Theorem~2.
+\end{thebibliography}
+\end{document}
+
