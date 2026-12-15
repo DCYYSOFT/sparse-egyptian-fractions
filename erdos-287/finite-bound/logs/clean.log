@@ -1,0 +1,115 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+      "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "inputRev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+Erdos287/Audit.lean: OK
+Erdos287/Basic.lean: OK
+Erdos287/Coverage.lean: OK
+Erdos287/Endpoint.lean: OK
+Erdos287/FinBridge.lean: OK
+Erdos287/Finite.lean: OK
+Erdos287/FiniteR9.lean: OK
+Erdos287/Five.lean: OK
+Erdos287/Harmonic.lean: OK
+Erdos287/Layers.lean: OK
+Erdos287/PrimeCheck.lean: OK
+Erdos287/Primes.lean: OK
+Erdos287/Rational.lean: OK
+Erdos287/Row.lean: OK
+Erdos287/Sequence.lean: OK
+Erdos287/SmallLayers.lean: OK
+certificates/all-pairs.txt: OK
+certificates/prime-witnesses.txt: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+New empty output directory <BUILD>
+Checking Basic  2026-12-15 11:16:45 UTC
+Checking Sequence  2026-12-15 11:16:47 UTC
+Checking Finite  2026-12-15 11:16:47 UTC
+'Erdos287.finite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Rational  2026-12-15 11:16:48 UTC
+'Erdos287.gap_of_unit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Coverage  2026-12-15 11:16:48 UTC
+'Erdos287.R9.full_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R9.endpoint_bracket' does not depend on any axioms
+Checking SmallLayers  2026-12-15 11:16:55 UTC
+'Erdos287.R9.five_clear' depends on axioms: [propext, Quot.sound]
+'Erdos287.R9.two_clear' depends on axioms: [propext, Quot.sound]
+Checking Endpoint  2026-12-15 11:16:55 UTC
+'Erdos287.R9.endpoint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Harmonic  2026-12-15 11:17:04 UTC
+Checking Layers  2026-12-15 11:17:06 UTC
+Checking Five  2026-12-15 11:17:08 UTC
+Checking Row  2026-12-15 11:17:10 UTC
+Checking PrimeCheck  2026-12-15 11:17:15 UTC
+Checking Primes  2026-12-15 11:17:17 UTC
+Kernel checked prime table suffix starting at 2406
+Kernel checked prime table suffix starting at 2286
+Kernel checked prime table suffix starting at 2166
+Kernel checked prime table suffix starting at 2046
+Kernel checked prime table suffix starting at 1926
+Kernel checked prime table suffix starting at 1806
+Kernel checked prime table suffix starting at 1686
+Kernel checked prime table suffix starting at 1566
+Kernel checked prime table suffix starting at 1446
+Kernel checked prime table suffix starting at 1326
+Kernel checked prime table suffix starting at 1206
+Kernel checked prime table suffix starting at 1086
+Kernel checked prime table suffix starting at 966
+Kernel checked prime table suffix starting at 846
+Kernel checked prime table suffix starting at 726
+Kernel checked prime table suffix starting at 606
+Kernel checked prime table suffix starting at 486
+Kernel checked prime table suffix starting at 366
+Kernel checked prime table suffix starting at 246
+Kernel checked prime table suffix starting at 126
+Kernel checked prime table suffix starting at 6
+Kernel checked prime table suffix starting at 0
+'Erdos287.R9.base_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R9.top_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FinBridge  2026-12-15 11:32:20 UTC
+Checking FiniteR9  2026-12-15 11:32:32 UTC
+'Erdos287.R9.finite_R9' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Audit  2026-12-15 11:32:35 UTC
+'Erdos287.R9.beyond_last' depends on axioms: [propext, Quot.sound]
+Checking ExtensionRow  2026-12-15 11:32:37 UTC
+'Erdos287.R72.extra_base_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R72.extra_top_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R72.placement' does not depend on any axioms
+'Erdos287.R72.extra_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExtensionEndpoint  2026-12-15 11:32:39 UTC
+'Erdos287.R72.bracket_eq' depends on axioms: [propext]
+'Erdos287.R72.extension_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R72.endpoint_order' depends on axioms: [propext]
+'Erdos287.R72.value_decimal' depends on axioms: [propext]
+Checking Extension  2026-12-15 11:32:41 UTC
+'Erdos287.R72.rowLimit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R72.join_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R72.row_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R72.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R72.finite_R72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R72.finite_extra_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExtensionAudit  2026-12-15 11:32:43 UTC
+'Erdos287.R72.frozen_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R72.gain' depends on axioms: [propext]
+'Erdos287.R72.row_decimal' does not depend on any axioms
+'Erdos287.R72.boundary' depends on axioms: [propext]
+theorem Erdos287.R72.finite_R72 : ∀ (k : ℕ) (hk : 2 ≤ k) (s : Fin k → ℕ),
+  StrictMono s →
+    1 < s ⟨0, ⋯⟩ →
+      ∑ i, 1 / ↑(s i) = 1 → s ⟨k - 1, ⋯⟩ ≤ ⌊2 * 116946569 ^ 127 * Real.exp (40157 / 40000)⌋₊ → 3 ≤ max_gap k s :=
+fun k hk s hs h0 hu hi =>
+  Or.casesOn
+    (le_or_gt (s ⟨k - 1, Decidable.byContradiction fun a => row_increment._proof_2 k hk s a⟩)
+      ⌊2 * Real.exp 1 * 116946569 ^ 127⌋₊)
+    (fun h => finite_R9 k hk s hs h0 hu h) fun h => increment k hk s hs h0 hu h hi
+theorem Erdos287.R72.finite_extra_row : ∀ (k : ℕ) (hk : 2 ≤ k) (s : Fin k → ℕ),
+  StrictMono s →
+    1 < s ⟨0, ⋯⟩ → ∑ i, 1 / ↑(s i) = 1 → s ⟨k - 1, ⋯⟩ ≤ ⌊2 * 117348821 ^ 127 * Real.exp 1⌋₊ → 3 ≤ max_gap k s :=
+fun k hk s hs h0 hu hi =>
+  Or.casesOn
+    (le_or_gt (s ⟨k - 1, Decidable.byContradiction fun a => row_increment._proof_2 k hk s a⟩)
+      ⌊2 * Real.exp 1 * 116946569 ^ 127⌋₊)
+    (fun h => finite_R9 k hk s hs h0 hu h) fun h => row_increment k hk s hs h0 hu h hi
+All 20 modules passed.

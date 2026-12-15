@@ -1,13 +1,14 @@
 # Egyptian fractions and Erdős problem 287
 
-Both studies grew out of work on [Erdős problem 287](https://www.erdosproblems.com/287). If distinct integer denominators greater than one have reciprocals summing to one, must some consecutive denominators in increasing order differ by at least three?
+These studies grew out of work on [Erdős problem 287](https://www.erdosproblems.com/287). If distinct integer denominators greater than one have reciprocals summing to one, must some consecutive denominators in increasing order differ by at least three?
 
 | Study | What it contributes | Materials |
 | --- | --- | --- |
+| R72 · Finite denominator bound | Lean verifies every largest denominator through approximately $3.6234582814\times10^{1025}$. | [Result and reproduction](erdos-287/finite-bound/) · [Lean theorem](erdos-287/finite-bound/Erdos287/Extension.lean) · [Axiom audit](erdos-287/finite-bound/logs/reimport.log) |
 | R61 · Sparse Egyptian fractions | A common set of denominators for an interval of target sums. The question arose while trying to repair a reciprocal sum after changing some denominators. | [Paper](Sparse-Egyptian-Fractions.pdf) · [Finite Lean proofs](finite-lean/) |
 | R69–R71 · Denominator gaps | A working proof for sufficiently large maximum denominators. Lean checks the finite combinatorics and threshold calculations. The analytic estimates still need expert review. | [Paper](erdos-287/R71-delivery/manuscript/paper.pdf) · [Reproduction guide](erdos-287/R71-delivery/) · [Lean scope](erdos-287/R71-delivery/FORMAL-SCOPE.md) |
 
-**Problem 287 remains unresolved by these results.** The large-scale argument leaves a gap above the separately verified finite range. Each study documents its own assumptions and formal coverage.
+**Problem 287 remains unresolved by these results.** The interval between the verified finite range and the large-scale argument remains uncovered here. Each study documents its own assumptions and formal coverage.
 
 ## Sparse Egyptian fractions on a prescribed lattice
 
