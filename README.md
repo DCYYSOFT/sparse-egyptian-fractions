@@ -2,6 +2,8 @@
 
 These studies grew out of work on [Erdős problem 287](https://www.erdosproblems.com/287). If distinct integer denominators greater than one have reciprocals summing to one, must some consecutive denominators in increasing order differ by at least three?
 
+[Research overview](research-287/) · [中文研究总结](research-287/README.zh-CN.md) · [Standalone Python certificate](research-287/certificate/) · [Descent and open questions](research-287/descent.md)
+
 | Study | What it contributes | Materials |
 | --- | --- | --- |
 | R72 · Finite denominator bound | Lean verifies every largest denominator through approximately $3.6234582814\times10^{1025}$. | [Result and reproduction](erdos-287/finite-bound/) · [Lean theorem](erdos-287/finite-bound/Erdos287/Extension.lean) · [Axiom audit](erdos-287/finite-bound/logs/reimport.log) |
