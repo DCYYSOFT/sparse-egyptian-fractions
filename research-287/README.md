@@ -23,7 +23,7 @@ The key step is short. Suppose $p\ge29$ and $2p+1$ are prime. For $2p+1\le M<5p$
 
 | Result | Evidence and limits |
 | --- | --- |
-| Larger finite interval | Local Lean 4.36.0 logs record a linked result through $\lfloor 2e\cdot5481495030379787^{127}\rfloor$ at row 2248. The full extension is not bundled here. The certificate above is an independent, smaller computation. |
+| Larger finite interval | [R78 Lean proof and reproduction](../erdos-287/R78/) through $\lfloor 2e\cdot5481495030379787^{127}\rfloor$, inclusive, at row 2248. [Verification record](../erdos-287/R78/verification/). The Python certificate above covers a smaller range independently. |
 | Sparse Egyptian fractions | A paper construction covers a central interval of a rational grid. The finite Lean inequalities assume this coverage. See [the preprint and finite development](https://github.com/DCYYSOFT/sparse-egyptian-fractions). |
 | Large maxima | The R71 finite Lean core checks combinatorics and arithmetic. The analytic tail uses additional paper arguments. Later estimates still leave an enormous gap above the finite range. |
 | Descent | [The descent note](descent.md) explains the remaining simultaneous constraints and a test for one special family. These are working-paper results under stated hypotheses. |
