@@ -156,7 +156,7 @@ def main():
         if not final:
             require(not obj.exists(), 'Unexpected existing object ' + name)
             cmd.extend(['-o', str(obj)])
-        log = logs / (name + '.log')
+        log = logs / ('R9Audit.log' if name == 'Audit' else name + '.log')
         now = time.monotonic()
         print(f'[{i:02d}/99] {file}', flush=True)
         with log.open('xb') as f:
