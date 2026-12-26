@@ -1,0 +1,10 @@
+'Erdos287.R78.Step2356.frozen_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R78.Step2356.decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R78.Step2356.strict_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R78.Step2356.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R78.Step2356.inclusive_decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos287.R78.Step2356.frozen_statement :
+  have max_gap := fun k s => Finset.univ.sup fun i => s ⟨↑i + 1, ⋯⟩ - s ⟨↑i, ⋯⟩;
+  ∀ (k : ℕ) (hk : 2 ≤ k) (s : Fin k → ℕ),
+    StrictMono s →
+      1 < s ⟨0, ⋯⟩ → ∑ i, 1 / ↑(s i) = 1 → s ⟨k - 1, ⋯⟩ ≤ ⌊2 * 12828998566656761 ^ 127 * Real.exp 1⌋₊ → 3 ≤ max_gap k s

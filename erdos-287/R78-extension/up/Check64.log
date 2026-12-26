@@ -1,0 +1,6 @@
+18385829683280125817 18446744073709551616 18531169666926452369 margin 1.159192880906268e-05
+18385829683280125817 OK
+18531169666926452369 OK
+
+'Erdos287.R78.Check64.primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.R78.Check64.crossing' depends on axioms: [propext]
