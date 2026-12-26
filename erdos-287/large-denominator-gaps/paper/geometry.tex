@@ -1,0 +1,60 @@
+\section{Encoding adjacency}
+Here is the plan of the proof of Theorem~\ref{t}. We use a
+multidimensional divisor weight in the spirit of Maynard \cite{maynard}.
+We need prime values in two suitably separated groups of forms.
+A second moment for a majorant over ordinary integers will make the
+probability of occupation of each group exceed $m/g$.
+The delicate point is that squaring two divisor weights with individual
+support exponent $r>1/4$ prevents the use of a termwise rounding error.
+
+Fix integers $g,m>0$ with $11/3<g/m<1+c$.
+Use groups $0,\ldots,g-1$ with $k$ labels each, where $k$ will be
+fixed later. Join labels if their group numbers differ in absolute
+value by between $m$ and $g-m$, inclusively. An independent set of
+groups has size at most $m$. Indeed, let $a_0$ be the least member of a nonempty independent set.
+Each member $x$ satisfies $x<a_0+m$ or $x+m>a_0+g$.
+Map the first set to $x-a_0$ and the second to $x+m-a_0-g$.
+Both maps take values in $\{0,\ldots,m-1\}$ and are separately injective.
+A collision between sets gives a difference $g-m$, an edge since
+$g\ge 2m$. Thus the combined map is injective.
+
+Choose $1/(cm)<d<1/(g-m)$. For each label $i$ of group $s$ choose a
+small open interval near $1+ds$, with all intervals disjoint. By strict
+inequalities we may arrange that any choices $x_i$ in their closures
+satisfy on each edge, for some fixed $\eta>0$,
+\[
+ 1<1/|x_i-x_j|<(1+\eta)/|x_i-x_j|<c .
+\]
+We shall take $x_i=K/k_i$ for positive integers $K,k_i$. Put
+$h=gk$, $G_{ij}=(k_i,k_j)$ and $D_{ij}=|k_i-k_j|/G_{ij}$.
+We require the $D_{ij}$ for \emph{all} unordered pairs to be pairwise
+coprime, and each to be coprime to its endpoints.
+
+\input{placement}
+
+Let $P$ be the product of $D_{ij}$ over edges only, and $P_i$ the
+product over incident edges. Choose $0\le u_0<P$ by the Chinese
+remainder theorem so that $k_i u_0+1$ and $k_j u_0+1$ both vanish
+modulo $D_{ij}$ for every edge. Set
+\[
+ u=Pn+u_0,\qquad F_i(n)=(k_i u+1)/P_i=A_i n+B_i .
+\]
+These integral forms are primitive. A prime dividing $k_i$ cannot
+divide the numerator of the constant term. A prime dividing $P/P_i$
+belongs to a nonincident edge $j,l$. If it divided $k_i u_0+1$, it
+would divide $k_i-k_j$ since $u_0$ is a unit there. Being outside $B$, it
+would divide $D_{ij}$ as well as $D_{jl}$, a contradiction.
+The roots $-(u_0+1/k_i)/P$ are distinct. The system is admissible:
+primes at most $h$ exclude no residue and larger primes exclude at most
+$h$ residues.
+
+Put $a=(1+\eta/4)/(KP)$ and $b=(1+\eta/2)/(KP)$. For $aN<n\le bN$
+and large $N$, $N\le Ku\le(1+\eta)N$. On an edge with $k_i<k_j$,
+\[
+ \frac{k_j}{G_{ij}}\frac{P_i}{D_{ij}} F_i(n)-
+ \frac{k_i}{G_{ij}}\frac{P_j}{D_{ij}} F_j(n)=1.
+\]
+Both integer terms equal $Ku/|x_i-x_j|+O(1)$, hence lie strictly
+between $N$ and $cN$. Each $F_i(n)\ge N/C$ with a fixed
+$C>\max(1,\max_i KP_i/k_i)$. Thus more than $m$ occupied groups
+suffice, where occupation means at least one prime value.

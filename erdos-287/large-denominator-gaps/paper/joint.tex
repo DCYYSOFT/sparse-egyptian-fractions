@@ -1,0 +1,152 @@
+\subsection{Averaging over the modulus}
+In the estimates in this and the next section $m,g$ are local
+summation variables. Write $z\sim Z$ for $Z\le z<2Z$, with $Z\ge1$.
+All scales are bounded by fixed powers of $N$. For
+$m\sim M$, $l\sim H$, $x\sim X$, $y\sim Y$, let $C_m$ count
+$l_1x_2\equiv l_2x_1\bmod m$ over the full intervals. Let $E_m$
+count equal sums of two inverses modulo $m$ over the full $y$ interval,
+using only units modulo $m$. We have
+\[
+ \sum_m C_m\le N^{o(1)}(MHX+H^2X^2),\qquad
+ \sum_m E_m\le N^{o(1)}(MY^2+Y^4).
+\]
+For a nonzero difference after clearing denominators count its divisors.
+For exact product equality fix $l_1,x_2$ and count factorizations.
+For exact equality $1/a+1/b=1/c+1/d$, fix $a,b$. Then
+\[
+ ((a+b)c-ab)((a+b)d-ab)=(ab)^2 .
+\]
+Both factors are positive, since each of $1/c,1/d$ is strictly smaller
+than $1/a+1/b$. The first factor determines the second and hence
+both $c,d$. This gives at most $\tau_2((ab)^2)$ choices per $a,b$.
+For any $\epsilon>0$, $\tau_2(n)\ll_\epsilon n^\epsilon$:
+at a prime power $p^a$ use $a+1\le2^a\le p^{\epsilon a}$ for
+$p^\epsilon\ge2$, and absorb the finite product of the suprema
+of $(a+1)p^{-\epsilon a}$ at smaller primes. This is $N^{o(1)}$
+uniformly for arguments bounded by a fixed power of $N$.
+
+Let $B_m$ denote the sum in the lemma on these intervals with the
+indicated maps, $A$ fixed, and any allowed subsets and coefficients,
+possibly varying with $m$. H\"older with exponents $4,4,2$ bounds the
+sum of absolute values by
+$O((HX)^{1/2}(RM)^{1/4}(\sum C_m)^{1/4}(\sum E_m)^{1/4}M^{1/2})$.
+Consequently
+\begin{equation}\label{triple}
+ \sum_{m\sim M}|B_m|\le N^{o(1)}MHXY
+ [R(1+M/Y^2)(1/(HX)+1/M)]^{1/4}.
+\end{equation}
+This includes $HX>M$ and $m=1$.
+
+\section{Two squared divisor weights}
+Fix $1/4<r<3/11$ and choose $\delta$ as above so that
+\[
+ (1+11r)/4+2\delta<1,\qquad 7r/2+5\delta/2<1.
+\]
+For a real smooth compactly supported $v$ vanishing above $r$, put
+$\Lambda_v(F)=\sum_{d\mid F}\mu(d)v(\log d/L)$ and
+$D(v)=\int_0^\infty |v'|^2$. We prove, for $i\ne j$,
+\begin{equation}\label{two}
+ \sum_n\lambda_{H_{ij}}^2\Lambda_v(F_i)^2\Lambda_v(F_j)^2
+ \le Z_N(K_2D(v)^2+o(1)).
+\end{equation}
+Majorize the interval by a fixed nonnegative smooth compactly supported
+$\psi(n/N)$ on the positive axis with integral arbitrarily close to
+$b-a$. Expand the first square. Each compatible configuration including
+the presieve fixes a class modulo $R\le QN^{2\delta}$. There are at most
+$N^{2\delta+o(1)}$ configurations of bounded coefficient.
+
+Fix one configuration. Let $m,d$ be the least common multiples from
+the expansions at $j,i$ respectively. Both are at most $N^{2r}$
+and coprime to $Q$. By distinct roots, we keep only pairwise coprime
+$R,m,d$. For each $m$ there are $N^{o(1)}$ representations.
+The conditions away from $i$ now fix $n_0\bmod Rm$.
+Set $P_m=A_iRm$ and $c_m=F_i(n_0)\bmod P_m$. This is a unit by
+primitivity at primes of $A_i$, the presieve at primes of $Q$, and
+distinct roots at the remaining primes of $Rm$.
+
+Writing $F_i(n)=dz$, the progression becomes
+$z\equiv c_m\bar d\bmod P_m$, where the bar denotes inversion.
+Fourier expansion of the periodization of
+$\psi((dz-B_i)/(A_iN))$ gives the exact count
+\[
+ \sum_{l\in\mathbb Z}\frac N{Rmd}\widehat\psi(\xi)
+ \exp(-2\pi\mathrm i B_i\xi/(A_iN))e_{P_m}(lc_m\bar d),
+ \qquad \xi=\frac{lN}{Rmd}.
+\]
+Integrate over one period and unfold. Our convention is
+ \[\widehat\psi(t)=\int\psi(y)\exp(-2\pi\mathrm i ty)\,dy.\]
+Smoothness gives absolute convergence.
+
+For the two divisors $a',b'$ at $i$ we use, for any function $\Phi$,
+\[
+ \sum_{g\mid(a',b')}\sum_{t\mid(a'/g,b'/g)}
+ \mu(t)\Phi\left(gt^2\frac{a'}{gt}\frac{b'}{gt}\right)
+ =\Phi([a',b']).
+\]
+Indeed the argument is $a'b'/g$, independent of $t$, so the inner
+M\"obius sum selects $g=(a',b')$. Apply this before subdivision,
+including the condition of coprimality to $P_m$ in $\Phi$.
+Write $a'=gtx$, $b'=gty$. Throughout the expanded sum use
+$d=gt^2xy$, even for noncoprime $x,y$. Coprimality to $P_m$ now
+separates over $g,t,x,y$. The two divisor coefficients separate in
+$x,y$ and we absorb the inverse of $gt^2$ into $c_m$.
+
+For nonzero frequencies use separate signs and dyadic blocks
+$|l|\sim H$, $x\sim X$, $y\sim Y$, $m\sim M$.
+Here $X,Y\le N^r/(gt)$ and $M\le N^{2r}$. Put
+$W=N/(RMgt^2XY)$. For fixed $m,l,x$, write $F(y)$ for the smooth multiplier outside
+the additive character. Uniformly on the closed block,
+\[
+ |F(Y)|+Y\sup_{Y\le y\le 2Y}|F'(y)|\ll W(1+HW)^{-4}.
+\]
+Indeed $HW/8\le|\xi|\le2HW$, $y\partial_y\xi=-\xi$, and the
+Fourier transform and its first derivative decay rapidly.
+Take the dyadic endpoints to be powers of two. Use the identity
+\[
+ F(y)=F(Y)+\sum_{0\le t<Y}\mathbf1_{Y+t<y}
+           (F(Y+t+1)-F(Y+t)).
+\]
+The coefficients in each difference may depend jointly on $l,x$,
+as allowed by the collision estimate. The mean value bound gives
+a cost $O(W(1+HW)^{-4}/Y)$ per difference. Each new $y$ interval
+is a subset of the original interval, whose full collision count
+still applies. Thus the total cost including the initial term is
+$O(W(1+HW)^{-4})$.
+For an explicit truncation bound set $w_*=N/(Rmd)$. We have
+$Rmd\le QN^{2\delta+4r}\le N^2$ for large $N$, also after
+inversion since $gt^2xy\le N^{2r}$. If $|l|>N^4$, then
+$|lw_*|\ge N^3$ and
+\[
+ w_* N^{29} l^2\le |lw_*|^2(N^3)^{10}\le (1+|lw_*|)^{12}.
+\]
+The Fourier tail is therefore $O_\psi(N^{-29})$ per progression
+by summing $1/l^2$. Truncating before inversion costs at most
+$O(N^{2\delta+4r-29+o(1)})$ in total.
+
+Apply \eqref{triple} before summing frequency blocks. For $j=3,4$,
+$(HW)^j/(1+HW/8)^4\le 8^4$. Hence even the weaker multiplier
+bound $O(W/(1+HW/8))$ suffices. The fourth power of the block
+contribution is at most $N^{o(1)}$ times
+\[
+ R M^3 X^3 Y^2(M+Y^2)(MW+X).
+\]
+To track both common divisors put $Z=gt$, $P=N^r$ and
+$A_*=N/(Rgt^2)$, so $W=A_*/(MXY)$. The displayed quantity is
+\begin{align*}
+ &M^3 X^2Y(M+Y^2)(RA_*+RX^2Y)\\
+ &\quad\le P^6(P/Z)^3(2P^2)\bigl(N/Z+R(P/Z)^3\bigr)
+ \le 2(P^{11}N+RP^{14})/Z^4,
+\end{align*}
+since $M\le P^2$, $X,Y\le P/Z$ and $RA_*\le N/Z$.
+After taking fourth roots, the sum over $g,t\le P$ costs at most
+$(1+\log P)^2$. There are $O((1+\log N)^4)$ choices of dyadic scales.
+Summing blocks and configurations gives total error
+\[
+ N^{(1+11r)/4+2\delta+o(1)}+N^{7r/2+5\delta/2+o(1)}=o(Z_N).
+\]
+At frequency zero undo the M\"obius expansion. The factor
+$N\int\psi/(Rmd)$ gives exactly the signed coefficient calculation
+for $H_{ij}v(t_i)v(t_j)$, whose derivative integral is $K_2D(v)^2$.
+No rounding estimate from \eqref{ordinary} is needed. The main term
+is $Z_N K_2D(v)^2\int\psi/(b-a)$. Take the upper limit for fixed
+$\psi$ and then decrease its integral to $b-a$ to obtain \eqref{two}.

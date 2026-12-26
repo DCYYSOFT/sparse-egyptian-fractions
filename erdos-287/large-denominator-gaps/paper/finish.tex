@@ -1,0 +1,125 @@
+\section{Removing small factors}
+Assume $v(0)=1$ and $0\le v\le1$ on the nonnegative axis. Write
+$D=D(v)$ and choose $0<u<1$ with $2\delta+2r+u<1$. Let $R_i$
+be the event that every prime factor of $F_i$ exceeds $N^u$.
+For $k$ sufficiently large, the support in each coordinate of $f$
+is bounded by $\sigma 2^B<u$. Hence on $R_i$ we may replace
+$\lambda_f$ by $\lambda_{H_i}$, and on $R_i\cap R_j$ by
+$\lambda_{H_{ij}}$. We claim
+\begin{align}
+ \sum_n\lambda_{H_i}^2\Lambda_v(F_i)^2&=Z_N J(D+o(1)),\label{single}\\
+ \sum_{n:\,R_i^c}\lambda_{H_i}^2\Lambda_v(F_i)^2
+ &\le Z_N J(C_vu^2+o(1)),\qquad C_v=16(r\|v''\|_\infty^2+2).
+ \label{rough}
+\end{align}
+The first follows from \eqref{ordinary} with $s=\delta+r$.
+For the second we give a comparison that avoids a prime number
+theorem at this step. For $x>0$ write $v_x(t)=v(t)-v(t+x)$, and
+put $T_x=\lambda_{H_i}\Lambda_{v_x}(F_i)$. The estimates
+\[
+ \|v_x\|_\infty\le x\|v'\|_\infty,\qquad
+ D(v_x)\le r x^2\|v''\|_\infty^2
+\]
+follow from the mean value theorem and the support on the positive
+axis. Uniformly for $x>0$ we have
+\[
+ \sum_n T_x(n)^2 = Z_N\big(JD(v_x)+o(x^2)\big).
+\]
+Indeed, apply the proof of \eqref{ordinary} to $T_x/x$. Its coefficients
+are bounded uniformly, so the rounding estimate is unchanged. Each
+Fourier transform in the distinguished coordinate gains the multiplier
+$(1-e^{-(1+\mathrm i\xi)x})/x$, of modulus at most $|1+\mathrm i\xi|$.
+In the integral for the error, take absolute values of the difference
+between the normalized Euler product and its limit before integration.
+The resulting integrand, after removing both multipliers by these bounds,
+tends pointwise to zero and has the same integrable majorant as before
+with two extra linear factors. This proves the uniform assertion.
+
+For $w<p\le N^u$ set $x=\log p/L$. Let $T_x^{(p)}$ omit all divisor
+tuples containing $p$ in any coordinate. When $p\mid F_i$ the other
+forms are units modulo $p$. Pairing the divisors $d,pd$ with $p\nmid d$
+in the $i$th coordinate gives
+$T_x^{(p)}=\lambda_{H_i}\Lambda_v(F_i)$ there, even if $p^2\mid F_i$.
+On the event $U_p$ that all forms are units modulo $p$, we have
+$T_x^{(p)}=T_x$. Consider the signed test
+\[
+ G_p=\mathbf1_{p\mid F_i}-\frac{\mathbf1_{U_p}}{p-h}.
+\]
+Every surviving pair of tuples in $(T_x^{(p)})^2$ has modulus $Qq$
+coprime to $p$. In its progression each of the $h$ distinct roots
+modulo $p$ occurs with the same main term. Hence the main term for
+$G_p$ vanishes. Writing $\mathbf1_{U_p}=1-\sum_j\mathbf1_{p\mid F_j}$
+bounds its rounding error per progression by $2+2(h+1)/(p-h)$.
+Expanding as above and using nonnegativity yields
+\[
+ \sum_{n:\,p\mid F_i}\lambda_{H_i}^2\Lambda_v(F_i)^2
+ \le \frac{\sum_n T_x(n)^2}{p-h}+O(N^{2\delta+2r+o(1)}).
+\]
+The total error is $o(Z_N)$ by the choice of $u$. For any integer
+$B\ge2$ each prime $p\le B$ divides at least $B/p$ integers up to $2B$.
+The sum of the logarithms of distinct prime divisors of $n$ is at most
+$\log n$, so $\sum_{p\le B}(\log p)/p\le2\log(2B)\le4\log B$.
+Since $p-h\ge p/2$, we get $\sum_{w<p\le N^u}x^2/(p-h)\le8u^2$.
+Summing the last comparison over the possible prime divisors proves
+\eqref{rough}, with slack in the displayed constant.
+
+\section{Occupation and conclusion}
+In one group let $Z$ indicate occupation and put
+\[
+ X=\frac{1}{k\beta}\sum_{i\ {\rm in\ group}}\mathbf1_{F_i\ {\rm prime}},
+ \qquad Y=\frac{1}{k\beta}\sum_{i\ {\rm in\ group}}
+ \mathbf1_{R_i}\Lambda_v(F_i)^2 .
+\]
+A prime contributes one to the numerator of $Y$, hence $X\le ZY$.
+Under the normalized weight we have $\E X=1+o(1)$ and
+$\E Y\ge D-C_vu^2+o(1)$ by \eqref{single}--\eqref{rough}.
+On $R_i$ there are at most $2/u$ prime factors with multiplicity for
+large $N$, since $F_i\ll N$. Thus $\Lambda_v(F_i)^2\le4^{2/u}$
+by counting squarefree divisors. For diagonal terms of $Y^2$ use this
+bound once and then \eqref{single}. For off-diagonal terms first
+replace $\lambda_f$ by $\lambda_{H_{ij}}$ on $R_i\cap R_j$,
+then drop both indicators by nonnegativity and apply \eqref{two}.
+Dividing by the total weight yields
+\[
+ \limsup_{N\to\infty}\E Y^2\le
+ \frac{4^{2/u}D}{k\beta}+(1-1/k)D^2K_2I/J^2.
+\]
+Consequently $\limsup_{k\to\infty}\limsup_{N\to\infty}\E(Y-D)^2
+\le2DC_vu^2$. The moment bound above gives
+\[
+ \liminf_{k\to\infty}\liminf_{N\to\infty}\E Z
+ \ge (1-\sqrt{2DC_v}\,u)/D .
+\]
+All bounds hold for the minimum over the fixed number of groups.
+
+\begin{proof}[Completion of the proof of Theorem~\ref{t}]
+With $11/3<g/m<1+c$ fixed, choose $1/4<r<3/11$ with $1/r<g/m$
+and then a sufficiently small $0<\delta\le1/1000$ satisfying both strict exponent
+bounds. Choose $m/g<s<r$ and a smooth function $b_0$ with values in
+$[0,1]$, equal to one on $(-\infty,s]$ and zero on $[r,\infty)$.
+For $x\ge0$ use
+\[
+ v(x)=\frac{\int_x^r b_0(t)\,dt}{\int_0^r b_0(t)\,dt}.
+\]
+Extend by the same formula to the left and multiply by a smooth
+cutoff equal to one for $x\ge-1$ and zero for $x\le-2$.
+Since $b_0^2\le b_0$, this gives $0<D\le 1/s<g/m$.
+Fix $u$ small enough
+that the last probability bound exceeds $m/g$. Then fix a sufficiently
+large finite $k$ and the resulting forms. For all sufficiently large $N$
+the expected number $U$ of occupied groups exceeds $m+\kappa$ for some
+fixed $\kappa>0$.
+
+Thus $\Pr(U>m)\ge\kappa/g$. The maximum atom is at most $N^{-1+o(1)}$
+since the product of the fixed number of divisor counts is $N^{o(1)}$
+and the total weight is asymptotic to $Z_N I$. There are at least
+$N^{1-o(1)}$ successful parameters. For each choose a witnessing edge.
+Its smaller integer is a strictly increasing affine function of $n$
+for that edge. The number of edges is fixed, so each output has bounded
+multiplicity. The constant $C$ was fixed with the forms. Absorbing
+the bounded multiplicity and subpower losses for each $\varepsilon>0$
+gives the assertion.
+\end{proof}
+For $c=2.71$ one can take $g=37,m=10,r=0.272,\delta=0.0001$.
+The two exponents before the $o(1)$ losses are $0.9982$ and $0.95225$.
+These choices fix neither $k$ nor the onset of the asymptotic estimates.

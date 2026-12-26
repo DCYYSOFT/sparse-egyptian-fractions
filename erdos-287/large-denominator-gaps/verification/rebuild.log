@@ -1,0 +1,1147 @@
+Fresh output directory check.9dc5jvbt
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Built 1 Divisors
+Built 2 Affine
+Built 3 Base
+Built 4 FourError
+Built 5 Average
+Built 6 Collision
+Built 7 HarmonicSum
+Built 8 FixedAP
+Built 9 Infinite
+Built 10 Inversion
+Built 11 Gram
+Built 12 Common
+Built 13 Line
+Built 14 Local
+Built 15 Bessel
+Built 16 Moments
+Built 17 Obstruction
+Built 18 LocalDiff
+Built 19 Groups
+Built 20 CharBlocks
+Built 21 OmegaMoment
+Built 22 LocalProduct
+Built 23 Occupation
+Built 24 Correction
+Built 25 PartialCharacter
+Built 26 Parameters
+Built 27 LocalLimit
+Built 28 Poisson
+Built 29 Pole
+Built 30 Powers
+Built 31 EulerTail
+Built 32 Progression
+Built 33 PrimitiveChar
+Built 34 Density
+Built 35 Primitive
+Built 36 CharSieve
+Built 37 Positive
+Built 38 Determinants
+Built 39 Avoidance
+Built 40 CharMultiples
+Built 41 Period
+Built 42 Reduction
+Built 43 Reindex
+Built 44 Reduced
+Built 45 Multiplicity
+Built 46 Decay
+Built 47 Subpower
+Built 48 Multiplier
+Built 49 Extraction
+Built 50 Frequency
+Built 51 Atoms
+Built 52 Cap
+Built 53 Compress
+Built 54 LcmWeight
+Built 55 ReciprocalCount
+Built 56 Difference
+Built 57 BlockBudget
+Built 58 Rough
+Built 59 Energy
+Built 60 Saving
+Built 61 Scale
+Built 62 RoughDivisor
+Built 63 Symmetry
+Built 64 Lift
+Built 65 Template
+Built 66 UnitClass
+Built 67 Truncate
+Built 68 Triple
+Built 69 Variance
+Built 70 Placement
+Built 71 ShortPeriod
+Built 72 Separation
+Built 73 Coordinates
+Built 74 Forms
+Built 75 Admissible
+Built 76 Signs
+Built 77 Budget
+Built 78 Trilinear
+Built 79 Layout
+Built 80 CountAP
+Built 81 Variation
+Built 82 Waves
+Built 83 Output
+Built 84 WeightedBV
+Built 85 ExtractZeta
+Built 86 Controlled
+Built 87 Index
+Built 88 Interval
+Built 89 Prune
+Built 90 VaughanWeight
+Built 91 Smooth
+Built 92 Geometry
+Built 93 FullEuler
+Built 94 ZetaBound
+Built 95 Box
+Built 96 Passage
+Built 97 Presieve
+Built 98 PoleControl
+Built 99 Extrema
+Built 100 BoxSum
+Built 101 Normalize
+Built 102 Majorant
+Built 103 Rescale
+Built 104 Uniform
+Built 105 ResidueSum
+Built 106 BoxEstimate
+Built 107 FactorPhase
+Built 108 RawBound
+Built 109 DyadicSplit
+Built 110 Bundle
+Built 111 Choices
+Built 112 SplitFour
+Built 113 BundleTotal
+Built 114 Allocation
+Built 115 Segment
+Built 116 Packet
+Built 117 Active
+Built 118 CountLevels
+Built 119 Direct
+Built 120 FiniteEuler
+Built 121 RegionTotal
+Built 122 Mode
+Built 123 Spectrum
+Built 124 CountMode
+Built 125 ModeRegion
+Built 126 Integrated
+Built 127 SignalBound
+Built 128 Transform
+Built 129 UniformIntegral
+Built 130 ModeSum
+Built 131 FiniteMean
+Built 132 Paired
+Built 133 LcmInput
+Built 134 Pad
+Built 135 Expansion
+Built 136 PairInput
+Built 137 Stabilize
+Built 138 LcmTotal
+Built 139 FourSum
+Built 140 MeanLimit
+Built 141 Config
+Built 142 PairTotal
+Built 143 SupportBound
+Built 144 Laplace
+Built 145 ConfigError
+Built 146 LaplaceBound
+Built 147 TotalError
+Built 148 EnergyIntegral
+Built 149 WeightedNorm
+Built 150 SquareFormula
+Built 151 CoefficientLimit
+Built 152 Tensor
+Built 153 SpectralError
+Built 154 IntegrateLine
+Built 155 RealLine
+Built 156 SquareError
+Built 157 Combination
+Built 158 Shelf
+Built 159 ShelfEnergy
+Built 160 RealMean
+Built 161 Ramp
+Built 162 LogScale
+Built 163 SquareTuples
+Built 164 AuxWeight
+Built 165 SmallError
+Built 166 Orthogonal
+Built 167 Delog
+Built 168 Extra
+Built 169 Recover
+Built 170 BoxMass
+Built 171 TupleSquare
+Built 172 BoxCut
+Built 173 Screen
+Built 174 BoxEnergy
+Built 175 PrimeRoots
+Built 176 BoxSection
+Built 177 CombineCRT
+Built 178 SectionMass
+Built 179 HitClass
+Built 180 RestrictBox
+Built 181 SectionSupport
+Built 182 Rounding
+Built 183 Sample
+Built 184 PrimeHarmonic
+Built 185 WeightEnergy
+Built 186 PoolError
+Built 187 FiberSize
+Built 188 LineSize
+Built 189 BinScale
+Built 190 PrimeBudget
+Built 191 PairSupport
+Built 192 Shape
+Built 193 Collect
+Built 194 Growth
+Built 195 Ordinary
+Built 196 ExactLog
+Built 197 Design
+Built 198 Score
+Built 199 SieveSplit
+Built 200 InnerWeight
+Built 201 Pin
+Built 202 PrimeDifference
+Built 203 SectionSum
+Built 204 SubLines
+Built 205 Reorder
+Built 206 Trim
+Built 207 Slope
+Built 208 TestSquare
+Built 209 ScoreOn
+Built 210 RootCount
+Built 211 ScoreLimit
+Built 212 FullCycle
+Built 213 Force
+Built 214 TrimSquare
+Built 215 ForcedEuler
+Built 216 Centered
+Built 217 LocalMeans
+Built 218 CycleMean
+Built 219 ForcedMean
+Built 220 Mask
+Built 221 Diagonal
+Built 222 AbsEuler
+Built 223 MaskedBound
+Built 224 Establish
+Built 225 PrimeSlice
+Built 226 AwayLine
+Built 227 FreeLine
+Built 228 ForcedLimit
+Built 229 FromLocal
+Built 230 MarkLine
+Built 231 ForcedLog
+Built 232 PrimeMain
+Built 233 Route
+Built 234 MarkedCompare
+Built 235 DiffEnergy
+Built 236 PhaseGroup
+Built 237 LastRoot
+Built 238 PrimeTest
+Built 239 ConductorPart
+Built 240 LossUnion
+Built 241 PassageClass
+Built 242 PrimeError
+Built 243 AffineWindow
+Built 244 CenterLimit
+Built 245 FlagCounts
+Built 246 FlagAP
+Built 247 LossPassage
+Built 248 ShiftTest
+Built 249 LogSaving
+Built 250 FlagFour
+Built 251 DiffRound
+Built 252 ThirdMoment
+Built 253 TransferAP
+Built 254 Response
+Built 255 WaveEnvelope
+Built 256 TrivialAP
+Built 257 OddLine
+Built 258 PathMass
+Built 259 CommonCycle
+Built 260 RouteScale
+Built 261 WaveSquare
+Built 262 RouteConfig
+Built 263 OddMass
+Built 264 ThetaCap
+Built 265 DiffSigned
+Built 266 OddCross
+Built 267 PrimePassage
+Built 268 SmoothError
+Built 269 DiffMain
+Built 270 PrimeGram
+Built 271 SmoothLimit
+Built 272 WindowCover
+Built 273 SharpBound
+Built 274 PrimeBessel
+Built 275 DiffRatio
+Built 276 TwoInputs
+Built 277 Allowance
+Built 278 PowerTail
+Built 279 Joint
+Built 280 MangoldtBessel
+Built 281 LogWave
+Built 282 BilinearWave
+Built 283 BlockMean
+Built 284 PrefixEnergy
+Built 285 DyadicEnergy
+Built 286 AllEnergy
+Built 287 BlockControl
+Built 288 Controls
+Built 289 Probe
+Built 290 ProbeSplit
+Built 291 CharVariation
+Built 292 ProbeMean
+Built 293 ShortProduct
+Built 294 LambdaPair
+Built 295 TypeOne
+Built 296 TypeWeights
+Built 297 SelbergWeights
+Built 298 VaughanMean
+Built 299 SelbergMean
+Built 300 LogSize
+Built 301 Cost
+Built 302 Switch
+Built 303 SwitchCost
+Built 304 LargeCost
+Built 305 SmallCost
+Built 306 LogTest
+Built 307 WindowRange
+Built 308 UniformMean
+Built 309 OmegaPower
+Built 310 PrimeProbe
+Built 311 CharTheta
+Built 312 PrimeUniform
+Built 313 LogIncrement
+Built 314 ThetaAbel
+Built 315 Shell
+Built 316 ShellTail
+Built 317 PartCost
+Built 318 ResiduePhase
+Built 319 CharHead
+Built 320 PrimitiveList
+Built 321 PhaseEstimate
+Built 322 CharMean
+Built 323 OrthogonalAP
+Built 324 FixedProbe
+Built 325 ProbeAP
+Built 326 ProbeSize
+Built 327 ProbeLine
+Built 328 ProbeSquare
+Built 329 ProbeTerm
+Built 330 ProbeIdentity
+Built 331 ProbeBudget
+Built 332 ProbeError
+Built 333 LogBand
+Built 334 BandTheta
+Built 335 BandRange
+Built 336 BandMass
+Built 337 BandSquare
+Built 338 BandSharp
+Built 339 BandError
+Built 340 BandCompare
+Built 341 BandOrder
+Built 342 BandLimit
+Built 343 PrimeUnconditional
+Built 344 Conclusion
+Independent import
+'LargeGaps.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.group_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.invertLcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.adjacency' depends on axioms: [propext]
+'LargeGaps.product_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.weighted_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.occupation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.distinct_outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.count_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.conditional_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.aggregate_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.of_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.choose_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.large_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.large_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.simultaneous_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.incident_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.integral_form' depends on axioms: [propext]
+'LargeGaps.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.primitive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.divisor_subpower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.divisor_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.atom_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.omega_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.omega_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.log_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.insert_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.bv_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.prime_power_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.fixed_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.fixed_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.remove_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.powers_negligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.collision_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.avoid_collisions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Pattern.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Pattern.pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.template' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Frame.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Frame.Root.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Frame.Root.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Frame.Root.edge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Frame.Root.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Frame.Root.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Frame.Root.scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Frame.Root.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Frame.Root.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.group_label' depends on axioms: [propext]
+'LargeGaps.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.count_from_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.gaps_from_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.split_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.reciprocal_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.product_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.inverse_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Block.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mean_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.trilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.scale_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.affine_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.separate_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.controlled_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Controlled.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.smooth_trilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.rapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.kernel_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mult_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.decay_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mult_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.box_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.amp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.box_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.high_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Inside.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.box_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.block_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.harmonic_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.bundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.save_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.save_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.absorb_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.bundle_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.tail_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.short_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.piece_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.split_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.nonempty_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.levels_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.split_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.region_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.count_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.region_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.residue_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.inverse_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.phase_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.direct_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.common_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.lcm_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.twist_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mode_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mode_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.modes_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.lcm_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.lcm_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.fold_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.lcm_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.paired_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.normalize_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pair_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.unit_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.zero_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.outside_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.count_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.step_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.double_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.expand_four_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.expand_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.count_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Config.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Config.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.config_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.total_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.rough_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.sf_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.rough_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.rough_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.log_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.sieve_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.prime_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pole_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pair_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.series_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.zeta_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pole_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pole_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.inv_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pair_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.lin_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.local_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.local_z_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.local_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.correction_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.dominated_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.bounded_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.correction_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.tail_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.above_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.factor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.factor_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.local_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.same_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.density_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.density_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pWave_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pWave_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.wave_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.shifted_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.shifted_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.extract_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.basic_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.partial_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.raw_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.unitDensity_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.basic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.divided_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.modulus_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.totient_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.ratio_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.ratio_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.normalized_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.divided_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.normalized_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.weighted_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.localU_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.raw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.local_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.all_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pool_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.allocated_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.allocated_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.allocated_sqfree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.alloc_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.allocation_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.packet_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.packet_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.joint_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.joint_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.joint_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.cost_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.cost_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.underlying_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.underlying_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.finite_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.measurable_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.measurable_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.integrated_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.integrated_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.measurable_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.signal_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.integrable_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.selector_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.finite_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.finite_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pad_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pad_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pad_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pad_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pad_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pad_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.used_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.stable_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.exact_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.limit_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.laplace_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.laplace_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.damping_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.laplace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.measurable_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.kernel_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.energy_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Transform.coefficient_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Transform.square_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Transform.square_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.cutoff_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Transform.bounded_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Transform.selector_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Transform.coefficient_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.vertical_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.vertical_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.line_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.line_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.line_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.line_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.tensor_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.tensor_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.SmoothLine.compact_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.SmoothLine.smooth_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.SmoothLine.test_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.SmoothLine.test_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Transform.integrable_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Transform.integrable_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.combination_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.combination_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.combo_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.combo_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.combo_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.signed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.narrow_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.narrow_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.log_scale_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.shelf_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.shelf_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.shelf_deriv_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.energy_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.energy_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.baseEnergy_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.shelf_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.shelf_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.sum_sq_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.orthogonal_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.shelf_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.dyadic_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.bin_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.total_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.total_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.coordinate_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.width_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mass_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.distinct_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.box_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.box_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.box_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.boxes_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.box_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.section_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.section_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.width_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.all_completions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.section_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.section_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.split_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.split_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.split_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.box_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.split_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.restrict_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.section_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.box_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.whole_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.section_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.unit_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.primary_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.primary_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.sliced_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.sliced_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.primary_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.sliced_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.total_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.bins_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.depth_grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.depth_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.loss_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.spacing_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.reach_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.support_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.spacing_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.loss_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mass_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.completion_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.beta_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.correlation_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.scale_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.scale_grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.correlation_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.coord_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.flat_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.flat_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.flat_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.flat_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.ramp_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.ramp_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.ramp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.ramp_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.ramp_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.aux_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.aux_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.aux_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.aux_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.aux_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.aux_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.short_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.extra_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.extra_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.extra_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.split_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.extra_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mem_squareTuples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.used_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.side_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mark_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.side_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.recover_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.recover_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.recover_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.sieve_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.prescreen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.screen_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.prime_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.isolated_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.root_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.combine_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.away_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.joint_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.hits_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.full_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mem_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.count_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.window_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.sample_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.sample_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.joint_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.fiber_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.joint_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.tensor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.paired_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.paired_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.collect_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mass_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.paired_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.polylog_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.floor_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.normalized_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.value_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.isolated_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.wide_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.narrow_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.base_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.shape_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.total_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.total_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.small_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.square_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.square_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.sieve_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pin_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.multiply_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.narrow_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.aug_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.aug_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.aug_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.aug_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.order_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.one_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.pair_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.single_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.pair_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.score_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.score_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.score_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.power_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.values_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.majorize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.term_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.term_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.score_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.expected_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.upper_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.raw_le_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.diag_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.lower_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.upper_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.beta_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.prime_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.raw_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.pair_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mean_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.scaled_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.scaled_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.scaled_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.diag_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.marked_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.distinct_exists' depends on axioms: [propext, Quot.sound]
+'LargeGaps.Design.establish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.local_to_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.count_from_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.gaps_from_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.prime_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.log_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.log_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.remove_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.main_prime_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.prime_of_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.restrictTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.other_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.omitted_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.test_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.test_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.test_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.prime_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.log_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.weighted_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mem_shiftWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.affine_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.slope_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.eval_unit' depends on axioms: [propext, Quot.sound]
+'LargeGaps.Design.theta_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.theta_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.totient_lower_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.count_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.theta_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.prime_passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.root_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.center_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.center_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mask_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mask_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mask_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mask_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.masked_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.split_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.sieve_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.log_injective_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.away_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.away_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.drop_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.SmoothLine.cut_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.marked_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.free_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.free_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.marked_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.small_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.loss_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.factor_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.factor_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.prime_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.prime_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.cutoff_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.pool_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.increment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.center_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.loss_passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.wave_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.wave_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.wave_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.wave_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.wave_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.SmoothLine.diff_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.SmoothLine.diff_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.SmoothLine.diff_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.uniform_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.third_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.uniform_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.major_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.envelope_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.envelope_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.envelope_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.envelope_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.exact_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Transform.square_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.wave_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.diff_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.extra_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.diff_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.diff_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.diff_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.rough_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.two_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.count_from_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.gaps_from_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.blanket_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.blanket_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.trim_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.trim_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.in_blanket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.trim_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.trim_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.cycle_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.joint_in_blanket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.cycle_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.selected_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.cycle_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.pass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.pass_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.pass_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.pass_pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.final_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.final_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.final_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.route_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.residue_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.route_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.flag_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.flag_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.path_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.flag_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.flag_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.flag_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.flag_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.lcm_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.four_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.double_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.four_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.double_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.flag_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.four_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Route.four_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.inner_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.inner_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.respond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.response_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.common_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.common_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.response_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.route_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.route_config' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.path_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.weighted_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.smooth_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.window_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.sharp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.smooth_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.cover_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.joint_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.joint_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.count_from_distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.gaps_from_distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.logDeriv_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.selberg_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.vaughan_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.dual_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.gram_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.weighted_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.weighted_bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.char_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.char_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.char_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.lift_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.lift_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.cross_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.cross_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.count_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.char_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.modulus_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.straight_eval' depends on axioms: [propext, Quot.sound]
+'LargeGaps.odd_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.soft_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.soft_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.odd_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.odd_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.sum_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.char_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.char_odd_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.odd_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.odd_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.straight_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.odd_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.gram_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.prime_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.prime_bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.tail_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.nonprime_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.mangoldt_bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.wave_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.logKernel_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.wave_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.wave_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.wave_pair_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.bilinear_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.block_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.log_wave_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.energy_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.psi_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.energy_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.dyadic_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.all_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.longMu_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.longMu_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.longLambda_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.longMu_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.longMu_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.control_of_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.short_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.long_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.lambda_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.short_lambda_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mu_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.probe_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.probe_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.probe_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.probe_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.probe_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.probe_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.waveL1_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mean_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.afCut_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.cut_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.probe_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mean_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.mean_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.drop_short_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.cut_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.lambda_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.vaughan_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.char_abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.char_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.type_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.cut_mu_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.cut_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.log_nat_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.log_nat_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.zeta_nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.zeta_nat_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.vaughan_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.tail_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.tail_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.tail_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.sq_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.plain_mu_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.selberg_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.selberg_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.logSize_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.logSize_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.switch_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.switch_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.logSize_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.small_log_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.log_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.switch_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.joint_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.waveCost_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.block_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.switch_save' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.switch_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.short_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.large_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.small_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.logTest_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.log_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.WindowRange.logTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.WindowRange.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.vaughan_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.uniform_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.omega_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.shell_power' depends on axioms: [propext]
+'LargeGaps.shell_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.power_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.powers_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.prime_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.shell_saving' depends on axioms: [propext, Quot.sound]
+'LargeGaps.shell_calc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.shell_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.shell_cover' depends on axioms: [propext, Quot.sound]
+'LargeGaps.shell_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.finite_char_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.char_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.char_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.theta_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.PrimitiveChar.theta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.increment_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.probe_factor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.theta_abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.fixed_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.weighted_characters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.entry_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.raw_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.forced_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.forced_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.stable_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.forced_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.abs_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.abs_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Spectrum.forced_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.forced_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.phase_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.part_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.forced_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.part_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.part_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.part_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.part_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.witness_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.phase_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.phase_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.charList_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.primitive_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.orthogonal_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.probe_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.probe_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.probe_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.probe_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.probe_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.probe_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.log_scale_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.probe_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Lines.Screen.probe_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.log_test_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.window_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.LogBand.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.band_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.band_theta_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.LogBand.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.prime_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.smooth_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.outer_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.inner_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.factor_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.band_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.compare_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.outer_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.inner_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.scaled_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Design.prime_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.analytic_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.consecutive_large_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.large_denominator_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unconditional audit passed

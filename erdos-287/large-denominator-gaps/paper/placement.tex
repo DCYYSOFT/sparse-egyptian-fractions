@@ -1,0 +1,45 @@
+Number the labels in increasing order of their disjoint intervals
+$(u_i,v_i)$, $1\le i\le h$. We give a deterministic construction.
+Adjoin a dummy label $H=h+1$. Put $B=(H+1)H!$ and $R=B^H$.
+Fix a large integer $L_0$ such that $L_0/v_i+3<L_0/u_i$ throughout.
+Then $Y_i=\lfloor L_0/v_i\rfloor$ decreases strictly. Define
+\[
+ s_i=H-i,\qquad a_i=R(Y_i+1)+B^i-s_i\quad(i<H),\qquad a_H=0,
+ \qquad k_i(t)=a_i t+s_i.
+\]
+For each positive integer $t$, $k_H(t)=0$ and the positive entries
+decrease strictly, since $0<B^i-s_i<R$ for $i<H$.
+With $K=RtL_0$, the inequalities
+\[
+ Rt(Y_i+1)<k_i(t)\le Rt(Y_i+3)
+\]
+give $K/k_i(t)\in(u_i,v_i)$ for every real label.
+
+For $i<j$, $k<l$ (including the dummy label), write $d_1=j-i$
+and $d_2=l-k$. Distinct pairs have nonzero determinant
+\[
+ \Delta=(a_i-a_j)d_2-(a_k-a_l)d_1.
+\]
+Indeed assume $i\le k$. Replacing $a_s$ by $k_s(1)$ preserves the
+determinant because the offsets cancel. Modulo $B^H$ we have
+$k_s(1)\equiv B^s$ even at $s=H$. Modulo $B^{i+1}$ the determinant
+is therefore $B^i d_2$ if $i<k$ and $B^i(d_2-d_1)$ otherwise.
+Both are nonzero modulo $B^{i+1}$ since the lengths are positive
+and less than $B$, and coincident starts require distinct lengths.
+
+Choose $t>0$ congruent to one modulo $R$ and zero modulo every
+prime outside $B$ dividing one of the finitely many nonzero
+determinants. Here and below a prime outside $B$ means a prime
+not dividing $B$. The Chinese remainder theorem applies. Set
+$k_i=k_i(t)$. If such a prime $p$ outside $B$ divides two distinct
+differences, eliminating the offsets gives $p\mid t\Delta$.
+Hence $p\mid t$ by construction. But then the first difference
+is $d_1$ modulo $p$, impossible since $p>H$. In particular no
+prime outside $B$ divides two real entries, by using the two pairs
+ending at the dummy label.
+
+For $i<j<H$ we have $B^i\mid k_i,k_j$ and
+$(k_i-k_j)/B^i\equiv1\bmod B$, since $k_s\equiv B^s\bmod R$.
+Thus $G_{ij}=B^i$. The reduced differences are pairwise coprime
+and coprime to both endpoints. All primes at most $h$ divide every
+real entry and none divides any reduced difference.

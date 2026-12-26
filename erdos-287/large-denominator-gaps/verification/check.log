@@ -1,0 +1,3 @@
+Both literal statements matched. The only additions to statement.txt are the threshold and the last-index condition.
+344 modules and both audit sources passed the source scan.
+799 axiom checks passed. Only propext, Classical.choice and Quot.sound occur.

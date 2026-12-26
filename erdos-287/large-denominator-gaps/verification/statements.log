@@ -1,0 +1,2 @@
+'LargeGaps.consecutive_large_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.large_denominator_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]

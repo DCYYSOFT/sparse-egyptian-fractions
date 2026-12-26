@@ -1,0 +1,206 @@
+\appendix
+\section{A second proof of the single-prime estimate}\label{app}
+We give a route to \eqref{prime} for $2s<1/200$, sufficient here since
+$\delta$ can be arbitrarily small. This is the argument used in the formal proof. We use the fixed-modulus prime number theorem and
+the ordinary divisor-weight calculation above.
+
+\subsection{A mean square on primes}
+Here $R$ is a positive integer. Let $\mathcal X$ be any set of distinct
+primitive characters of conductor at most $R$, extended by zero on
+nonunits. Its size is at most $R^2$. For $x\ne y$ in this set, the
+product $x\overline y$ is a nonprincipal character modulo the product
+of the two conductors. Its sum over any interval has absolute value at
+most $2R^2$ by complete periods.
+
+For nonnegative weights $w_n$ on a finite interval, suppose
+$\sum_n w_n\le A$ and $|\sum_n w_n x(n)\overline{y(n)}|\le B$
+for distinct characters in $\mathcal X$. Then
+\[
+ \sum_{x\in\mathcal X}\left|\sum_n w_n z_n x(n)\right|^2
+ \le (A+R^2B)\sum_n w_n |z_n|^2.
+\]
+Indeed the squared weighted norm of $\sum c_x x(n)$ is at most
+$A\sum |c_x|^2+B(\sum |c_x|)^2$ by expansion. Take $c_x$ equal to the
+conjugate of the inner sum and use Cauchy--Schwarz twice. Unit weights
+on $(0,Y]$ give the factor $Y+2R^4$.
+
+For $R^{16}\le Y$ and $Y$ sufficiently large we claim
+\begin{equation}\label{bessel}
+ \sum_{x\in\mathcal X}\left|\sum_{Y<n\le2Y}z_n x(n)\right|^2\ll Y^2
+ \qquad (|z_n|\le\Lambda(n)),
+\end{equation}
+where $\Lambda$ is the von Mangoldt function. First take $z$ supported
+on primes. On odd integers use the square of the one-dimensional
+divisor weight with form $n$, scale $Y$, presieve modulus two and
+a fixed smooth compactly supported function equal to one at zero
+and zero on $[1/8,\infty)$. Put $w_n=0$ on even integers.
+Then $w_p=1$ in the interval and $\sum w_n\ll Y/\log Y$ by
+\eqref{ordinary}. The local factor at the first prime above two causes
+no difficulty for the ordinary asymptotic, which uses only upper bounds
+on the corrected factors and their pointwise limits.
+The expanded weight is a sum of indicators of odd multiples of $d$
+with total absolute coefficient $\ll Y^{1/4}(1+\log Y)^4\le Y^{1/2}$
+for large $Y$. A nonprincipal cross product on such multiples sums
+to at most $4R^2$ in absolute value by subtracting the multiples of
+$[2,d]$. Thus $R^2B\le4R^4\sqrt Y\ll Y/\log Y$. The weighted
+inequality proves \eqref{bessel} on primes. The remaining terms cost
+$\ll R^2Y\log^2 Y$ in mean square since
+$\sum_{p^k\le2Y,\ k\ge2}\log p\ll\sqrt Y\log Y$ by counting bases
+and summing over exponents for each base.
+
+Consequently the same bound holds on $(0,Y]$ for $Y\ge R^{18}$.
+For details, write $H(Y)$ for the left side with the prefix in place
+of the interval. On powers of two,
+$H(Y)\le C(Y^2+YR^{18})$ follows by induction. When
+$Y/2$ is below the threshold in \eqref{bessel}, use the trivial
+$H(Y)\ll R^2Y^2$ from Chebyshev's estimate. Otherwise
+$H(Y)\le2H(Y/2)+O(Y^2)$, and enlarging $C$ closes the induction.
+Pad with zeros up to the next power of two.
+
+\subsection{Two estimates for the same smooth sum}
+Fix $\psi\in C_c^\infty(\mathbb R)$ and an integer $X\asymp N$ with
+$X\ge N$ such that $W(n)=\psi(\log(n/N))$ vanishes for $n>X$.
+It also vanishes for $n^2\le X$ once $N$ is large. Write
+$L_X=1+\log X$ and
+\[
+ M(a)=\sum_{x\in\mathcal X}\left|\sum_{1\le n\le X} W(n)a(n)x(n)\right|.
+\]
+We now exclude the principal character. For every positive integer
+$u$ with $R=u^{16}$ and $R^{100}\le X$ we prove
+\begin{equation}\label{uniform}
+ M(\Lambda\log)\ll_\psi X L_X u^{15}.
+\end{equation}
+Products with $\log$ here are pointwise. Stars denote Dirichlet
+convolution.
+
+Suppose the square root of the character mean square on $(0,Y]$ for
+all sequences dominated by $|a|$ is at most $A Y$, for every
+$Y\le X$, and similarly $B Y$ for $b$. If $a$ vanishes above $U\le X$,
+then
+\[
+ M(a*b)\ll_\psi X AB(1+\log U).
+\]
+Indeed split $m\le U$ into $H\le m<2H$ for powers of two $H$.
+The complementary variable satisfies $n\le X/H$. Fourier inversion of
+$\psi$ separates $W(mn)$ into twists of modulus one with bounded
+total integral of absolute coefficients. Cauchy--Schwarz over
+characters costs at most $A\min(2H,U) B\lfloor X/H\rfloor$ per twist.
+For a second estimate, suppose only $m\le V$ contribute,
+$|a(m)|\le K$ there and $b$ is nonnegative and nondecreasing up to $X$.
+Then
+\[
+ M(a*b)\ll_\psi R^3 V K L_X b(X).
+\]
+For fixed $m$ partial sums of $x(n)$ are bounded by $2R$.
+The total variation of $W(mn)b(n)$ is $\ll_\psi L_X b(X)$
+by telescoping increments of $b$ and of $\log n$.
+
+Put $D=R^{18}$, denoting restrictions to $n\le D$ and $n>D$
+by subscripts $-$ and $+$ respectively. The prefix estimate gives
+$B\ll1$ for $\Lambda_+$, including prefixes shorter than $D$.
+For $\Lambda_-$ the trivial bound gives $A\ll R$.
+When $u^4\le L_X$, use Selberg's identity
+\[
+ \Lambda\log+\Lambda*\Lambda=\mu*(\log^2).
+\]
+It follows by applying the derivation $a\mapsto a\log$ to
+$\Lambda*1=\log$ and convolving with $\mu$.
+The short--short term vanishes since $D^4\le X$. The preceding
+bilinear estimate gives
+$M(\Lambda*\Lambda)\ll_\psi X(L_X+R(1+\log D))$.
+Split the $\log^2$ variable at $T=\lceil L_X\rceil^{80}$.
+For $n\le T$ the complementary M\"obius variable can be restricted to
+$m>R^4$ since $(TR^4)^2\le X$ for large $X$. Its mean square
+constant is bounded by the unit-weight inequality. For $n>T$
+only $m\le X/T$ contribute, so partial summation applies. Thus
+\[
+ M(\mu*(\log^2))\ll_\psi X\left(R(1+\log T)^3+R^3 L_X^3/T\right).
+\]
+Now $D\le T$, $(1+\log T)^6\le L_X$ eventually and
+$u\le L_X^{1/4}$. These bounds imply \eqref{uniform}.
+
+When $L_X\le u^4$, use Vaughan's identity
+\[
+ \Lambda=\Lambda_-+\mu_-*\log-\mu_-*\Lambda_-*1
+             +(\mu_+*1)*\Lambda_+,
+\]
+by expanding the last term. The first term vanishes on the window.
+Partial summation bounds the middle two together by
+$O_\psi(R^3D^2 L_X^2)$ since
+$|(\mu_-*\Lambda_-)(m)|\le\sum_{d\mid m}\Lambda(d)=\log m$.
+The function $\mu_+*1$ vanishes up to $D$ and has magnitude at most
+$2^{\omega(m)}$ by counting squarefree divisors. Its sum of squares
+up to $Y$ is at most $Y(1+\log Y)^4$ by the reciprocal estimate in
+Section~3. Hence its mean square constant is $O(L_X^2)$ by the
+unit-weight bound for $Y>D$. The last term costs $O_\psi(XL_X^3)$.
+As $R^3D^2\le X$ and $L_X^3\le u^{12}$, we have
+$M(\Lambda)\ll_\psi Xu^{15}$. Applying this also to $t\psi(t)$
+and using $\log n=\log N+\log(n/N)$ proves \eqref{uniform}.
+
+\subsection{Summation by conductor}
+For every fixed $B\ge1$, taking $\rho=1/200$, \eqref{uniform} gives
+\begin{equation}\label{weakbv}
+ \sum_{2\le d\le N^\rho}\frac{B^{\omega(d)}}d
+ \sum_{x\bmod d}^{*}
+ \left|\sum_p W(p)(\log p)^2 x(p)\right|=o(NL),
+\end{equation}
+where the star selects primitive characters. Indeed
+$B^{\omega(d)}\ll_B d^{1/32}$ by separating the finitely many primes
+below $B^{32}$. In $2^{16(j-1)}<d\le 2^{16j}$ take $u=2^j$.
+The hypothesis on $R$ holds eventually for every occupied block,
+since $R\le 2^{16}N^\rho$. Higher powers contribute
+$\ll R^2\sqrt X L_X^2$ before weighting, which is absorbed by the
+right side of \eqref{uniform}. Thus the normalized block is
+$O_{\psi,B}(2^{-j/2})$. Each fixed block tends to zero by the
+fixed-modulus prime number theorem in reduced classes and partial
+summation. The geometric tail finishes the proof.
+
+To prove \eqref{prime}, give each prime value $p=F_i(n)$ the weight
+$W(p)(\log p)^2$ in place of the sharp interval condition.
+Only positive $n$ contribute for large $N$. Put $M=A_iQ$ and
+fix $2s<\rho=1/200$. Expand the congruence for each tuple in
+characters modulo $Mq$. Each is induced by a primitive character
+of conductor $d\mid Mq$. All relevant primes exceed $Mq$ for large
+$N$. For the principal character the prime sum is
+\[
+ NL\left(\int_0^\infty \psi(\log v)\,dv+o(1)\right)
+\]
+by the ordinary prime number theorem. The factor multiplying it is
+the signed coefficient for $e=1$ above divided by $\phi(M)$.
+
+To see the cancellation in the coefficient of a fixed primitive
+character $x$ of conductor $d$, write $d=d_0d_1$ where $d_0\mid M$
+and $d_1\mid q$ is squarefree and coprime to $M$. If this is
+impossible its coefficient is zero. Split the signed coefficient
+according to the choices at the primes of $d_1$. Each must be used.
+On one such part the phase $\overline{x(F_i(n))}$ is constant.
+Indeed the presieve fixes $F_i(n)$ modulo $M$, and each forced choice
+fixes the root of a specified linear form modulo the chosen prime.
+These conditions determine $F_i(n)$ modulo $d$.
+
+In the Fourier integral a forced prime replaces $U_p$ by one of
+$-p^{-z_j}/(p-1)$, $-p^{-z'_j}/(p-1)$ or
+$p^{-z_j-z'_j}/(p-1)$. The modulus of each is at most $2/p$.
+As $w>12h$, we have $|U_p-1|\le 3(h-1)/(p-1)<1/2$.
+The cost is thus at most $4/p$ relative to $|U_p|$. To justify
+this comparison, start with a finite product containing all primes
+of $d_1$ and all primes in $(w,N^{2s}]$. Further primes leave the
+integrated sum unchanged by support. Bound its modulus by integrating
+the absolute value of the unforced product times the product of the
+costs. Pass to the limit first at fixed $L$, then use the integrable
+majorant of Section~3. Summing over at most $3(h-1)$ choices per
+forced prime bounds the absolute coefficient by
+\[
+ \ll L^{-(h-1)}(12h)^{\omega(d)}/d,
+\]
+where $d_0\le M$ is absorbed in the constant.
+Now $Mq\le N^\rho$ eventually. Equation~\eqref{weakbv} makes the total
+nonprincipal contribution $o(NL/L^{h-1})$.
+
+Finally bound the interval for $F_i(n)/N$ from above and below by
+smooth cutoffs in the logarithmic variable, using slightly enlarged
+and contracted intervals around $(A_i a,A_i b]$. Their integrals in
+$v$ can approach $A_i(b-a)$ arbitrarily closely. Nonnegativity permits
+this comparison before expansion. The shift $B_i/N$ disappears in the
+limit and the prime weight is uniformly $L^2(1+O(1/L))$ on both fixed
+supports. Using $A_i/\phi(M)=1/\phi(Q)$ now gives \eqref{prime}.

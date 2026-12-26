@@ -1,0 +1,182 @@
+\section{Divisor weights and a single prime}
+Fix the system just constructed. All subsequent estimates as $N\to\infty$
+allow dependence on this fixed system and the chosen functions. Put
+$L=\log N$. Choose $w>12h$ larger than all slopes and all absolute
+pairwise determinants. Let $Q=\prod_{p\le w}p$. By admissibility fix
+one residue modulo $Q$ on which all forms are units. Unless indicated,
+sums over $n$ use this residue and $aN<n\le bN$.
+
+For a set $S$ of $d$ coordinates and real $f\in C_c^\infty(\mathbb R^d)$
+supported in $\sum t_j\le s$ on the nonnegative orthant, write
+\[
+ \lambda_f(n)=\sum_{\substack{r_j\mid F_j(n),\ (r_j,Q)=1\\j\in S}}
+ \prod_{j\in S}\mu(r_j)\,
+ f((\log r_j/L)_{j\in S}),\qquad
+ I(f)=\int_{\mathbb R_+^d}(\partial_1\cdots\partial_d f)^2 .
+\]
+Here $\mu$ is the M\"obius function and $\mathbb R_+=[0,\infty)$.
+Define
+\[
+ C_h=(Q/\phi(Q))^h\prod_{p>w}\frac{1-h/p}{(1-1/p)^h},
+ \qquad Z_N=\frac{(b-a)NC_h}{QL^h}.
+\]
+This product is positive since its factors are $1+O_h(p^{-2})$.
+We claim
+\begin{align}
+ \sum_n\lambda_f(n)^2&=Z_N(I(f)+o(1))
+ &&(d=h,\ 2s<1),\label{ordinary}\\
+ \sum_{n:\,F_i(n)\ {\rm prime}}\lambda_f(n)^2&=Z_N(I(f)+o(1))
+ &&(S=\{1,\ldots,h\}\setminus\{i\},\ 2s<1/2).\label{prime}
+\end{align}
+
+\subsection{Counting residue classes}
+Expand the square using two divisor tuples $r,r'$. Write
+$q=\prod_j[r_j,r'_j]$ with brackets denoting least common multiple.
+Only pairwise coprime coordinate moduli contribute, since the roots
+modulo primes above $w$ are distinct. Then $q\le N^{2s}$ and the count
+in \eqref{ordinary} is $(b-a)N/(Qq)+O(1)$. The absolute rounding
+error in each class is at most two by subtracting the two endpoint
+counts. Each prime dividing $q$ specifies a coordinate and a nonempty
+subset of the two copies. Therefore the total rounding error is
+\[
+ \ll_f \sum_{q\le N^{2s}}(3h+1)^{\omega(q)}
+ \ll_f N^{2s}(1+L)^{3h+1},
+\]
+where $\omega$ counts distinct prime factors. For the last bound use
+$J^{\omega(q)}\le\tau_J(q)$ for integer $J\ge1$, where $\tau_J$
+counts ordered factorizations into $J$ factors. Summing their
+reciprocals gives $\sum_{q\le X}J^{\omega(q)}/q\le(1+\log X)^J$.
+
+For \eqref{prime} first weight primes by $\log F_i(n)$. The values
+belong to one reduced class modulo $A_iQq$, by primitivity, the
+presieve and distinct roots. Their interval is
+$(A_i aN+B_i,A_i bN+B_i]$. The main term is
+$(b-a)N/(\phi(Q)\phi(q))$ since $A_i/\phi(A_iQ)=1/\phi(Q)$.
+
+Appendix~\ref{app} gives a separate argument when $2s<1/200$.
+Here we derive the required error estimate from the classical
+unconditional Bombieri--Vinogradov theorem \cite{bv}. For either endpoint
+$X\asymp N$ and any fixed $\rho<1/2$, $H>0$, it gives
+\[
+ \sum_{l\le N^\rho}\max_{(z,l)=1}
+ \left|\sum_{\substack{p\le X\\p\equiv z\bmod l}}\log p-
+ \frac{X}{\phi(l)}\right|\ll_{\rho,H}N L^{-H}.
+\]
+Indeed the prime powers in the von Mangoldt formulation cost at most
+$O(N^{\rho+1/2}L^2)$ in total. Choose $2s<\rho<1/2$. Denote the sum
+of the two endpoint maxima at $l=A_iQq$ by $E(q)$.
+For squarefree $q$ the number of tuples is at most $(3h)^{\omega(q)}$
+since each prime chooses one coordinate and one of three nonempty
+membership patterns.
+Trivially $E(q)\ll NL\,2^{\omega(q)}/q$ from counting integers in a
+progression and $q/\phi(q)\le 2^{\omega(q)}$. Thus
+\[
+ \left(\sum_{q\le N^{2s}}(3h)^{\omega(q)}E(q)\right)^2
+ \le\sum_q E(q)\sum_q(3h)^{2\omega(q)}E(q)
+ \ll N^2L^{1+18h^2-H},
+\]
+with the same range throughout, using the preceding reciprocal bound.
+Taking $H$ sufficiently large gives $o(N/L^{h-1})$
+before dividing by $L$. Removing the logarithm incurs relative error
+$O(1/L)$ by nonnegativity.
+
+\subsection{Evaluation of the signed coefficients}
+For $e=0,1$ use denominators $q,\phi(q)$ respectively, with $d=h-e$.
+Use Fourier inversion in the form
+\[
+ f(t)=\int \widehat f_*(\xi)\exp(-\textstyle\sum_j(1+\mathrm i\xi_j)t_j)\,d\xi ,
+\]
+where the rapidly decreasing transform includes the normalization and
+comes from multiplying $f$ by $\exp(\sum t_j)$. Write
+$z_j=(1+\mathrm i\xi_j)/L$, and similarly for the primed copy.
+First expand over a finite set of primes above $w$. Each prime is
+unused or belongs to one coordinate, where it divides the first divisor,
+the second, or both. These choices recover the two squarefree tuples
+uniquely. Once the set contains all primes in $(w,N^s]$, adding more
+primes leaves the integrated sum unchanged by the support condition.
+At fixed $L$ the absolute sum of the terms under the integral, apart
+from the two Fourier transforms, is bounded by
+\[
+ \prod_{p>w}(1+6d\,p^{-1-1/L})
+ \le \exp\Big(6d\sum_{n\ge2}n^{-1-1/L}\Big)<\infty .
+\]
+Thus dominated convergence permits passage to the infinite product.
+The local factor is
+\[
+ U_p=1+\sum_{j\in S}
+ \frac{-p^{-z_j}-p^{-z'_j}+p^{-z_j-z'_j}}{p-e}.
+\]
+Extract $\prod_j\zeta(1+z_j+z'_j)/(\zeta(1+z_j)\zeta(1+z'_j))$.
+The remaining factors at $p>w$ are uniformly $1+O_h(p^{-2})$ by
+expansion to first order. Including the finite corrections, their
+product tends pointwise to
+\[
+ (Q/\phi(Q))^d\prod_{p>w}\frac{1-d/(p-e)}{(1-1/p)^d}.
+\]
+Here is a uniform bound that avoids cutting the frequency domain.
+Put $t=1/L$ and $Z_t(x)=t\zeta(1+tx)$ for $\Re x\ge1$.
+The Dirichlet series for $\zeta$ and $1/\zeta$ give
+$|Z_t(x)|\le 2$ and $|Z_t(x)^{-1}|\le 2/t^2$ for all small $t>0$,
+since $t\zeta(1+t)\to1$. Choose $\epsilon>0$ such that
+$|s\zeta(1+s)|\ge1/2$ for $0<|s|<\epsilon$.
+For $t|x|<\epsilon$ this gives $|Z_t(x)^{-1}|\le2|x|$.
+Elsewhere $2/t^2\le2|x|^2/\epsilon^2$.
+Thus each extracted factor multiplied by $L$, with $x=1+\mathrm i\xi_j$,
+$y=1+\mathrm i\xi'_j$, satisfies
+\[
+ \left|\frac{Z_t(x+y)}{Z_t(x)Z_t(y)}\right|\ll |x|^2|y|^2,
+ \qquad
+ \frac{Z_t(x+y)}{Z_t(x)Z_t(y)}\longrightarrow\frac{xy}{x+y}.
+\]
+Dominated convergence and the Laplace integral for each denominator
+give $I(f)$ by differentiation under Fourier inversion. For $e=1$
+the factors above $w$ coincide with those for $e=0$ and the missing
+$Q/\phi(Q)$ is supplied by the progression main term. This proves
+both formulas. The signed coefficient calculation itself used no
+upper restriction on $s$.
+
+\section{Choosing a symmetric weight}
+We use a finite sum of products so that only one-dimensional Fourier
+inversion and differentiation are needed. Fix $0<\delta\le1/1000$. Let $h=gk$ and take the
+largest integer $\ell$ with $2^{\ell^2}\le h$. We work with $h$ large,
+so $\ell\ge 1$. Put
+\[
+ B=\ell^2,\qquad \sigma=\frac{\delta}{8h\ell^3},\qquad
+ T=\frac{\delta}{2\sigma}=4h\ell^3.
+\]
+Choose a real smooth function $V$ equal to one on $[-1,1]$ and zero for
+$|x|\ge 3/2$. Set $A=\int_0^\infty V'(x)^2\,dx>0$ and
+$V_j(x)=V(x/(\sigma 2^j))$ for $0\le j<B$. The derivatives on the
+positive axis have disjoint supports, with squared norms $A/(\sigma 2^j)$.
+Define the symmetric function
+\[
+ f(t)=\sum_{\substack{0\le j_1,\ldots,j_h<B\\ \sum_i 2^{j_i}\le T}}
+       \prod_{i=1}^h V_{j_i}(t_i).
+\]
+On its support in the positive orthant,
+$\sum_i t_i\le 3\sigma T/2<\delta$ and $t_i\le \sigma 2^B\le\delta/(8\ell^3)$.
+Write $H_i,H_{ij}$ for the sections setting the indicated coordinates
+to zero and omitting them. Let $I=I(f)$, $J=I(H_i)$, and
+$K_2=I(H_{ij})$ for $i\ne j$. Symmetry makes these independent of
+the chosen indices.
+
+Put $P=\sum_{j<B}2^{-j}\in[1,2]$ and $D_0=AP/\sigma$.
+By orthogonality, $I/D_0^h$ equals the probability that
+$\sum_i2^{j_i}\le T$ for independent indices of law $2^{-j}/P$.
+The expected sum is $hB/P$, so Markov's inequality gives
+$I/D_0^h\ge1-1/(4\ell)$. For a section with one or two coordinates
+omitted, collect equal products on the remaining coordinates. Their
+coefficients count the allowed completions, since $V_j(0)=1$.
+For one omitted coordinate the coefficient is at most $B$ and
+equals $B$ whenever the remaining sum is at most $T/2$, since
+$2^B\le h\le T/2$. For two omitted coordinates it is at most $B^2$.
+Applying orthogonality again and Markov's inequality at $T/2$ gives
+\[
+ (1-1/(2\ell)) B^2D_0^{h-1}\le J\le B^2D_0^{h-1},
+ \qquad K_2\le B^4D_0^{h-2}.
+\]
+Thus $K_2 I/J^2\le1+o_h(1)$ and for $\beta=J/I$ we have
+$k\beta\gg (\delta/g)\ell\to\infty$.
+Normalize $\lambda_f^2$ to a probability. A prime value of $F_i$
+forces $r_i=1$ on the support for large $N$, so by
+\eqref{ordinary} and \eqref{prime} its probability is $\beta+o(1)$.

@@ -1,0 +1,86 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\e}{\mathrm e}
+\newcommand{\E}{\mathrm{E}}
+\title{Large prime factors of consecutive integers and gaps in Egyptian fractions}
+\author{DCYYSOFT}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every $c>8/3$ we prove that there is a fixed
+$C>1$ such that at least $N^{1-\varepsilon}$ consecutive pairs in
+$[N,cN]$ have a prime factor at least $N/C$ in each member, for each
+$\varepsilon>0$ and all sufficiently large $N$. Joint counting of a
+Fourier frequency and a divisor permits support exponents approaching
+$3/11$. This gives the large-denominator case of Erd\H os problem 287.
+\end{abstract}
+\section{The reduction}
+For an integer $n>1$ write $P^+(n)$ for its largest prime factor.
+\begin{theorem}\label{t}
+For every real $c>8/3$ there exists $C>1$ such that for each
+$\varepsilon>0$ and all sufficiently large integers $N$ there are at least
+$N^{1-\varepsilon}$ integers $x$ satisfying
+\[
+ N\le x<x+1\le cN,\qquad
+ \min\{P^+(x),P^+(x+1)\}\ge N/C.
+\]
+\end{theorem}
+\begin{corollary}
+There exists an absolute $M_0$ such that if $k\ge2$ and
+$1<n_1<\cdots<n_k$ are integers with $\sum_i 1/n_i=1$ and $n_k\ge M_0$,
+then some consecutive difference is at least three.
+\end{corollary}
+\begin{proof}
+Take $c=2.71$, fix the resulting $C$, then take $\varepsilon=1/2$.
+Set $M=n_k$, $N=\lceil M/\e\rceil$, $B=\lceil 3C\rceil$ and $D=B!$.
+For $M$ sufficiently large we have $2.71N\le M\le\e N<3N$,
+$N/C>BD$, and Theorem~\ref{t} gives at least one pair at scale $N$.
+If $n_1>N$, then
+\[
+ 1\le\sum_{N<j\le M}j^{-1}<\int_N^M\frac{dt}{t}\le 1,
+\]
+a contradiction. If all gaps are at most two, then at least one of
+$x,x+1$ occurs, by considering the last denominator at most $x$.
+Let $p\ge N/C$ be a prime divisor of that denominator.
+
+All selected multiples of $p$ have the form $pt$ with $1\le t\le B$.
+Let $L$ be the least common multiple of the selected denominators
+coprime to $p$, with the empty least common multiple equal to one.
+Multiplying the original equality by $pDL$ and reducing modulo $p$ gives
+\[
+ L\sum_{t:\,pt\text{ selected}}D/t\equiv0\pmod p .
+\]
+As $p\not\mid L$, the sum is divisible by $p$. Its value lies between
+$1$ and $BD<p$, which is impossible.
+\end{proof}
+\input{geometry}
+\input{weights}
+\input{finite}
+\input{joint}
+\input{moments}
+\input{finish}
+\input{characters}
+\section*{Scope and disclosure}
+The corollary supplies no numerical threshold. In particular, this
+argument leaves the unrestricted problem open.
+OpenAI models assisted substantially with the mathematics, Lean code and writing.
+The accompanying Lean 4 development proves Theorem~\ref{t} and its
+corollary as \texttt{consecutive\_large\_factors} and
+\texttt{large\_denominator\_gaps} in the namespace \texttt{LargeGaps}.
+It uses the small-support argument in Appendix~\ref{app} and the
+fixed-modulus prime number theorem in Mathlib. The formal statements
+concern the two results, without a claim of formal verification for
+every auxiliary estimate in its full generality here.
+\begin{thebibliography}{9}
+\bibitem{bv} K.~S. Kedlaya, \emph{The Bombieri--Vinogradov theorem
+(statement)}, MIT 18.785, Spring 2007, Theorem 1.
+\url{https://kskedlaya.org/18.785/bombieri.pdf}
+\bibitem{maynard} J.~Maynard, \emph{Small gaps between primes},
+\url{https://arxiv.org/abs/1311.4600}.
+\end{thebibliography}
+\end{document}

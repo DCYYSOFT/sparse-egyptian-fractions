@@ -1,0 +1,35 @@
+\section{A collision estimate}
+Write $e_q(z)=\exp(2\pi\mathrm{i}z/q)$ for $q\ge1$. For a map $a$
+from a finite set $S$ to the residues modulo $q$, let $C(a)$ count ordered
+pairs of inputs with equal images. For a second such map $b$ on $T$,
+put $d(j,k)=b(j)-b(k)$ on $T^2$.
+\begin{lemma}
+If $|w_i|,|v_j|\le1$, then
+\[
+ \left|\sum_{i\in S} w_i\sum_{j\in T} v_j e_q(a(i)b(j))\right|^4
+ \le |S|^2 q C(a) C(d).
+\]
+\end{lemma}
+\begin{proof}
+Let $W(t)=\sum_i e_q(a(i)t)$, and let $R(t)$ count representations
+$t=d(j,k)$. Cauchy--Schwarz in $i$ bounds the square of the absolute
+value by $|S|$ times the sum of squares of the absolute values of the
+inner sums. Expanding these squares and summing over $i$ first gives
+\[
+ \sum_{j,k} v_j\overline{v_k} W(d(j,k))
+ \le \sum_t R(t)|W(t)|.
+\]
+The left side is real and nonnegative by construction.
+Another application of Cauchy--Schwarz gives the claim, since
+$\sum_t R(t)^2=C(d)$ and orthogonality gives $\sum_t|W(t)|^2=qC(a)$.
+\end{proof}
+In particular take $q=ARm$, $i=(l,x)$, $j=y$ and
+$a(i)=clx^{-1}$, $b(j)=y^{-1}$, with $c,x,y$ units modulo $q$.
+Reduction modulo $m$ sends every collision of $a$ to a solution of
+$l_1x_2=l_2x_1$ modulo $m$. Every collision of $d$ gives equality of
+two sums of inverses after exchanging the second and fourth indices.
+For subsets of dyadic intervals the counts can therefore be bounded
+using the full intervals, requiring only the $y$ variables to be units
+modulo $m$. There is no restriction on $l$ or the size of $|S|$
+relative to $m$.
+
