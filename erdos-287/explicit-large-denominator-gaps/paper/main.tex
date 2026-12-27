@@ -1,0 +1,1346 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,url}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\E}{\mathbb E}
+\newcommand{\V}{\mathbb Z/26\mathbb Z}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\e}{\mathrm e}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\code}[1]{\texttt{#1}}
+\allowdisplaybreaks
+\setlength{\emergencystretch}{2em}
+\title{An explicit large-denominator bound for gaps in Egyptian fractions}
+\author{DCYYSOFT}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give an unconditional upper bound on the last denominator of a finite
+Egyptian fraction expansion of one with distinct denominators greater
+than one and all gaps at most two. The bound is very large. We construct
+two consecutive integers with large prime factors by detecting a pair
+of prime values on a graph of affine forms. A weighted Fourier inequality
+on 26 vertices uses divisor sums marked by prime factors in 26 intervals.
+A joint estimate for two ordinary divisor squares handles the part
+outside the range of our estimates for primes in progressions.
+The accompanying Lean proof checks the bound including its endpoint.
+\end{abstract}
+
+\section{Statement and arithmetic reduction}
+Write
+\[
+ k=2^{2800000},\qquad h=26k,\qquad
+ M_0=\left\lceil\exp\big(h^{10000h^2}\big)\right\rceil .
+\]
+All finite decimals in the proof stand for rationals.
+\begin{theorem}\label{main}
+For every integer $d\ge2$ and every strictly increasing sequence of
+natural numbers $(s_i)_{0\le i<d}$ with $s_0>1$,
+\[
+ \sum_{i=0}^{d-1}\frac1{s_i}=1\quad\text{in }\mathbb R,\qquad
+ s_{d-1}\ge M_0
+ \quad\Longrightarrow\quad
+ \max_{0\le i<d-1}(s_{i+1}-s_i)\ge3 .
+\]
+\end{theorem}
+This resolves the indicated range of Erd\H os problem 287~\cite{problem}. It gives
+no conclusion for $s_{d-1}<M_0$. In particular we make no claim that
+the remaining finite range can be searched in practice.
+
+Here is the intermediate assertion we will prove. Fix any integer
+$M\ge M_0$ and put
+\[
+ N=\lceil46M/125\rceil,\quad L=\log N,\quad K=h^{54h},
+ \quad C=(2K)^{8k}.
+\]
+\begin{lemma}\label{pair}
+There is an integer $x$ with $N\le x<x+1\le2.716N$ such that
+each of $x,x+1$ has a prime divisor at least $N/C$.
+\end{lemma}
+To deduce the theorem take $M=s_{d-1}$. We have
+$2.716N<M\le3N$ and $M/N\le125/46<\e$. If $s_0>N$,
+the reciprocal sum is at most $\int_N^M dt/t<1$. Thus when all
+gaps are at most two the list meets $\{x,x+1\}$, by considering the
+first term greater than $x$ if $x$ itself is missing.
+
+Let $p$ be the corresponding prime divisor and $D=3C$. Then $M\le pD$.
+We have $C\le h^{17h^2}$ and $12C^2<L$, using
+$L\ge h^{10000h^2}-2$. In particular $D\,D!<N/C\le p$,
+by bounding $\log(CD\,D!)$ by $\log(CD)+D\log D$.
+The denominators divisible by $p$ are $pj$ for a nonempty subset
+$J\subset[1,D]$. Multiply the reciprocal identity by $pD!$ times
+the product of all denominators coprime to $p$. Reduction modulo $p$
+gives $p\mid\sum_{j\in J}D!/j$, impossible since the sum lies in
+$[1,D\,D!]$. This proves the reduction.
+
+\paragraph{Plan of proof.}
+We use a different family of forms for each $M$ if necessary.
+One exceptional prime is chosen before constructing any forms.
+A small independent set in the graph forces a large Fourier energy
+unless two linked groups have simultaneous prime values. A majorant
+alone would cost too much in this argument. We subtract different
+linear combinations of auxiliary tests at zero and nonzero frequency.
+This separates the two difficult estimates. The tests paired with
+a prime have short support, while the two long squares need only an
+estimate over integers. We detail the numerical certificates and the
+analytic bounds below. This is a computer-assisted proof. The Lean
+sources supply the full derivations of the auxiliary estimates and
+the finite arithmetic certificates. Module names refer to the
+accompanying development unless stated otherwise.
+
+\section{Affine forms and the graph}
+Let $V=\V$. Join $i$ to $j$ when $j-i$ is one of
+$\pm7,\pm8,\pm10,\pm12$. Replace each vertex by $k$ labels and each
+edge by all $k^2$ pairs. Orient edges using the increasing order
+of representatives in $[0,25]$. There are $104k^2$ edges and each
+label has degree $8k$.
+\begin{lemma}\label{indep}
+An independent set has size at most seven. Every independent set of
+size seven is a translate of $\{0,\ldots,6\}$.
+\end{lemma}
+\begin{proof}
+A pair at circular distance greater than six in an independent set
+must have distance $9,11$ or $13$. Translate and if necessary reverse
+to place the pair at $0,d$. The following rows partition the possible
+remaining vertices into cliques, with the fourth clique given by
+the unused eligible vertices.
+\[
+\begin{array}{c|ccc}
+d&1&2&3\\\hline
+9&3,15,22&4,11&5,24\\
+11&2,9&5,17,24&6,13,20\\
+13&2,9&4,11&15,22
+\end{array}
+\]
+Checking differences gives at most four further vertices. Otherwise
+translate a member to zero and take representatives in $[-6,6]$.
+The extreme representatives differ by at most 12, so their ordinary
+distance equals their circular distance and is at most six.
+\end{proof}
+
+Let $p_0=1$ or a prime greater than $h^2$, to be fixed in
+Section~\ref{ap}. For a label $a$ above vertex $i$ set
+\[
+ z_i=(1+9503i/180614)^{-1},\qquad
+ r_i=\begin{cases}6&i<7,\\8&7\le i<14,\\9&14\le i<21,\\12&i\ge21.\end{cases}
+\]
+Choose distinct integers $v_a$ satisfying
+\[
+ |v_a/K-z_i|\le10^{-7},\qquad
+ v_a\equiv r_i\pmod {12!\prod_{p\le2h}p}.
+\]
+In the set consisting of the $v_a$ and zero, demand at most one
+unordered colliding pair modulo each prime $p>2h$, and none modulo
+$p_0$ when $p_0>1$.
+
+Here are details of existence. When adding a point, let $T$ contain
+zero and the points already chosen. For each prime $p>2h$ up to $h^4$ or dividing
+a nonzero difference in $T$, and also for the exceptional prime, avoid
+all residues of $T$. This preserves the conditions by induction. The
+number of such primes is at most $2h^4$ by bounding the logarithm of
+the product of the differences and adding at most $h^4+1$. The sum of their reciprocals is at
+most two. For this last bound the modules \code{PartialSum},
+\code{Harmonic} and \code{Mass} use partial summation for the initial
+primes and bound the tail by the cardinality divided by the cutoff.
+Thus the banned proportions $w_p$ are at most $1/2$ with sum at
+most $2h$. Inclusion-exclusion through degree $10h-1$ gives density
+at least $\exp(-4h)/2$, since the full product is at least
+$\exp(-4h)$ and the next elementary symmetric sum is at most
+$(2h)^{10h}/(10h)!$. Counting on the required progression costs at
+most $3(2h^5)^{10h}$ in rounding, by the Chinese remainder theorem
+and at most $h$ choices per prime. The interval of length $2K10^{-7}$
+leaves more than $h$ survivors even after this loss, using
+$12!\prod_{p\le2h}p\le12!(2h)^{2h}$. This works even if $p_0>K$.
+
+For an oriented edge $e=ab$ above $i<j$, put
+\[
+ d_e=r_j-r_i,\quad D_e=(v_a-v_b)/d_e,\quad
+ \Pi=\prod_eD_e,\qquad \Pi_a=\prod_{e\ni a}D_e .
+\]
+The list of edges gives $7\le j-i\le19$ and $d_e>0$ dividing both
+residues. Thus $d_e$ divides both points, and $D_e>0$. For $p\le2h$
+we have $D_e\equiv-1\bmod p$. For larger primes the collision rule
+implies that the $D_e$ are pairwise coprime and are units against
+their endpoint values. Choose $0\le r<\Pi$ by imposing
+$v_ar\equiv-1\bmod D_e$ at each edge. This works at both ends.
+Define
+\[
+ F_a(n)=A_an+B_a=\frac{v_a(\Pi n+r)+1}{\Pi_a},\qquad
+ \alpha=\frac{1.000000025}{K\Pi},\quad
+ \gamma=\frac{1.00000005}{K\Pi},\quad \Delta=\gamma-\alpha .
+\]
+If $n\in(\alpha N,\gamma N]$, put $U=\Pi n+r$. Then
+$N<KU\le1.000000075N$. Indeed $\Pi\le(2K)^{104k^2}$ and
+$K\Pi\le N/(4\cdot10^7)$. We have the identities
+\[
+ x=\frac{v_b}{d_e}\frac{\Pi_a}{D_e}F_a(n),\qquad
+ x+1=\frac{v_a}{d_e}\frac{\Pi_b}{D_e}F_b(n).
+\]
+The multipliers are integers at most $C$. To check the interval,
+write $w_a=v_a/K$. The common leading term is
+$KU/(1/w_b-1/w_a)$ and the corrections are $v_b/(v_a-v_b)$
+and $v_a/(v_a-v_b)$. Substituting $z_i\pm10^{-7}$ at the endpoints
+gives $N\le x$ and $x+1\le2.716N$ (\code{Geometry}, \code{Hit}).
+Thus simultaneous primality proves Lemma~\ref{pair}.
+
+Take $Q$ to be the radical of
+\[
+ \prod_{p\le h^2}p\ \prod_a v_a\ \prod_{\{a,b\}}|v_a-v_b|.
+\]
+Each form is primitive. Indeed primes dividing $v_a$ cannot divide
+$B_a$, and a prime dividing $\Pi/\Pi_a$ divides the edge modulus of
+two other points, so its root condition cannot hold at $a$.
+For $p\le2h$ all forms are nonzero at $n$ with $\Pi n+r=0\bmod p$.
+For larger $p$ at most $h$ residues are forbidden. Choose one common
+safe class $c\bmod Q$. Outside $Q$ all slopes are units and the roots
+are distinct, since
+$A_aB_b-A_bB_a=\Pi(v_a-v_b)/(\Pi_a\Pi_b)$.
+We have $(Q,p_0)=1$ and $\varphi(A_a Q)=A_a\varphi(Q)$.
+Throughout we use the finite grid
+\[
+ \mathcal G=\{n\in(\alpha N,\gamma N]\cap\mathbb Z:n\equiv c\bmod Q\}.
+\]
+The elementary size bounds used below are
+$\Delta>\exp(-h^5)$, $A_a,B_a<\exp(h^5)$, $\log Q<h^6$ and
+$N\exp(-h^6)\le F_a(n)\le N\exp(h^6)$.
+They follow by multiplying the bounds $v_a,D_e\le2K$ and using
+$\log h\ge1940400$.
+
+\section{The probability space and its tests}
+Put $E=Qp_0$, $u=10^{-70}$, $\delta=.001774025$,
+$\lambda=.999\delta/(h\log h)$ and $H=h^{.99990}$.
+Write $[d]=\log d/L$ for positive integers $d$. Use a smooth
+decreasing step $S_{a,b}$ equal to one up to $a$ and zero from $b$
+onwards. More precisely start with the smooth transition from zero
+to one on $[0,1]$ applied to $2(b-x)/(b-a)$. Average over positive
+translations in $[0,(b-a)/(2m)]$ successively $m=1000h$ times.
+Differentiating the moving averages bounds derivative $j\le m$ by
+$(4m/(b-a))^j$. Define on the positive orthant
+\[
+ g(t)=\frac{\lambda}{\lambda+t}S_{\lambda H/2,\lambda H}(t),\quad
+ f(t)=S_{.9999\delta,\delta}\Big(\sum_a t_a\Big)\prod_a g(t_a),
+ \qquad T(y)=\int_{t\ge y} f(t)\dd t .
+\]
+Our weight is
+\[
+ W(n)=\left(\sum_{\substack{d_a\mid F_a(n)\\(d_a,E)=1\ \forall a}}
+        \prod_a\mu(d_a)\ T\big(([d_a])_a\big)\right)^2 .
+\]
+Write $I,J,K_2$ for the squared $L^2$ norms of $f$ and its marginals
+obtained by integrating out one or two distinct coordinates, respectively.
+Symmetry removes any dependence on the choices. Put
+\[
+ \beta=J/I,\quad B=k\beta,\quad \kappa=K_2 I/J^2,\quad
+ b_E=\prod_{p\mid E}(1-1/p)^{-1},\quad
+ \mathcal Z=\frac{\Delta N}{Q}(b_E/L)^h
+       \prod_{p\nmid E}\frac{1-h/p}{(1-1/p)^h}.
+\]
+All prime products here and below are over positive rational primes.
+The latter product converges to a positive number since $p>h^2$
+and the log tail is dominated by $\sum 2h^2/p^2$.
+Normalize $W$ on $\mathcal G$ to a probability measure. We justify
+positivity and prove the bounds
+\[
+ B\ge132.23535,\qquad \beta\le10^{-12},\qquad
+ |\kappa-1|\le3\cdot10^{-18}.
+\]
+A value is rough if every prime factor has coordinate greater than
+$u$. As $\lambda H<u$, at a rough value only $d_a=1$ contributes.
+We can therefore integrate out that coordinate before evaluating
+the sum. We call this deletion and write $W_{-a}$ or $W_{-a,-b}$
+for the corresponding squared weight. Averages with these weights
+divided by $\mathcal ZJ$ or $\mathcal Z K_2$ are denoted by
+$\langle\cdot\rangle_a$ or $\langle\cdot\rangle_{ab}$.
+
+For $\epsilon=10^{-24}$ and $d'=\epsilon/2$ put
+\[
+ b_s(t)=\frac{S_{s-d',s}(t)-S_{s-d',s}(t+d')}{d'},\quad
+ v_s(x)=\int_{s-\epsilon}^s b_s(t)(1-x/t)_+\dd t,\quad
+ L_s(F)=\sum_{d\mid F}\mu(d)v_s([d]).
+\]
+The nonnegative bump has integral one by translation. On rough values
+all factors of $E$ are absent, since $\log p_0\le4L^{1/5}$ and
+$\log Q<h^6$. Off the rough set we will sometimes use instead the
+divisors of the squarefree part with primes of $E$ removed.
+Set
+\[
+ a=.271437,\quad b=.248225875,\quad r'=2b-a=.225014750,\quad
+ d_0=.01,\quad c'=2b-d_0=.486451750 .
+\]
+Here $a,b$ are real test parameters when used as subscripts of $L$.
+For indices $0$ through $4$ take $(s_i,z_i)$ in order to be
+$(a,a),(a,r'),(r',r'),(b,b),(c',d_0)$ and set $m_i=1$.
+For $5\le i\le30$ take successive intervals $(l_i,t_i]$ from
+the list below after division by $10^4$.
+\[
+\begin{gathered}
+2450,2500,2550,2600,2650,2715,2800,2900,3000,3100,3200,3300,3400,\\
+3500,3600,3700,3800,3900,4000,4100,4200,4300,4400,4500,4600,4700,4760 .
+\end{gathered}
+\]
+Use $(s_i,z_i)=(.48645-t_i,d_0)$ and let $m_i$ count the distinct
+prime factors of $F$ with coordinate in $(l_i,t_i]$. Put
+\[
+ P(F)=\ind_{F\ {\rm prime}},\quad
+ T_i(F)=\ind_{F\ {\rm rough}}m_i(F)L_{s_i}(F)L_{z_i}(F),\qquad
+ Y^*(F)=\sum_i y_iT_i(F)
+\]
+where $y=(.9409,.0582,.0009,0,\ldots,0)$. Thus $Y^*$ is the
+rough indicator times $(.97L_a+.03L_{r'})^2$. On a prime in our
+range $T_i=\pi_i=\ind_{i<5}$, hence $0\le P\le Y^*$.
+The predicted means in a deleted coordinate are
+\[
+ m_i^*=\begin{cases}1/s_i&i<5,\\
+ \log(t_i/l_i)/s_i&i\ge5,\end{cases}\qquad
+ y_*=\sum y_im_i^*=.9991/a+.0009/r'\le3.684780999998 .
+\]
+
+\section{A quantitative edge criterion}\label{criterion}
+All scores at a label are evaluated at its form and divided by $B$.
+Write $X=P/B$, $U_i=T_i/B$, $Y=Y^*/B$. For each Fourier
+frequency $j$ use a row $w_j$, with $w_0$ for zero and $w_1$ for
+every other frequency. Here are the two rows multiplied by $10^7$,
+read across successive lines.
+\begin{small}
+\begin{verbatim}
+        0  -1146374         0   7683793  -3469866    130203    366652
+   658666    944358   1258368   1391946   1320233   1250238   1180939
+  1112268   1044151    976522    909316    842474    775943    709672
+   643613    577722    511962    446296    380696    315049    250394
+   187366    126830     97261
+
+        0  -1323033         0   7673040   3481593    197280    435121
+   728429   1015416   1333245   1468503   1394714   1320603   1247160
+  1174314   1101987   1030105    958601    887410    816473    745732
+   675134    604627    534161    463689    393162    322422    252551
+   184087    117382     74890
+
+\end{verbatim}
+\end{small}
+Let $C_j=w_jU$ and $R_j=Y-C_j$. We will establish the following
+bounds, where $\mathcal A$ is the rational matrix specified in
+Section~\ref{matrix}. At every label,
+\begin{align}
+ k\E X&\ge1-10^{-14},\qquad k\E Y\le3.684781,\label{means}\\
+ |kB\,{\rm Cov}(U_i,U_l)-\mathcal A_{il}|&\le2\cdot10^{-7},\qquad
+ |kB\,{\rm Cov}(X,U_i)-\pi_i|\le10^{-7}.\label{same}
+\end{align}
+For any two distinct labels, including labels above the same vertex,
+\begin{equation}\label{cross}
+ k^2|{\rm Cov}(R_j,R_j')|\le10^{-8},\qquad
+ k^2|{\rm Cov}(X,C_j')|\le10^{-8},
+\end{equation}
+where a prime denotes evaluation at the second label.
+
+\begin{lemma}
+Equations \eqref{means}--\eqref{cross} imply simultaneous prime
+values at the endpoints of an edge.
+\end{lemma}
+\begin{proof}
+We use the same letters for sums of scores above each vertex.
+For $f$ on $V$ let $\bar f$ denote its average and
+$\widehat f(j)=26^{-1}\sum_x f(x)\exp(2\pi ijx/26)$.
+Use $\langle z,w\rangle=\Re(z\overline w)$.
+The two rows, in order zero and nonzero, give
+\[\begin{gathered}
+ (y-w_j)\mathcal A(y-w_j)^t\le q_j,\quad
+ w_j\pi=m_j',\\
+ (q_0,q_1)=(1.010003,.051670),\quad
+ (m_0',m_1')=(.3067553,.98316).
+\end{gathered}\]
+These are integer comparisons in \code{QuadCert}. The row norms
+$\|w_j\|_1,\|y-w_j\|_1$ are at most $3.3,4.3$. Thus the diagonal
+error for the first form is at most $4.3^2(2\cdot10^{-7})$.
+For the second it is at most $3.3\cdot10^{-7}$, absorbed by
+replacing $132.23535$ with $132.235$ in the denominator.
+Set $Z_j=\widehat{R_j-\E R_j}(j)$. Summing covariances, the
+$26k$ same-label pairs contribute with factor $1/26^2$ and all
+other pairs together cost at most $10^{-8}$. Consequently
+\begin{align*}
+ \E|Z_j|^2&\le\frac{q_j+.000005}{26\cdot132.235}+10^{-8}
+ \le\sigma_j^2,\qquad(\sigma_0,\sigma_1)=(.01714,.003879),\\
+ \E\langle\widehat X(j),\widehat{C_j-\E C_j}(j)\rangle
+ &\le D_j:=m_j'/(26\cdot132.235)+10^{-6}.
+\end{align*}
+
+Suppose there is no hit. For each sample the support $S$ of $X$
+is independent. Put $G=26/7$, $A=G\ind_S$ and $\nu=1-|S|/7$.
+We have $\bar A=1-\nu$ and $\overline{A^2}=G(1-\nu)$.
+If $|S|=7$, Lemma~\ref{indep} gives for $j\ne0$
+\[
+ |\widehat A(j)|=\frac{|\sin(7\pi j/26)|}{7|\sin(\pi j/26)|}
+ \le c_j .
+\]
+Use $c_0=0$, $c_{26-j}=c_j$ and the following upper bounds
+multiplied by $10^5$ for $1\le j\le13$.
+\[
+\begin{gathered}
+88722,59269,22896,7367,22278,20154,6778,\\
+8077,15675,12585,1784,9553,14296 .
+\end{gathered}
+\]
+They sum over all modes to $5.64572$ after rescaling. The check
+uses rational approximations to the roots of unity, with accumulated
+error at most $.000075$ in the normalized seven-term sum
+(\code{Root}, \code{Table}, \code{Phases}, \code{Cert}).
+
+For $j\ne0$ apply $xy\le t_jx^2+y^2/(4t_j)$ with
+$t_j=\sigma_j/(2c_j)\le.15$. If $|S|\le6$, Parseval bounds
+$\sum_{j\ne0}t_j|\widehat A(j)|^2$ by
+$.15(G(1-\nu)-(1-\nu)^2)\le.37$. This extra cost is covered at
+zero frequency since
+\[
+ .37\ind_{\nu>0}+\nu^2/.30\le G\nu
+ \qquad(\nu=0,1/7,\ldots,1).
+\]
+Using $-\nu\Re Z_0\le\nu^2/.30+.075|Z_0|^2$ gives
+\[
+ \sum_j\langle\widehat A(j),Z_j\rangle
+ \le \Re Z_0+G\nu+.075|Z_0|^2+
+ \sum_{j\ne0}\left(t_jc_j^2+|Z_j|^2/(4t_j)\right).
+\]
+Now bound $\langle\widehat X-\widehat A,Z_j\rangle$ at each
+frequency by $|\widehat X-\widehat A|^2+|Z_j|^2/4$. The sum of
+the first squares is $\overline{X^2}-2G\bar X+G(1-\nu)$.
+Use $X^2\le XY$, take expectations, and subtract
+$\sum_j\E\langle\widehat X(j),Z_j\rangle$. By Parseval the
+centered part of $Y$ cancels, leaving
+\[
+ 2G\E\bar X\le G+3.684781\E\bar X+
+ \sum_j(D_j+\sigma_j^2/4+c_j\sigma_j)+.075\sigma_0^2 .
+\]
+The total cost after $3.684781\E\bar X$ is at most
+$26(.000291)+.003879(5.64572)\le.02949$.
+This contradicts $\E\bar X\ge1-10^{-14}$.
+\end{proof}
+
+\section{Normalization and local products}
+We give details of the estimates used in the remaining proof.
+All limits of auxiliary cutoffs in this paper keep $M$ fixed.
+In particular the availability of an arbitrarily fine auxiliary
+approximation does not increase $M_0$.
+
+\subsection{The profile}
+Let $A=\int_0^\infty g$ and $D=\int_0^\infty g^2$.
+Direct integration on the plateau and on the full support gives
+\[
+ A\ge\lambda\log(1+H/2)\ge.99989\lambda\log h,\qquad
+ D\le\lambda,\qquad A^2/D\le10^{-14}.
+\]
+For the upper ratio use $A\le\lambda\log(1+H)$ and
+$D\ge\lambda H/(2+H)$. Before imposing the sum cutoff, the
+three integrals $I,J,K_2$ are $D^h,A^2D^{h-1},A^4D^{h-2}$.
+In each case the retained fraction lies in $[1-10^{-18},1]$.
+Indeed, use independent coordinates of density $g^2/D$ on the
+common variables. The expectation of their sum is at most
+$.9991\delta$ and its variance is at most $10^{-84}$. For example
+$\int tg^2\le\lambda^2\log(1+H)$ and
+$\int t^2g^2\le\lambda^3H$. The bound follows by substitution,
+using $H/h=\exp(-.00010\log h)$. The other variables in each copy
+have density $g/A$ and add at most $2\lambda H$. The cutoff is
+therefore one in both copies whenever the common sum is at most
+$.9998\delta$. Chebyshev's inequality proves the claim. It follows
+that $|\kappa-1|\le3\cdot10^{-18}$ and
+\[
+ k\beta\ge(1-10^{-18})(.99989)^2\frac{.999\delta\log h}{26}
+ \ge132.23535 .
+\]
+These comparisons are checked in \code{Profile}, \code{Fractions}
+and \code{Concentration} and the product integration modules.
+
+\subsection{The local calculation}
+Expand two copies of a tail sum. Outside $E$ a prime can be active
+at only one label, on the left, the right, or both sides.
+In an ordinary complete residue average the cost is $1/p$.
+If one form is constrained to a reduced class of values, the
+other roots have cost $1/(p-1)$ by orthogonality on units. Put
+$e=0,1$ in the two cases and $d=h-e$. A deleted coordinate can
+be replaced by a ramp, whose density is $-v_s'$ on $[0,\infty)$.
+For spectral variables $\xi_i,\xi_i'$ write
+$w_i=1+\mathrm i\xi_i$, $z_i=w_i/L$, and similarly with primes.
+The local factor is exactly
+\[
+ U_p=1+\frac1{p-e}\sum_{i=1}^d
+         (-p^{-z_i}-p^{-z_i'}+p^{-z_i-z_i'}).
+\]
+Indeed Fourier inversion on each smooth density multiplied by the
+exponential of the sum of its coordinates expresses its tail as an
+integral of $\prod_i\exp(-w_ix_i)/w_i$. The two signs are the
+M\"obius factors. Smooth extensions across zero are used for
+inversion, but the tails integrate only in the positive orthant.
+One first takes finite prime sets, so the expansion is literal.
+
+Extract $\prod_i\zeta(1+z_i+z_i')/
+(\zeta(1+z_i)\zeta(1+z_i'))$. At the origin the remaining local
+factor for $p\nmid E$ is
+\[
+ (1-d/(p-e))(1-1/p)^{-d}=(1-h/p)(1-1/p)^{-h}.
+\]
+For $p\mid E$ the correction is $(1-1/p)^{-d}$. Thus, writing
+$\mathfrak S$ for the product in $\mathcal Z$, the principal
+multiplier is
+\[
+ \mathfrak S(b_E/L)^d\prod_i\frac{w_iw_i'}{w_i+w_i'} .
+\]
+It cancels the tail denominators. Integrating
+$1/(w_i+w_i')=\int_0^\infty\exp(-(w_i+w_i')t)\dd t$
+recovers the scalar product of the densities. This explains both
+the marginal norms and the attached factors
+$J(s,t)=\int_0^\infty v_s'v_t'$. For $s\ge t$ the latter is
+the average of $1/\max(x,y)$ over the two bumps, hence lies
+between $1/s$ and $1/(s-\epsilon)$.
+
+Here are quantitative details of the replacement. On frequencies
+of modulus at most $L^{1/8}$ use the pole expansion of $\zeta$
+(obtained by integrating the fractional part) and compare the
+corrected local factors with their values at zero. The terms
+linear in $1/p$ outside $E$ cancel after extraction. Differences
+are bounded by differentiating $p^{-z}$ along the segment, with
+cost $|z|\log p$. For omitted primes one needs a sum of
+$\log p/(p-1)$, with $p_0$ treated separately using
+$\log p_0/(p_0-1)\le1$ if present. The scale comparison used in
+\code{FrequencyScale} is
+\[
+ 10^4h^6(2L^{1/8}/L)\le L^{-3/8}.
+\]
+On the complementary region use absolute products, bounded via the
+real Euler series at $1+1/L$. Since a frequency exceeds $L^{1/8}$,
+its power $128h$ pays $L^{16h}$. Integrating by parts in the
+smooth extensions supplies these moments, including the linear
+factors in the multiplier. The step derivative bounds allow
+$1000h$ differentiations. The size allowance per transform is
+$h^{2000000h}$ and
+$h^{4000004h}\le L^{1/4}$ follows from $L\ge h^{9999h^2}$.
+The integrated estimates in \code{GlobalEstimate}, \code{MomentRoom}
+and \code{AttachedEstimate} bound the error for two deleted
+coordinates with $2-e$ attached ramps by
+$10^{-200}\mathfrak S(b_E/L)^d K_2$. These majorants also justify
+passage from finite prime sets to the product. For the ordinary
+mass the grid count has an additional endpoint error of at most
+one per compatible assignment. Its modulus outside $Q$ is at most
+$N^{2\delta}$, with at most $(3h+1)^{\omega(q)}$ assignments for
+modulus $q$. Summation and normalization give
+\begin{equation}\label{mass}
+ \left|\frac{\sum_{\mathcal G} W}{\mathcal Z I}-1\right|\le10^{-18}.
+\end{equation}
+Here and in the distribution estimates the three normalizers
+$\mathcal Z I,\mathcal Z J,\mathcal Z K_2$ are each at least
+$N L^{-h}\exp(-h^{10})$, by the profile and size bounds.
+
+For a specified prime mark on an attached coordinate the mark
+is larger than the ramp supports there. No other label may use it.
+Remove $U_p$ from the product and charge $1/(p-e)$.
+Summing over its interval gives $\log(t_i/l_i)$ up to the errors
+estimated below by prime summation. For a forced small prime $q$
+the rule changes. A divisor at its label can include $q$. Sorting
+each divisor by this choice replaces the two ramps there by
+$v_s(x)-v_s(x+[q])$ and its partner, and removes $U_q$ before
+multiplying by $1/q$ in the ordinary case. The energy of the
+difference is bounded by $10^{30}[q]^2$, by the fundamental theorem
+of calculus and the bump bound. The error in the shifted integral
+before $1/q$ is at most
+$10^{-100}L^{-1/8}\mathfrak S(b_E/L)^h K_2$
+(\code{MovedEstimate}). Partial summation of the elementary
+prime bound gives a contribution at most $4\cdot10^{-110}$ from
+$\sum_{q\le N^u}10^{30}[q]^2/q$. If $q\mid Q$ the event is
+empty. If $q=p_0>1$ the divisors already omit $q$, so the ordinary
+unshifted term is charged once with factor $1/p_0$.
+
+\section{Distribution at the specified scale}\label{ap}
+Write $Y_0=L^{1/3}$ and $Z_0=L^{1/5}$ in this section.
+We explain the uniform choice deferred in the construction.
+\begin{lemma}\label{psi}
+There exists $p_0$ as above with $\log p_0\le4Z_0$ such that,
+for every primitive character of conductor $r\le\exp(4Z_0)$
+coprime to $p_0$ and every $uL/2\le\log T\le2L$,
+\[
+ \left|\sum_{n\le T}\Lambda(n)\chi(n)-\ind_{r=1}T\right|
+ \le T\exp(-Y_0/2).
+\]
+\end{lemma}
+\begin{proof}
+We describe the quantitative zero exclusion used in the certificate.
+Set $\alpha_0=10^{-8}/Y_0$. In
+$\Re s\ge1-\alpha_0/100$, $|\Im s|\le2\exp(4Y_0)$,
+the regularized zeta function has no zeros and at most one primitive
+nonprincipal character in this conductor range can have a zero.
+Such a character is real. Write the signal as $-\Re L'/L$.
+The local argument bounds the real part
+of the negative logarithmic derivative at $1+\alpha_0+it$
+by the pole contribution minus nearby zero contributions plus
+a disc error. A zero $\beta+i\gamma$ contributes
+\[
+ \frac{1+\alpha_0-\beta}
+ {(1+\alpha_0-\beta)^2+(t-\gamma)^2}.
+\]
+For the local disc centered at $2+it$ of radius $3/2$ the
+logarithm of the ratio of the maximum modulus to the modulus at
+the center is bounded by $30Y_0$. The character partial sums
+are bounded by the modulus and the Euler product at the center
+gives a lower bound $1/4$. Remove a zero at distance below $5/4$
+by a disc Blaschke factor. This reduces the log budget by at least
+$\log(6/5)$ and costs at most four in the log derivative on the
+disc of radius $11/10$, besides the displayed zero contribution.
+Iteration and the log derivative estimate for the remaining
+zero-free analytic factor give an upper bound $500(30Y_0)$
+for the signal, retaining the negative contribution of a specified
+zero when present (\code{LocalUpper}). Thus after multiplication
+by $\alpha_0$ the nonprincipal signal is at most $.001$ and at
+most $-.989$ at the height of a candidate zero. Positivity of $3+4\cos v+\cos(2v)$ applied to the prime
+power series excludes a nonreal character and controls zeros
+away from the real axis. For two distinct real primitive characters
+use the nonnegative coefficients from
+$(1+\chi_1)(1+\chi_2)$, with the product taken at the common
+modulus. Only the principal term can supply the pole. In detail, the
+scaled zeta signal at zero is at most $1.001$. The triple
+inequality for a nonreal character would give
+$0\le3(1.001)-4(.989)+.001$. For a real character with
+$|t|\ge\alpha_0/2$ the final summand may be replaced by $.501$,
+still impossible. For smaller $|t|$ the retained zero at height
+zero gives an upper bound $-.74$ for the scaled signal.
+Two such characters would give $0\le1.001-2(.74)+.001$.
+For zeta itself the pole expansion excludes $|t|<10\alpha_0$
+in this strip. Elsewhere the scaled pole term at $t$ is at
+most $.01$, and the scaled zeta signal at $2t$ is at most
+$.011$, so the triple inequality again contradicts the zero.
+The precise disc estimates are proved in the chain ending at \code{ZeroBox},
+\code{BoxCharacter} and \code{Exceptional}.
+
+The real-character estimate used there gives
+$10^{-15}r^{-3}\le\alpha_0/100$ for an exception.
+A primitive quadratic conductor has squarefree odd part and
+$2$-part at most eight, by factoring through the square classes
+of local units. If all factors were at most $h^2$ then
+$\log r\le\log8+2h^2\log h$, incompatible with
+$\log Y_0\ge(9999/3)h^2\log h$. Choose one prime factor above
+$h^2$, or take $p_0=1$ in the absence of an exception.
+The modules \code{OneException} and \code{UniformPrime} make
+this choice before any interval or test is specified.
+
+For clarity we give the contour parameters. Subtract the constant
+sequence one in the principal case, so the Dirichlet series has
+no pole at one. For $X=\log T$ and $\eta=\exp(-Y_0)$ use the
+kernel $(\exp(\eta s)-1)/s^2$. Inversion weights the coefficient
+at $n$ by $(\eta-\max(0,\log n-X))_+$. Start at $1+1/X$,
+truncate at height $\exp(3Y_0)$ and move to
+$1-1/(2\cdot10^{10}Y_0)$. The cleared corridor gives an analytic
+series continuation of modulus at most $\exp(4Y_0)$ there.
+The horizontal sides gain $\exp(-6Y_0)$ from the kernel and the
+new vertical side gains $\exp(-X/(2\cdot10^{10}Y_0))$.
+On the original tails absolute summation costs at most
+$\exp(Y_0/2)$. The bounds in \code{MoveLine} and \code{SharpCost}
+give a tapered sum of modulus at most $\exp(X-7Y_0/4)$.
+Divide by $\eta$ and charge $(2T\eta+1)(X+2)+1$ for the end
+interval and rounding. This proves the assertion.
+\end{proof}
+
+For the real lower bound in this argument one can avoid any ineffective
+constant. For nonprincipal quadratic $\chi$, $1*\chi$ is nonnegative
+and at least one on squares, by its prime power factors. Sum it with
+weight $(1-n/X)_+$, where $R=10^5r^2$, $X=2R^2$. The squares give
+at least $R/2$. Summing over the other divisor first gives the inner
+sum $X/(2d)-1/2+d\{X/d\}(1-\{X/d\})/(2X)$ for $d\le X$.
+Partial summation with character sums bounded by $r$ gives
+\[
+ R/2\le (X/2)L(1,\chi)+(4+\log X)r .
+\]
+Thus $L(1,\chi)\ge10^{-6}r^{-2}$. Cauchy's derivative estimate and summation of the periodic
+partial sums give $|L'(s,\chi)|\le128r$ on $|s-1|\le1/4$.
+Any candidate above lies within $\alpha_0$ of one, hence
+$10^{-6}r^{-2}\le128r\alpha_0$. This gives the stated bound
+on the conductor of an exceptional character (\code{RealLower} and the Mellin estimates).
+
+\subsection{Weighted conductor sums}
+Let $J_0=(l,v]$ be an image interval of a form, and put
+$D_*=\lfloor N^{.4999999}\rfloor$. Take $b(n)$ either to be
+$\ind_{n\ {\rm prime}}\log n$ or the number of ordered representations
+by $d$ primes with specified coordinate intervals in $(u,2]$,
+$2\le d\le2\cdot10^{70}$. Repetitions are allowed. The two
+estimates \code{E1Prime} and \code{E1Product} are
+\begin{equation}\label{eone}
+ \sum_{\substack{1<r\le D_*\\(r,p_0)=1}}
+ \frac{(100h)^{\omega(r)}}r\sum_{\chi\bmod r}^{*}
+ \left|\sum_{n\in J_0} b(n)\chi(n)\right|
+ \le N\exp(-Z_0/10).
+\end{equation}
+The star means primitive. We give the argument and the scale losses
+because a qualitative distribution theorem would not suffice.
+
+For $r\le\exp Z_0$ use Lemma~\ref{psi}, removing prime powers
+by counting bases up to $\sqrt v$. In the product case hold all but
+one prime fixed and apply partial summation to the last. If the
+fixed product is $m$, the upper endpoint is at most $v/m$ and the
+lower cutoff is at least $N^u$. The harmonic sum over the other
+factors costs at most $(3L)^{d-1}$. These losses and the conductor
+count are absorbed by the saving $\exp(-Y_0/3)$ before summation.
+
+For the remaining conductors we record the finite large sieve used
+in the proof. For coefficients supported in $[1,A]$ the sum of
+squared character sums over primitive characters through $R$ is at
+most $(4R^2+20A)\sum|z_n|^2$. Indeed Gauss sums and Bessel's
+inequality reduce this to sampling the trigonometric polynomial
+at distinct reduced fractions. Integrate on disjoint intervals of
+length comparable to $R^{-2}$ and bound the integral of the derivative
+of the square by Cauchy--Schwarz and Parseval. For two arrays of
+lengths $A,B'$ a sharp product restriction $l<mn\le v$ costs
+at most
+\[
+ 2(\lfloor\log_2 B'\rfloor+2)
+ \sqrt{4R^2+20A}\sqrt{4R^2+20B'}\,\|z\|_2\|y\|_2
+\]
+in the sum of absolute values. To see this, decompose each prefix
+$n\le\lfloor v/m\rfloor$ into binary intervals, at most one at
+each length. At a fixed length the row sets for the intervals
+are disjoint and so are the column sets. Apply Cauchy--Schwarz
+and the large sieve to these sets, then subtract the lower prefix.
+
+In $R/2<r\le R$ the factor $1/r$ now gives, up to logarithmic
+and coefficient costs, the four terms
+\[
+ \sqrt{AB'}\left(\sqrt{AB'}/R+\sqrt A+\sqrt{B'}+R\right).
+\]
+Split off one prime from a product. The remaining multiplicity is
+bounded by $d!$ and both factors exceed $N^u$. On dyadic blocks
+$AB'\le4v$, so savings come respectively from $R>\exp Z_0$,
+the two lower cutoffs, and $R\le2D_*$. For primes put
+$D=\lfloor\exp(10Z_0)\rfloor$. Use the convolution identity
+\[
+ \Lambda=\Lambda_{\le D}+\mu_{\le D}*\log
+ -\mu_{\le D}*1*\Lambda_{\le D}
+ +(\mu_{>D}*1)*\Lambda_{>D}
+\]
+where $1$ denotes the constant arithmetic function. Periodicity
+and partial summation bound the first three terms after division
+by $r$ by $4D^2\log\lfloor v\rfloor$ per character. The fourth
+has both factors above $D$ and the preceding bilinear estimate
+applies. The squared coefficient sums are bounded using
+$\sum_{m\le A}\tau(m)^2\le A(1+\log A)^3$ by counting ordered
+factorizations. Prime powers cost at most a constant times
+$D_*\sqrt v(1+\log v)^2$ in the unweighted sum.
+
+The shell and power estimates give a bound $N\exp(-Z_0/2)$
+with weight $1/r$ for the large conductors. To insert the weight
+apply Cauchy--Schwarz between this sum and the one with
+$(100h)^{2\omega(r)}/r$. For the latter use the large sieve once
+more, at most $r$ characters of conductor $r$, and
+\[
+ \sum_{r\le D_*}(100h)^{4\omega(r)}/r
+ \le(1+L)^{(100h)^4}.
+\]
+The inequality follows by comparison with ordered divisor counts.
+The numerical absorptions in \code{LogAbsorb} and \code{E1Merge}
+use $Z_0=L^{1/5}$ and $L\ge h^{9999h^2}$. This proves
+\eqref{eone}.
+
+\subsection{Induction to the actual progressions}
+For the tested form the fixed modulus is $F=A_aQ$.
+A variable squarefree modulus $q$ arises from the two divisor
+tuples and possibly one mark. Its multiplicity is bounded by
+$(9h+1)^{\omega(q)}$ by choosing the active label and the side
+or sides at each prime. The indices used for a control are exactly
+$i\ne0,2$. They satisfy
+\[
+ 2\delta+s_i+z_i+\ind_{i\ge5}t_i\le.4999998
+\]
+with the last term interpreted as zero for the first five tests.
+The same holds for $2\delta+2z_i$ without a mark. Since
+$\log F\le2h^6<10^{-7}L$, $Fq\le D_*$. All these moduli are
+coprime to $p_0$.
+
+Orthogonality on the units modulo $Fq$ contributes $1/\varphi(Fq)$.
+A primitive character of conductor $r\mid Fq$ induces at most
+one character at this modulus. Split $r$ into the part in $F$
+and the part in $q$. The latter must divide $q$. Summing over
+the remaining primes using $q/\varphi(q)\le2^{\omega(q)}$
+and the ordered divisor bound pays a power of $1+L$ and leaves
+the conductor weight in \eqref{eone}. For the prime layer
+the total error with multiplicities $(3h+1)^{\omega(q)}$ is at
+most $2(1+L)^{8h}N\exp(-Z_0/10)$ (\code{PrimeCost}).
+
+For products, induced characters also exclude values sharing
+a prime with the modulus. Expand the coprimality condition by
+inclusion-exclusion. A nonempty removed divisor $d\mid q$ is
+at least $N^u$ and coprime to $r$, since the fixed part is below
+$N^u$ and the primitive character already vanishes on its nonunits.
+Thus $d$ and the variable conductor part must both divide $q$.
+The residual coefficients $b(dn)$ are bounded by the factorial of
+the number of factors. The length is at most $v/d$ and the conductor
+cutoff is at most $D_*/d$. Apply the large sieve and Cauchy--Schwarz,
+using $(D_*/d)^2\le N/d$ and
+\[
+ \sum_{d\ge N^u}(100h)^{\omega(d)}/d^2
+ \le N^{-u/2}3^{100h}.
+\]
+The last estimate follows from the series at $3/2$.
+Including the principal character in this correction gives a total
+discrepancy at most $N\exp(-Z_0/12)$ with the larger multiplicities
+(\code{DefectSum}, \code{InducedMoment}, \code{ProductCost}).
+The principal term now has the same unrestricted product count
+for every $q$. It can be pulled outside the signed divisor sums.
+
+For primes use $\log F_a(n)/L=1+O(h^6/L)$ on the image interval,
+with absolute constant one. The local calculation with $e=1$
+cancels $A_a$ using $\varphi(A_a Q)=A_a\varphi(Q)$.
+The omitted prime leaves the factor $1-1/p_0$ if present, and
+one otherwise. The loss $1/p_0<h^{-2}$ is paid on the common
+main term. In particular \code{LowTest} gives
+\begin{equation}\label{low}
+ |\langle P(F_a)\rangle_a-1|\le10^{-15}.
+\end{equation}
+
+\section{Boxes of prime factors}
+For intervals $I_1,\ldots,I_d\subset(u,2]$ open on the left and
+closed on the right define
+\[
+ V(I_1,\ldots,I_d)=
+ \int_{\prod_{i<d}I_i}
+ \frac{\ind_{I_d}(1-\sum_{i<d}x_i)}{1-\sum_{i<d}x_i}
+ \prod_{i<d}\frac{\dd x_i}{x_i},
+\]
+taking the integrand to be zero off the indicated section.
+For the ordered coefficient $b$ of these intervals we have
+\begin{equation}\label{four}
+ \left|\frac{L}{v-l}\sum_{l<n\le v} b(n)-V(I_1,\ldots,I_d)\right|
+ \le L^{-1/2}\qquad(2\le d\le2\cdot10^{70}).
+\end{equation}
+Here the first step is to replace the prime measures, one at a time,
+by $\exp(Lx)\dd x/x$ on the slab
+$\log l<L\sum x_i\le\log v$. Fixing all other coordinates leaves
+one interval, possibly empty. Lemma~\ref{psi} for the trivial character
+and partial summation give total error at most
+$3v(10^{72})^d\exp(-Y_0/3)$, using reciprocal mass at most
+$10^{72}$ per remaining coordinate. In the continuous integral
+change the last coordinate to $t=\sum x_i$. Its weight is
+$\exp(Lt)\dd t$, of integral $(v-l)/L$. Throughout this interval
+$|t-1|\le h^6/L$. Moving the section to one costs at most
+$(10^{72})^d10^{211}h^6/L$ after normalization. Indeed the
+reciprocal varies by at most $u^{-2}|t-1|$ on the common domain.
+The two endpoint strips have length at most $|t-1|$ each in the
+penultimate coordinate, where both reciprocal factors are bounded
+by $u^{-1}$. This is why two coordinates are reserved.
+Since $v/(v-l)\le10^9$, the two errors sum to at most $L^{-1/2}$
+by \code{RectBudget}. This proves \eqref{four}, recorded as
+\code{DesignE4}.
+
+Use a mesh denominator $D_g=10^{70}\lceil\exp(10^{200})\rceil$,
+and cells $(i/D_g,(i+1)/D_g]$ covering $(u,2]$. All mark boundaries
+are aligned. For a list of coordinates replace a divisor sum by
+\[
+ \mathcal L_s(x)=\sum_{S\subseteq\{1,\ldots,d\}}
+ (-1)^{|S|}v_s\left(\sum_{i\in S}x_i\right).
+\]
+On squarefree rough values this is exact. For a test or product
+of two tests $O$, let $M_g(O)$ be its prime value plus the sum
+over $2\le d\le2/u$ and all ordered cells of $V/d!$ times $O$
+evaluated at the right endpoints with these subset sums.
+Only these layers occur because $[F_a]\le2$.
+Rounding preserves the marks and changes each subset argument by
+at most $d/D_g$. The ramps are $101$-Lipschitz. The factors
+$2^d$ and the at most four sums in a product are absorbed by the
+mesh size. There are at most $\exp(10^{280})$ ordered boxes per
+layer, so their errors from \eqref{four} are summable even with
+the test bounds $\exp(10^{74})$. The coefficient $1/d!$ removes
+the ordering for distinct primes. Repetitions cost a separate
+error, since then $p^2\mid F_a$ with $p>N^u$. For each such
+prime the primitive form has at most one root modulo $p^2$.
+Summing the interval counts gives a saving from
+$\sum_{n>N^u}n^{-2}$ and at most $\sqrt v$ endpoint errors.
+The pointwise bound $W\le N^{2/10^{76}}$ in \code{PointSieve} and the estimates
+in \code{RepeatCost} absorb this contribution.
+
+For a fixed form the normalized count per box differs from
+a common multiplier times $V$ by at most $3/\sqrt L$
+(\code{BoxTransfer}). The multiplier is the same as in the prime
+calculation. Thus the error in replacing it by one is applied
+after summing the signed volumes. For a second distinct form
+with a control $j$, attach its two ramps without roughness,
+using only divisors prime to $E$. Denote this test by $T_j^0$.
+Also allow the unmarked square with both parameters $z_j$.
+The mark, when present, forces a root at the second form, with
+local factor $1/(p-1)$ and the corresponding factor erased
+from the product. Partial summation of Lemma~\ref{psi} replaces
+the sum of these factors by $\log(t_j/l_j)$, since the difference
+from $1/p$ costs at most
+$2\sum_{n>N^{.245}}n^{-2}$. For the local erasure use
+\code{MarkEstimate}, with normalized error at most $10^{-100}$
+before the factor $1/(p-1)$. Again one obtains a common
+multiplier, now within $10^{-15}$ of $m_j^*$ or $1/z_j$ for
+the square. Summation of box errors for this calculation costs
+at most $10^{-47}$ (\code{PairTotal}). The prime term has error
+at most $10^{-15}$ relative to this common target in absolute units.
+
+\section{The moment matrix}\label{matrix}
+We specify the numerical certificate and its derivation. The
+matrix $\mathcal A$ is \code{entryInt} in \code{Entries} divided
+by $10^{10}$. The formulas below permit its verification without
+computing any primes of size comparable with $N$.
+
+\subsection{An auxiliary lattice}
+For total $r$ and mesh $1/m$ assign the ordered tuple of positive
+integers $(n_1,\ldots,n_d)$, $\sum n_i=r$, the weight
+\[
+ \frac1{d!}\prod_i\frac1{n_i}.
+\]
+Write $E_r$ for the sum with these weights, including the empty
+tuple at zero. Their total is one by
+$\exp(\sum_{n\ge1}X^n/n)=(1-X)^{-1}$.
+Sample at $n_i/m$ and multiply $E_m$ by $m$.
+Restricting to $n_i/m>u$ and snapping to right mesh endpoints
+gives $M_g$ in the limit $m\to\infty$. Indeed for each fixed layer
+the last integer is determined by the others and the sum is a
+Riemann sum for the section integral. The boundary hyperplanes
+have zero volume, and the one-coordinate layer gives the prime
+value. Only finitely many layers occur. Removing the snapping
+changes the result by at most $10^{-50}$ by the same Lipschitz
+estimate as above (\code{FreeMass}).
+
+For a sequence $f$ let $\nabla f$ denote its alternating subset
+sum on the integer tuple. A convenient identity for $j$ sequences
+is obtained by testing $f_i(t)=a_i^t$. The generating series of
+$E_r\prod_i\nabla f_i$ is
+\begin{equation}\label{gf}
+ \exp\left(\sum_{n\ge1}\frac{X^n}{n}\prod_i(1-a_i^n)\right)
+ =\frac{\prod_{|S|\ {\rm odd}}(1-Xa_S)}
+ {\prod_{|S|\ {\rm even}}(1-Xa_S)},\qquad a_S=\prod_{i\in S}a_i.
+\end{equation}
+At fixed $r$ the polynomial coefficients determine the multilinear
+functional on arbitrary sequences by expanding in coordinate
+evaluations. For two sequences and $r$ beyond both supports this
+gives the sum of products of consecutive differences. In particular
+for the sampled ramps the scaled sum differs from $1/s$ by at most
+the smoothing and endpoint errors when $s\ge t$. More precisely,
+with $A=1/(s-\epsilon)$ and energy $E$ of the two sampled ramps,
+\[
+ 0\le A-mE\le101(\lceil sm\rceil A-m)/m .
+\]
+Indeed the nonnegative slopes, multiplied by $m$, sum to $m$
+and are bounded by $A$ on the first ramp and by 101 on the second.
+The total deficit on the first support proves the estimate.
+
+A distinguished coordinate of size $n$ can be removed at cost
+$1/n$ by symmetry of the factorial. In an alternating sum this
+replaces the sequence by $f(t)-f(t+n)$. A mark on its own row
+exceeds both supports, so the translated terms vanish. Summing
+$1/n$ over the band tends to $\ell_i=\log(t_i/l_i)$.
+For the omitted coordinates $n\le um$, the translated differences
+in the two-sequence energy have loss bounded by $101^2u$ for
+each square (\code{Tiny}). Combining the two cases yields
+\begin{equation}\label{first}
+ |M_g(T_i)-m_i^*|\le10^{-14}+10^{-50}.
+\end{equation}
+
+\subsection{Four sequences and parity}
+For four real arguments clamp negative values to zero and sort
+as $c\le b\le a\le d$. Define
+\[
+ x=a-d+b+c,\quad y=x-2c,\quad U=\min(2c,x_+),\qquad
+ P_4=abc-\frac{x_+^3-y_+^3}{24}+\frac{U^3}{96}.
+\]
+We derive the last coefficient, which matters at the precision
+needed here. First take integer hinges $f(t)=(A+1-t)_+$, and
+likewise with $B,C,D$. Summing against a hinge is coefficient
+extraction after multiplication by $(1-a)^{-2}$ in its variable.
+In \eqref{gf} remove the denominator $1-X$. A monomial of
+$X$-degree $r$ in what remains has total degree at least $2r-4$
+in the four variables, since only four singleton factors can
+contribute degree one. Thus once the total is large enough the
+cumulative coefficient stabilizes and we may set $X=1$ in the
+remaining expression. The desired coefficient of $a^Ab^Bc^Cd^D$
+is then that of
+\[
+ \frac{\prod_{|S|=3}(1-a_S)}
+ {(1-a)(1-b)(1-c)(1-d)\prod_{|S|=2}(1-a_S)(1-abcd)} .
+\]
+Use partial fractions in $d$, expanding ratios $b/a,c/a,c/b$
+in positive powers. For $D\ge A\ge B\ge C\ge0$ the pole at
+$1$ contributes $(A+1)(B+1)(C+1)$. The pole with denominator
+$1-abcd$ requires $A\ge D+2$, and those with $1-bd,1-cd$
+require respectively $B\ge D+A+2-C$ and $C\ge D+A+B+4$.
+The remaining term is
+\[
+ \frac{-a/(1-a)^2+bc/(1-bc)^2}
+ {(1-ad)(1-ab)(1-ac)(1-b/a)(1-c/a)} .
+\]
+These identities can also be interpreted in the order given by
+weights $1,2,3,4$ on the four variables, so each coefficient
+in the indicated expansions involves only finite sums.
+
+Use now $a,b,c,d$ for the actual knots $A+1,B+1,C+1,D+1$.
+The negative term sums $-(A-D-i-j)_+$ for $i=-B,-B+2,\ldots,B$
+and $j=-C,-C+2,\ldots,C$. Summing twice in steps of two gives
+$-T(x)+T(y)$, with $T(v)=(v_+^3-\delta_v v_+)/24$,
+$\delta_v=4$ for even $v$ and one for odd $v$.
+The positive term counts the equality $i+j=A-D$ with the two
+ranges shortened from $B,C$ to $B-l,C-l$, weighted by $l$ for
+$1\le l\le C$. It vanishes for odd $x$. For even $x$ the sum
+is $(U^3-4U)/48$. This is the integer calculation of
+\code{SortedKnot} and \code{KnotCubic}.
+
+Replace each sampled ramp by the average of itself and its
+one-step forward translate. On the restricted lattice the change
+tends to zero since the layer count is bounded independently of
+$m$. Discrete second differences express each convex ramp as a
+positive combination of hinges with adjacent knots paired.
+After scaling, the linear terms in the formula above tend to zero.
+The two parities of $x$ have equal weight, since its parity is that
+of the sum of all four knots regardless of their sorted order.
+This gives $U^3/96$. If any knot is nonpositive the hinge vanishes
+and the clamped formula gives zero. For shifted knot locations
+$x_i$ from ramps of radii $s_i$, \code{SmoothMain} bounds the
+difference from $P_4(x_1,x_2,x_3,x_4)/\prod s_i$ by $4\cdot10^{-12}$
+when $(\sum x_i+12\epsilon)m\le2r$ and the auxiliary mesh is
+sufficiently fine. This follows by the piecewise cubic formula,
+the Lipschitz bound on the sorted knots and the normalization
+$1/s_i\le1/(s_i-\epsilon)\le101$.
+
+It is important to discard tiny coordinates before expanding the
+marks. A uniform per-coordinate smoothing error multiplied by
+$\sum_{n\le um}1/n$ would be inadequate. For the fourth power,
+expose one tiny coordinate, take the difference in one slot of
+the same adjacent pair of hinges, and expand the other three
+differences into eight terms. The cubic Lipschitz estimate and
+the parity average bound a paired difference in scaled hinge units
+by $2(3/m^2+46n/m)$. The $1/n$ sum is now bounded uniformly.
+With the ramp coefficients included, the sum of the two fourth
+power penalties in a row is at most $4\cdot10^{11}u$
+(\code{FourLoss}, \code{SoftMatrix}). Each multiplicity is at
+most five. Bounding a product of two squares by the sum of fourth
+powers thus permits removal of the restriction with error below
+$10^{-14}$ for sufficiently large $m$. This limit concerns only
+the auxiliary lattice.
+
+\subsection{Reproducing the entries}
+Write $D_{ij}=s_i z_i s_j z_j$. Before rounding, the formulas are
+\begin{align*}
+ i,j<5:\quad &P_4(s_i,z_i,s_j,z_j)/D_{ij},\\
+ i,j\ge5:\quad &(\ell_i\ell_j+\ind_{i=j}\ell_i)
+ P_4(s_i,z_i,s_j,z_j)/D_{ij},\\
+ i\ge5,\ j<5:\quad &
+ \frac1{D_{ij}}\int_{l_i}^{t_i}\sum_{v,w=0}^1(-1)^{v+w}
+ P_4(s_i,z_i,s_j-vt,z_j-wt)\frac{\dd t}{t}.
+\end{align*}
+Transpose the last rule for the reverse order. The first two rules
+follow by distinguishing zero, one or two coordinates. The
+extra diagonal term uses the very same coordinate for both marks.
+Every marked coordinate exceeds all marked ramp supports. In the
+last rule it may affect the unmarked row, which explains the
+four signed terms. The support test for stabilization follows
+from $s_i+z_i+t_i=.49645$ on marked rows and the actual upper
+endpoints, retaining $r=m-\sum n$ after exposing the marks.
+For instance for two distinct marked coordinates the sum of radii
+plus twice the sum of their coordinates is at most
+$.99290+2(.476)<2$. With one mark and an unmarked pair it is
+at most $.49645+.476+2(.271437)<2$.
+
+For the mixed entries split the mark interval wherever the order,
+positive parts or minimum changes. Affine comparisons at both
+endpoints of each piece certify the entire branch. After scaling
+coordinates by $10^9$ the numerator with the factor 96 cleared
+is an integer cubic $a+bx+cx^2+dx^3$. On $[A,B]$ its integral
+against $\dd x/x$ is
+\[
+ a\log(B/A)+b(B-A)+c(B^2-A^2)/2+d(B^3-A^3)/3.
+\]
+This is also the lattice limit by harmonic summation and sums of
+powers. For $v=(B-A)/(B+A)\le1/40$ take the integer part of
+$10^{18}\cdot2\sum_{j=0}^5v^{2j+1}/(2j+1)$. The geometric
+tail and rounding give error at most $2\cdot10^{-18}$ after
+rescaling. Thus six times the scaled integral has integer error
+budget $12|a|$. The checks in \code{IntChecks}, \code{PieceProof}
+and \code{ChainCert} add the pieces, verify all endpoints, and
+compare with the proposed entries. The resulting bounds including
+the lattice and smoothing errors are
+\[
+ |M_g(T_iT_j)-\mathcal A_{ij}|\le17\cdot10^{-8},
+ \qquad |M_g(T_iT_j)|\le26 .
+\]
+The one-label transfers now give
+\begin{equation}\label{one}
+ |\langle T_i\rangle_a-m_i^*|\le10^{-13},\qquad
+ |\langle T_iT_j\rangle_a-\mathcal A_{ij}|\le18\cdot10^{-8}.
+\end{equation}
+
+\section{Mixed estimates for distinct forms}
+Use subscripts $a,b$ on observables to identify their forms.
+For $V=P_a$ or $T_{i,a}$ and a control $j$, the preceding box
+calculation with the uncut test gives
+\[
+ |\langle V T_{j,b}^0\rangle_{ab}-m_Vm_j^*|\le97\cdot10^{-15},
+ \qquad m_V=1\ \text{or}\ m_i^* .
+\]
+In detail, the comparison with $M_g(V)m_j^*$ costs at most
+$4\cdot10^{-14}$, using the common multiplier, $|M_g(V)|\le26$
+and the summed errors. Use \eqref{first} and $|m_j^*|\le5$
+for the change of target. For the unmarked square with parameter
+$z_j$ the same argument applied to $V^2$ gives an upper bound
+$300000$ for $\langle V^2(L^0_{z_j,b})^2\rangle_{ab}$, where
+the superscript on $L$ means divisors prime to $E$.
+
+Here is the estimate justifying removal of the uncut terms.
+On the first form use the auxiliary sum $G_a$ with ramp
+$v_1(10^{70}x)$ and divisors prime to $E$. It is one on rough
+values. If $D_b$ counts distinct primes with coordinate at most
+$u$ on the second form, the ordinary residue calculation gives
+\[
+ \langle G_a^2(L^0_{s_j,b})^2\rangle_{ab}\le10^{80},\qquad
+ \langle D_bG_a^2(L^0_{s_j,b})^2\rangle_{ab}\le4\cdot10^{-37}.
+\]
+The first estimate holds also for $z_j$. The combined exponent
+is at most $2\delta+2u+2(.486451750)+u<1$, so counting
+residue classes directly is sufficient. The guard energy costs
+at most $2\cdot10^{70}$. In the second estimate use the forced
+prime difference estimate and the separate $p_0$ term. These
+are \code{GuardMean} and \code{GuardTiny}. The first bound
+controls the absolute test weights when rounding boxes by
+$2|xy|\le x^2+y^2$. For the second, the mark count on an actual
+value is at most eight since $[F_b]<2$ and the lower endpoint
+is at least $.245$ with the sharper image bound $[F_b]\le1+h^6/L$.
+Thus the loss in restoring roughness is at most
+$4(10^{21}\cdot4\cdot10^{-37}+10^{-21}\cdot300000)$.
+Using deletion on both labels yields
+\begin{equation}\label{short}
+ |\langle V T_{j,b}\rangle_{ab}-m_Vm_j^*|\le10^{-13}.
+\end{equation}
+
+\section{Two long squares on the integer grid}
+The outstanding average involves $Y^*$ on both forms. The longest
+expansion has exponent $4(.271437)+2\delta>1$. Counting every
+progression with a separate endpoint error would lose the estimate.
+We treat the nonzero frequencies together. This section gives
+the quantitative version of the integer progression argument
+of the earlier development \cite{previous}.
+
+\subsection{Progressions and their zero mode}
+Put $\rho=.27143700001$, $P_0=N^\rho$ and $\eta=10^{-8}$.
+Take a smooth upper or lower approximation $f_0$ to the interval
+$(\alpha,\gamma]$, using differences of steps at distance
+$\Delta/10^{50}$ from the endpoints. Each lies in $[0,1]$, is
+supported in $(0,1)$ and satisfies
+\[
+ \left|\int f_0-\Delta\right|\le2\Delta/10^{50},\qquad
+ (1+|x|)^j\max(|\widehat f_0(x)|,|\widehat f_0'(x)|)
+ \le K_0=\exp(h^{10})\quad(0\le j\le12).
+\]
+Here the transform uses $\exp(-2\pi ixt)$. Integration by parts
+on the two steps proves the bound since $\Delta>\exp(-h^5)$.
+Use one and the same window for all signed terms of the expansion.
+
+Allow $q=1$ or a prime $q\le N^u$ coprime to $Q$ required to
+divide the second form. Remove it from the divisor choices, using
+the shifted difference rule when necessary. Expand $W_{-a,-b}$
+first. Each compatible assignment has joint modulus $z\le N^{2\delta}$.
+Summing absolute coefficients costs at most $N^{2\delta+\eta/2}$
+by the assignment count and the tail bounds. Write $R=Qzq$.
+The four remaining divisors lie in $[1,P_0]$, with individual
+coefficients of modulus at most one. Write $m$ for the least common
+multiple of the two at the second label and $d$ for that at the
+first. For each feasible $m$ the conditions at the second form
+and the other labels give $n\equiv n_m\bmod Rm$. In fact
+$(m,q)=1$ and no prime of $Qz$ can occur in $m$ by the root
+conditions. With $F_a(n)=An+B'$ we have
+\[
+ (An_m+B',ARm)=1,\quad
+ 2AR\le R_0=N^{2\delta+\eta},\quad
+ 2ARN\le F_0R,\quad F_0=N^{1+\eta}.
+\]
+The unit assertion follows separately at the slope, the safe class
+and the other roots. Consequently the additional condition
+$d\mid An+B'$ is impossible unless $(d,ARm)=1$. In the coprime
+case it gives a single class modulo $Rmd$.
+
+By Poisson summation the zero term is $N\int f_0/(Rmd)$.
+Its evaluation by complete periods avoids any truncation of the
+local factors. Take $\mathcal T=(QN^6q)!$. Every contributing
+modulus divides $\mathcal T$ since $zm d\le N^6$.
+For any finite prime pool large enough to contain all prime factors
+on this period the zero term is exactly the sum of the corresponding arithmetic weight over the period
+multiplied by $N\int f_0/\mathcal T$. Enlarging the pool leaves
+this expression unchanged. One can now pass to the local product
+with the period fixed. The identities for the ordinary, shifted
+and exceptional cases are checked in \code{SheetCycle} and
+\code{ForcedCycles}.
+
+\subsection{Bounding the other modes}
+For clarity, write $e_q(t)=\exp(2\pi it/q)$. Solving
+$An+B'=d l$ gives
+$l\equiv(An_m+B')\overline d\bmod ARm$.
+Thus the mode of nonzero index $\nu$ has oscillation
+$e_{ARm}(\nu(An_m+B')\overline d)$ up to the sign convention,
+with amplitude from
+\[
+ \frac{N}{Rmd}\widehat f_0\left(\frac{\nu N}{Rmd}\right)
+ \exp\left(-2\pi i\frac{B'}{AN}\frac{\nu N}{Rmd}\right).
+\]
+The extra phase has bounded derivative in the transform variable
+since $2\pi B'/(AN)\le1$. Truncate $|\nu|$ at $N^4$. The
+twelfth-power bound and $RP_0^4\le N^2$ give an absolutely
+summable tail, included in \code{OscTail}.
+
+We recall the finite fourth moment argument to make explicit
+where the saving occurs. Split the divisors producing $d$ by
+their common divisor $g$, leaving coprime parts $x,y$, so $d=gxy$.
+Separate the coprimality by M\"obius inversion on a common factor
+$t$ of $x,y$, leaving variables at most $P_0/(gt)$.
+In a dyadic block let $M',H',X,Y$ be the lower scales of
+$m,|\nu|,x/t,y/t$. Write $\mathcal M,\mathcal L,\mathcal X,\mathcal Y$
+for the four index sets. After partial summation in the last
+variable the essential sum for a given $m$ has the form
+\[
+ Z_m=\sum_{(\nu,x)\in S} w_{\nu x}
+       \sum_{y\in U}v_y e_{q_m}(a_{\nu x}b_y),\quad
+ a_{\nu x}x=c_m\nu,\quad b_y y=1\pmod {q_m},
+\]
+where $m\mid q_m$, $q_m\le Q'$, $c_m$ is a unit, the coefficients
+are bounded by one, and the sets are subsets of
+$\mathcal L\times\mathcal X$ and $\mathcal Y$.
+They may depend on $m$. By H\"older and orthogonality,
+\[
+ |Z_m|^4\le (|\mathcal L||\mathcal X|)^2 Q'\,P_m E_m .
+\]
+Indeed group the first weights by $a_{\nu x}$, bound their
+squared norm by the number of collisions and apply the fourth
+moment to the inner sum over all residues. A collision implies
+$\nu x'=\nu'x\bmod m$ so $P_m$ can count equal products modulo
+$m$ after swapping the second coordinates. The inner energy $E_m$
+counts
+$(y_1+y_2)y_3y_4=(y_3+y_4)y_1y_2\bmod m$.
+For $J=|\mathcal L||\mathcal X|$ and $U_0=|\mathcal Y|$,
+\[
+ \sum_mP_m\le N^\eta(|\mathcal M|J+J^2),\qquad
+ \sum_mE_m\le N^\eta(|\mathcal M|U_0^2+U_0^4).
+\]
+For unequal integers count divisors of the nonzero difference.
+For equal products count factorizations. For equal reciprocal
+sums $1/x+1/y=a/b$ use $(ax-b)(ay-b)=b^2$.
+All divisor arguments are at most $N^{20}$. The explicit estimate
+is $\tau(n)\le N^{10^{-16}}$ for $1\le n\le N^{20}$
+(\code{DivisorCap}), by splitting small and large prime factors
+and using $\log(2L)\ge10^{80}$. This proves the two displayed
+bounds with room to spare.
+
+Here are more details of the size summation. Put
+$W'=N/(Rgt^2 M'XY)$. The amplitude at the left endpoint and
+$Y$ times its consecutive variation are bounded by
+$4K_0W'/(1+H'W'/8)$ by the transform estimates.
+Partial summation thus costs at most twice this quantity.
+Apply Cauchy--Schwarz to the fourth roots of $P_m E_m$ and
+use $Q'\le R_0M'$. The fourth power of the sum of the block
+moduli is at most
+\[
+ (64K_0)^4N^{2\eta}R_0(M')^3X^3Y^2
+ (M'+Y^2)(M'W'+X).
+\]
+For example the factor involving $H'$ is bounded using
+$(H'W')^j/(1+H'W'/8)^4\le8^j$ for $j=3,4$.
+In the term with $M'W'$ one can use the actual cap $2AR$
+instead of $R_0$ and then $2AN\le F_0$. Using $M'\le P_0^2$,
+$X,Y\le P_0/(gt)$ gives a factor at most $(gt)^{-4}$
+in the fourth power. Thus for a choice of dyadic blocks, summing
+over $g,t$ costs at most
+\[
+ (1+\log P_0)^2
+ \big[2(64K_0)^4 N^{2\eta}
+       (P_0^{11}F_0+R_0P_0^{14})\big]^{1/4}.
+\]
+These are the estimates \code{EffectiveBox} and \code{EffectiveBundle}.
+The expansion on the $m$ side has at most $\tau(m)^2$ divisor
+pairs per least common multiple. The dyadic levels, these
+multiplicities, and the window constants are absorbed using
+\[
+ 11\rho+1+8\delta+16\eta\le4,\qquad
+ 14\rho+10\delta+16\eta\le4 .
+\]
+Specifically the first term of the fourth power costs
+$11\rho+1+\eta$ before the off-label mass, and the second costs
+$14\rho+2\delta+\eta$. The mass adds $8\delta+2\eta$
+after taking fourth powers. The remaining factors are bounded
+in \code{OscLevels} through \code{EffTotalError}. Including both
+signs and the tail, the absolute error after summing the assignments
+is bounded by
+\begin{equation}\label{osc}
+ 3N^{1-\eta/2}\le\mathcal Z K_2/(10^{100}q^2).
+\end{equation}
+The last inequality follows from the lower normalizer bound and
+$q\le N^u$. This is the estimate used in \code{PathError} and
+\code{OscRelative}. In particular its sum over the forced primes
+is harmless.
+
+\subsection{Returning to the interval}
+With $q=1$ each smooth average of four ramp sums divided by the
+two-label normalizer is within $10^{-40}$ of the product of
+the two energies $J(s,t)$ (\code{SmoothMean}). Form the mixture
+of the sixteen choices with coefficients from $.97,.03$ on
+each side. The result is nonnegative pointwise. Only now use
+the upper and lower windows to return to the grid. For $Y^0$
+the uncut square with primes of $E$ omitted we obtain
+\[
+ |\langle Y_a^0Y_b^0\rangle_{ab}-y_*^2|\le9\cdot10^{-14}.
+\]
+For a tiny prime the diagonal squares of two selected ramps are
+nonnegative, so the upper window suffices. Use \eqref{osc}, the
+shifted energy bound and $\sum q^{-2}\le2$. The exceptional prime
+is counted at most once. The resulting sum for each diagonal
+choice is at most $10^{-38}$ in normalized units (\code{LongSum}).
+Bounding the mixture by these squares gives
+$\langle D_iY_a^0Y_b^0\rangle_{ab}\le10^{-15}$ for $i=a,b$.
+Since the original square agrees on rough values and vanishes
+elsewhere,
+\begin{equation}\label{long}
+ |\langle Y_a^*Y_b^*\rangle_{ab}-y_*^2|\le10^{-13}.
+\end{equation}
+
+\section{Conclusion and verification}
+Let $r_W=\sum W/(\mathcal Z I)$. By deletion a one-label mean
+after multiplication by $k$ is its deleted average divided by
+$r_W$. Equations \eqref{mass}, \eqref{low} and \eqref{one} imply
+\eqref{means}. For a same-label product the corresponding multiplier
+is $kB$. Centering costs at most $36B/k\le36\cdot10^{-12}$
+in these units. The identity $PT_i=\pi_iP$ gives the second
+part of \eqref{same}. For two distinct labels multiplication by
+$k^2$ gives the deleted average times $\kappa/r_W$.
+By \eqref{short} and \eqref{long} all required scaled products
+are within $10^{-12}$ of the product of their predicted means,
+each of modulus at most five. Centering costs at most
+$10^{-10}$ in total error. Expand the residuals using
+$\|y\|_1=1$, $\|w_j\|_1\le3.3$. The only term with no control
+in the residual product is $Y_aY_b$, already covered by
+\eqref{long}. This proves \eqref{cross}. The criterion of
+Section~\ref{criterion} gives a linked pair, proving
+Lemma~\ref{pair} and hence Theorem~\ref{main}.
+
+\paragraph{Formal record.}
+The Lean declaration \code{Explicit.explicit\_gap} proves
+\code{Explicit.Goal}. The separate file \code{Verify.lean}
+spells out the statement again with the inclusive lower bound,
+a sequence indexed by \code{Fin} and the reciprocal sum in the
+reals. The dimension is symbolic throughout. The final proof
+uses \code{propext}, \code{Classical.choice} and \code{Quot.sound}.
+The source index, checksums, replay instructions and verification
+logs accompany this paper. The replay uses Lean 4.36.0 and the
+pinned Mathlib revision \cite{mathlib}. It builds 764 modules
+here and 244 source dependencies from \cite{previous} in a fresh
+project output directory. The earlier existence theorem alone
+would not imply the numerical threshold.
+
+\paragraph{Disclosure.}
+OpenAI Codex provided substantial assistance with mathematical
+derivations, formalization, numerical certificates, verification
+and writing. Kernel verification applies to the formal statement
+and its proof. The exposition is intended to facilitate independent
+inspection of the argument.
+
+\begin{thebibliography}{9}\raggedright
+\bibitem{problem} Erd\H os Problems, Problem 287.
+\url{https://www.erdosproblems.com/287}.
+\bibitem{previous} DCYYSOFT, \emph{Large prime factors of consecutive
+integers and gaps in Egyptian fractions}, paper and Lean sources,
+\code{erdos-287/large-denominator-gaps}, revision
+\code{0964ee1cf75efcac0d87a03d198fbb22aceb18ad}.
+\url{https://github.com/DCYYSOFT/sparse-egyptian-fractions}.
+\bibitem{mathlib} The Mathlib Community, \emph{Mathlib 4},
+revision \code{fc4f59e577feb1a4956671bc04ac18aaaf8cd842}.
+\url{https://github.com/leanprover-community/mathlib4}.
+\end{thebibliography}
+\end{document}

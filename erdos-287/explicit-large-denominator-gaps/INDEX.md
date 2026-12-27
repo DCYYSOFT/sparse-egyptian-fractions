@@ -1,0 +1,812 @@
+# Lean source index
+
+Start with [the expanded theorem](Verify.lean), [the parameters](Explicit/Statement.lean) and [the final proof](Explicit/Conclusion.lean). The sections below list modules in dependency order, assigning each module to the first section that uses it. The [hash list](verification/sources.sha256) includes the modules read from the [companion development](../large-denominator-gaps/LargeGaps/).
+
+## Statement and arithmetic obstruction
+
+- [Statement](Explicit/Statement.lean) — `labels`, `dimension`, `height`, `onset`, `M₀`, `scale`, `multiplier`, `Adjacent`, `Goal`
+- [Scale](Explicit/Scale.lean) — `dim_large`, `multiplier_pos`, `multiplier_bound`, `height_bound`, `log_scale`
+- [Factor](Explicit/Factor.lean) — `factorial_room`
+- [Endgame](Explicit/Endgame.lean) — `scale_window`, `finish`
+
+## Block graph, Fourier estimates and the marked tests
+
+- [Entries](Explicit/Entries.lean) — `Entry`, `entryInt`, `baseInt`, `ctrl0`, `ctrl3`, `row`, `rest`, `quadInt`, `l1Int`
+- [QuadCert](Explicit/QuadCert.lean) — `diagInt`, `mixInt`, `row_bounds`, `quad_bounds`
+- [Graph](Explicit/Graph.lean) — `Vertex`, `linked`, `independent`, `color`, `far`, `colored`, `color_valid`, `far_bound`
+- [Block](Explicit/Block.lean) — `near`, `startSet`, `start_size`, `block_of_seven`, `graph_bound`
+- [Transform](Explicit/Transform.lean) — `Freq`, `phase`, `hat`, `dot`, `phase_orth`, `parseval_complex`, `corr`, `parseval`, `corr_self`, `hat_energy`
+- [QuadReal](Explicit/QuadReal.lean) — `lifted`, `entry`, `form`, `form_lifted`, `l1_lifted`, `norm_rest`, `bound_rest`, `perturb`
+- [Root](Explicit/Root.lean) — `ratPoint`, `rootApprox`, `phase_lipschitz`, `rational_phase`, `root_error`
+- [Table](Explicit/Table.lean) — `cx`, `cy`, `cap`, `approxRoot`, `table_one`, `table_step`, `cap_positive`
+- [Indicator](Explicit/Indicator.lean) — `G`, `marker`, `deficit`, `marker_hat`, `marker_zero`, `marker_sq`, `phase_shift`, `phase_unit`, `full_size`
+- [Corr](Explicit/Corr.lean) — `corr_le`, `corr_split`, `corr_tangent`, `marker_zero_cost`
+- [Drift](Explicit/Drift.lean) — `modes`, `marker_drift`, `drift_paid`
+- [Frequency](Explicit/Frequency.lean) — `Envelope`, `slope`, `fee`, `slopes`, `nonzero_cost`, `marker_cost`
+- [Phases](Explicit/Phases.lean) — `powers_error`, `ix`, `rsum`, `approx_error`
+- [Cert](Explicit/Cert.lean) — `cert`, `cap_total`
+- [BlockCap](Explicit/BlockCap.lean) — `major`, `major_low`, `block_cap`, `sigma`, `rates`
+- [Probability](Explicit/Probability.lean) — `Probability`, `avg`, `mono`, `const`, `add`, `sub`, `scale`, `swap`
+- [GapSquare](Explicit/GapSquare.lean) — `volume`, `norm_gap`, `norm_cancel`, `dot_mono`
+- [Centered](Explicit/Centered.lean) — `center`, `means`, `centeredHat`, `hat_zero`, `center_zero`, `hat_sub`, `centered_eq`, `centered_difference`
+- [NoHit](Explicit/NoHit.lean) — `charge`, `residual`, `no_hit`, `charge_affine`, `charge_cap`
+- [EdgeCriterion](Explicit/EdgeCriterion.lean) — `charge_bound`, `edge_criterion`
+- [Control](Explicit/Control.lean) — `corr_sub`, `residualHat`, `covariance`, `control_identity`, `dot_bound`
+- [Marked](Explicit/Marked.lean) — `marked_edge`
+- [Budget](Explicit/Budget.lean) — `capMix`, `flat_rate`, `fees_bound`
+- [Kernel](Explicit/Kernel.lean) — `wave`, `wave_diag`, `wave_bound`, `wave_expansion`
+- [Moments](Explicit/Moments.lean) — `cov`, `centered_right`, `centered_left`, `moments_sum`, `variance_sum`
+- [Diagonal](Explicit/Diagonal.lean) — `Diagonal`, `diagonal_bound`
+- [Thresholds](Explicit/Thresholds.lean) — `quadCeil`, `mixCeil`, `pairCov`, `rate_room`, `controlled_edge`
+- [QuadError](Explicit/QuadError.lean) — `isDC`, `residualWeights`, `controlWeights`, `diagonal_error`, `control_sum`, `weights_sub`
+- [GroupSum](Explicit/GroupSum.lean) — `Scores`, `group`, `cov_groups`, `group_diagonal`
+- [Linear](Explicit/Linear.lean) — `combine`, `combine_residual`, `avg_linear`, `cov_linear`, `cov_comm`, `cov_form`
+- [Local](Explicit/Local.lean) — `scaled_form`, `local_variance`, `primeValue`, `prime_control`
+- [Mixed](Explicit/Mixed.lean) — `norm_control`, `mixed_approx`, `local_mix`
+- [CombineGroup](Explicit/CombineGroup.lean) — `summed_diagonal`, `test`, `score_difference`, `Separated`
+- [ScoreMeans](Explicit/ScoreMeans.lean) — `group_bound`, `volume_bound`, `some_score`
+- [LabelEdge](Explicit/LabelEdge.lean) — `label_edge`
+
+## Placement and the two consecutive integers
+
+- [Potential](Explicit/Potential.lean) — `f`, `potential`, `lower_log_difference`, `potential_step`, `weighted_step`
+- [Divisors](Explicit/Divisors.lean) — `largeFactors`, `large_count`, `differences`, `differences_bound`
+- [PartialSum](Explicit/PartialSum.lean) — `theta_step`, `recip`, `recip_step`, `partial_bound`, `reciprocal_interval`
+- [Harmonic](Explicit/Harmonic.lean) — `four_bound`, `small_harmonic`
+- [Support](Explicit/Support.lean) — `ordinary`, `extra`, `support`, `support_small`, `support_extra`, `support_pair`, `extra_card`, `support_card`
+- [Mass](Explicit/Mass.lean) — `mass`, `mass_union`, `mass_count`, `support_mass`
+- [Truncate](Explicit/Truncate.lean) — `partialProduct`, `insert_partial`, `remainder`, `insert_remainder`, `remainder_bounds`
+- [Cost](Explicit/Cost.lean) — `survival`, `net_product`, `five_pow`, `tail_cost`
+- [SieveMain](Explicit/SieveMain.lean) — `bonferroni`, `sieve_main`, `error_sum`
+- [PowerRoom](Explicit/PowerRoom.lean) — `error_power`
+- [Bonferroni](Explicit/Bonferroni.lean) — `signs`, `transfer`, `many`
+- [Residue](Explicit/Residue.lean) — `hit`, `events`, `density`, `hit_count`, `hit_crt`
+- [AllResidues](Explicit/AllResidues.lean) — `joint_count`
+- [Events](Explicit/Events.lean) — `banned`, `event_value`, `event_bound`, `density_bound`, `total_density`
+- [NextPoint](Explicit/NextPoint.lean) — `survivor`
+- [Modulus](Explicit/Modulus.lean) — `V`, `V_pos`, `small_dvd`, `V_bound`, `V_clean`
+- [Geometry](Explicit/Geometry.lean) — `residue`, `residue_range`, `orientations`, `edge_facts`, `d`, `z`, `near`, `z_bounds`, `near_bounds`, `inverse_error`, `reciprocal_edge`
+- [Box](Explicit/Box.lean) — `K`, `low`, `high`, `K_space`, `K_lower`, `length`, `box_spec`
+- [Collision](Explicit/Collision.lean) — `clean`, `apart`, `free`, `old_pair`, `clean_step`
+- [Window](Explicit/Window.lean) — `gap_bounds`, `adjacent_values`, `scaled_value`
+- [Outputs](Explicit/Outputs.lean) — `image_window`, `factor`, `pair`
+- [EdgeProduct](Explicit/EdgeProduct.lean) — `product_identity`, `product_identity'`, `product_bound`, `parameter_range`
+- [Network](Explicit/Network.lean) — `Label`, `forward`, `Edge`, `left`, `right`, `incident`, `other`, `nbr`, `nbr_card`, `order_edge`, `side`, `other_inj`, `degree`
+- [Products](Explicit/Products.lean) — `localProduct`, `globalProduct`, `local_dvd`, `remove_factor`, `multiplier_limit`, `left_mem`, `right_mem`
+- [Placement](Explicit/Placement.lean) — `diff`, `diff_facts`, `Placement`, `D`, `bounds`, `descending`, `diff_dvd`, `left_dvd`, `right_dvd`, `split_diff`, `D_pos`, `D_bound`
+- [Hit](Explicit/Hit.lean) — `value`, `compatible`, `value_spec`, `hit`, `unordered_hit`
+- [CRT](Explicit/CRT.lean) — `joint_divisor`, `negative_inverse`, `same_residue`, `offset`
+- [Avoid](Explicit/Avoid.lean) — `Avoids`, `large_only`, `ends_ne`, `edge_unit`, `edge_coprime`
+- [Select](Explicit/Select.lean) — `used`, `Selection`, `extend`
+- [AllPoints](Explicit/AllPoints.lean) — `choose_all`, `point_mem`, `choose_placement`
+- [Affine](Explicit/Affine.lean) — `outside`, `slope`, `local_pos`, `total_pos`, `slope_pos`, `slope_spec`, `eval`, `distinct`, `unit_at_root`, `primitive`
+- [Admissible](Explicit/Admissible.lean) — `prime_injective`, `admissible`
+- [Size](Explicit/Size.lean) — `links`, `links_card`, `unpack`, `edge_card`, `total_bound`, `slope_bound`, `intercept_bound`
+- [Radical](Explicit/Radical.lean) — `raw`, `Q`, `raw_pos`, `Q_pos`, `Q_dvd`, `Q_prime`, `Q_small`, `Q_diff`, `Q_omit`
+- [Screen](Explicit/Screen.lean) — `points`, `modulus`, `no_collision`, `prime_to_total`, `prime_to_slope`, `lift_zero`, `unique_root`
+- [CommonClass](Explicit/CommonClass.lean) — `safe_class`
+- [RawSize](Explicit/RawSize.lean) — `points_bound`, `point_size`, `modulus_bound`
+- [ParameterSize](Explicit/ParameterSize.lean) — `K_ten`, `box_power`, `exp_bound`, `width_bound`
+- [Onset](Explicit/Onset.lean) — `labels_pos`, `dim_ten`, `dim_log`, `onset_lower`, `height_six`, `onset_room`
+- [Design](Explicit/Design.lean) — `Design`, `exists_design`, `P`, `modulus`, `F`, `P_pos`, `coprime`, `bounds`
+- [Domain](Explicit/Domain.lean) — `sizeFactor`, `start`, `stop`, `width`, `window`, `size_pos`, `width_eq`, `denominator_bound`, `endpoints`, `domain`, `at_scale`
+- [Image](Explicit/Image.lean) — `parameter`, `compatible_all`, `hit_scale`, `image_lower`
+
+## Multivariate sieve and mass
+
+- [ZetaFraction](Explicit/ZetaFraction.lean) — `fracTerm`, `frac_le`, `frac_integrable`, `frac_bound`, `zeta_floor`
+- [ZetaPole](Explicit/ZetaPole.lean) — `zeta_split`, `zeta_regular`, `pole_error`
+- [RealEuler](Explicit/RealEuler.lean) — `eulerTerm`, `euler_pos`, `real_euler`, `real_euler_partial`
+- [AbsoluteEuler](Explicit/AbsoluteEuler.lean) — `zeta_upper`, `asPrime`, `raw_majorant`
+- [LogRoom](Explicit/LogRoom.lean) — `log_room`, `log_losses`
+- [FrequencyScale](Explicit/FrequencyScale.lean) — `frequency_room`, `frequency_error`
+- [Euler](Explicit/Euler.lean) — `loss`, `log_tail`, `loss_bound`, `term`, `term_bound`
+- [EulerSum](Explicit/EulerSum.lean) — `tail`, `successive`, `tail_step`, `range_bound`, `constant`, `constant_bounds`
+- [EulerProd](Explicit/EulerProd.lean) — `factor`, `factor_eq`, `euler_product`
+- [ImageUpper](Explicit/ImageUpper.lean) — `image_ratio`, `image_upper`
+- [MainScale](Explicit/MainScale.lean) — `forbidden`, `boost`, `Z`, `small_primes`, `forbidden_pos`, `boost_one`, `log_pos_scale`, `Z_pos`
+- [ForbiddenSum](Explicit/ForbiddenSum.lean) — `primeTax`, `tax_sum`, `forbidden_tax`
+- [SmallProducts](Explicit/SmallProducts.lean) — `product_linear`
+- [LocalChange](Explicit/LocalChange.lean) — `shift`, `rawShift`, `shift_eq`, `shift_bound`, `shift_distance`
+- [ChangeProduct](Explicit/ChangeProduct.lean) — `linear_ratio`
+- [CorrectionSplit](Explicit/CorrectionSplit.lean) — `numerator_split`, `correction_split`
+- [CorrectionBound](Explicit/CorrectionBound.lean) — `ratioAt`, `shift_sum`, `ratio_bound`
+- [WaveChange](Explicit/WaveChange.lean) — `wave_dist`, `prime_ratio`
+- [ForbiddenWave](Explicit/ForbiddenWave.lean) — `adjustment`, `adjustment_bound`
+- [Reciprocal](Explicit/Reciprocal.lean) — `reciprocal_sq`, `recip`, `recip_bound`, `recip_pairs`
+- [Assembly](Explicit/Assembly.lean) — `Statistics`, `Statistics.adjacent`, `reduce_statistics`
+- [OffDiagonal](Explicit/OffDiagonal.lean) — `control`, `only_control`, `off`, `off_symm`, `off_sub`, `off_linear`, `off_ctrl`
+- [OffRest](Explicit/OffRest.lean) — `base_norm`, `off_rest`
+- [CenterBounds](Explicit/CenterBounds.lean) — `Accurate`, `Matched`, `Same`, `Accurate.bound`, `Matched.close`, `Same.close`
+- [PrimeControl](Explicit/PrimeControl.lean) — `combine_base`, `Shape`, `Shape.pos`, `prime_same`
+- [RawMoments](Explicit/RawMoments.lean) — `Tests`, `Y`, `Estimates`, `B_pos`, `k_pos`, `prime_mean`, `residual_cross`
+- [Statistics](Explicit/Statistics.lean) — `toStatistics`
+- [Normalization](Explicit/Normalization.lean) — `Weights`, `mass`, `raw`, `prob`, `expectation`, `scaled`, `scaled_pair`, `scaled_linear`, `ratio_error`
+- [NormalizeScales](Explicit/NormalizeScales.lean) — `Scales`, `B`, `bp`, `mass_pos`, `P`, `single`, `diagonal`, `double`
+- [Profile](Explicit/Profile.lean) — `delta`, `unitLength`, `Profile`, `beta`, `length_pos`, `tiny`, `prev`, `large`
+- [Fractions](Explicit/Fractions.lean) — `Concentrated`, `pos`, `pair`, `corr`, `beta`
+- [Energy](Explicit/Energy.lean) — `Energy`, `I`, `J`, `K`, `ip`, `bp`, `ratio`, `scales`
+- [Length](Explicit/Length.lean) — `cutoff`, `delta_pos`, `cutoff_low`, `cutoff_high`, `cutoff_log`, `unit_pos`, `unit_id`, `small_coordinate`
+- [KernelIntegral](Explicit/KernelIntegral.lean) — `decay`, `decay_continuous`, `first_integral`, `second_integral`
+- [Slice](Explicit/Slice.lean) — `Slice`, `A`, `D`, `moment`, `A_bounds`, `D_bounds`
+- [SliceBounds](Explicit/SliceBounds.lean) — `d_lower`, `d_upper`, `a_upper`, `a_lower`, `small_ratio`, `profile`
+- [Law](Explicit/Law.lean) — `line`, `density`, `law`, `d_pos`, `square_int`, `density_int`, `density_nn`, `expectation`, `support_ae`, `id_mem`
+- [SliceMean](Explicit/SliceMean.lean) — `mean`, `mean_nn`, `mean_cap`, `var_cap`, `total_mean`, `total_variance`
+- [ProductLaw](Explicit/ProductLaw.lean) — `joint`, `total`, `total_mem`, `sum_mean`, `sum_variance`
+- [Concentration](Explicit/Concentration.lean) — `retained`, `retain_total`
+- [SoftCut](Explicit/SoftCut.lean) — `SoftCut`, `marginal`, `total_meas`, `marginal_meas`, `marginal_bounds`, `marginal_flat`, `marginal_int`
+- [LinearLaw](Explicit/LinearLaw.lean) — `linearDensity`, `linearLaw`, `a_pos`, `linear_int`, `linear_nn`, `linear_ae`, `extras`
+- [Preserved](Explicit/Preserved.lean) — `extras_small`, `retainedPart`, `retained_bounds`, `energy`
+- [Average](Explicit/Average.lean) — `average`, `avg_deriv`, `avg_diff`
+- [Iterate](Explicit/Iterate.lean) — `avg_formula`, `avg_range`, `smooth`, `smooth_diff`, `smooth_range`
+- [Step](Explicit/Step.lean) — `smooth_bound`, `seed`, `pitch`, `step`, `seed_diff`, `step_diff`, `pitch_pos`, `step_bounds`, `step_deriv`
+- [Plateau](Explicit/Plateau.lean) — `step_flat`, `step_zero`, `totalCut`, `single`
+- [ScaleFloor](Explicit/ScaleFloor.lean) — `modulus_lt`, `Z_floor`
+- [EnergyFloor](Explicit/EnergyFloor.lean) — `d_floor`, `profile_floor`, `log_floor`
+- [PositiveFloor](Explicit/PositiveFloor.lean) — `energy_floor`
+- [Relative](Explicit/Relative.lean) — `dim_pos`, `relative`, `slice`, `cut`, `energy`, `relative_all`
+- [Weight](Explicit/Weight.lean) — `coord`, `rough`, `grid`, `density`, `tailIntegral`, `tuples`, `sieveSum`, `weights`, `tail_zero`, `beyond`
+- [Strip](Explicit/Strip.lean) — `permitted`, `strip`, `strip_positive`, `strip_factors`, `strip_dvd`, `strip_coprime`, `strip_iff`, `strip_prime`
+- [Roots](Explicit/Roots.lean) — `positive`, `admissible_root`, `excluded_slope`, `forbidden_large`, `reduced_hit`
+- [Expansion](Explicit/Expansion.lean) — `reduced`, `poolAt`, `allowed`, `isolation`, `sieve_eq`
+- [GridCount](Explicit/GridCount.lean) — `window_count`, `crt_class`
+- [HitClass](Explicit/HitClass.lean) — `simultaneous`, `grid_count`
+- [MassSum](Explicit/MassSum.lean) — `pairCoeff`, `ceiling`, `expanded`, `mass_error`
+- [TailBound](Explicit/TailBound.lean) — `narrow_tail`, `density_le`, `tail_bound`
+- [PairEstimate](Explicit/PairEstimate.lean) — `coeff_majorant`, `pair_sum`
+- [RoundingError](Explicit/RoundingError.lean) — `rounding_small`, `mass_rounding`
+- [Omission](Explicit/Omission.lean) — `raw_small`, `cutoff_top`, `omitted`, `split_pool`
+- [ForbiddenProduct](Explicit/ForbiddenProduct.lean) — `split_forbidden`
+- [BasicAdjust](Explicit/BasicAdjust.lean) — `unitFactor`, `basic`, `basic_adjust`, `basic_split`
+- [PrunedLimit](Explicit/PrunedLimit.lean) — `pruned`, `pool_limit`, `mainIntegral`, `integrated_pool`
+- [LogSeries](Explicit/LogSeries.lean) — `logTail`, `logTerm`, `log_step`, `log_sum`, `log_series`
+- [FiniteRatio](Explicit/FiniteRatio.lean) — `finite_ratio`
+- [ZeroPool](Explicit/ZeroPool.lean) — `zero_product`, `zero_limit`
+- [PrimeSplit](Explicit/PrimeSplit.lean) — `prime_split`
+- [FactorLimit](Explicit/FactorLimit.lean) — `outside`, `factor_nonzero`, `factor_limit_pool`
+- [OutsideBound](Explicit/OutsideBound.lean) — `outside_bound`
+- [PrunedIdentity](Explicit/PrunedIdentity.lean) — `omitted_eq`, `pruned_eq`
+- [PoleRatio](Explicit/PoleRatio.lean) — `near_ratio`, `pair_error`
+- [CoordinateError](Explicit/CoordinateError.lean) — `quotient_error`, `coordRatio`, `coord_error`, `coord_split`
+- [CoordinateProduct](Explicit/CoordinateProduct.lean) — `coord_product`
+- [LowRatio](Explicit/LowRatio.lean) — `remainder`, `low_ratio`
+- [Principal](Explicit/Principal.lean) — `multiplierAt`, `principal`, `pruned_split`
+- [LowFrequency](Explicit/LowFrequency.lean) — `low`, `low_frequency`
+- [FullBound](Explicit/FullBound.lean) — `full_bound`
+- [KernelSize](Explicit/KernelSize.lean) — `momentWeight`, `moment_ge`, `kernel_weight`, `multiplier_floor`
+- [HighRoom](Explicit/HighRoom.lean) — `high_room`
+- [GlobalEstimate](Explicit/GlobalEstimate.lean) — `log_ten`, `high_frequency`
+- [MomentRoom](Explicit/MomentRoom.lean) — `momentCap`, `cap_room`, `cap_loss`
+- [Spike](Explicit/Spike.lean) — `spike`, `envelope`, `spike_ge`, `spike_high`, `envelope_ge`, `envelope_high`
+- [KernelError](Explicit/KernelError.lean) — `kernel_error`
+- [Integrability](Explicit/Integrability.lean) — `pruned_integrable`, `principal_integrable`
+- [IntegratedError](Explicit/IntegratedError.lean) — `weighted`, `integrated_error`, `loneWeight`, `square_weight`, `square_error`
+- [MeanIntegral](Explicit/MeanIntegral.lean) — `mean_integral`, `mass_limit`
+- [Bump](Explicit/Bump.lean) — `bump`, `bump_diff`, `bump_range`, `bump_integral`
+- [Ramp](Explicit/Ramp.lean) — `eps`, `mix`, `ramp`, `sieve`, `eps_pos`, `ramp_zero`, `ramp_empty`, `prime_value`
+- [Parameters](Explicit/Parameters.lean) — `endpoint`, `lo`, `hi`, `first`, `second`, `s`, `z`, `lower`, `upper`, `intervals`, `supported`
+- [Tests](Explicit/Tests.lean) — `count`, `marks`, `U`, `no_mark`, `at_prime`
+- [PrimeSize](Explicit/PrimeSize.lean) — `window_log`, `coord_large`, `rough_aux`, `prime_rough`
+- [NormalizeError](Explicit/NormalizeError.lean) — `low`, `accurate`, `same`, `matched`
+- [MatrixRange](Explicit/MatrixRange.lean) — `matrix_range`, `entry_bound`
+- [RawTests](Explicit/RawTests.lean) — `indicator`, `RawTests`, `Shape.div`, `Y`, `normalize`, `normalized_y`
+- [RawBounds](Explicit/RawBounds.lean) — `Bounds`, `estimates`, `adjacent`
+- [Pointwise](Explicit/Pointwise.lean) — `base_square`, `values`, `pointwise`
+- [Model](Explicit/Model.lean) — `main`, `yMain`, `y_bound`, `arithmetic`, `main_bound`
+- [Concrete](Explicit/Concrete.lean) — `mass_bound`, `k_pos`, `model`, `model_adjacency`, `reduce_moments`
+- [MassCore](Explicit/MassCore.lean) — `massCore`, `core_floor`, `I_eq`, `cap_core`, `mass_close`
+- [MassTransform](Explicit/MassTransform.lean) — `real_error`, `mass_transform`
+- [ProductDensity](Explicit/ProductDensity.lean) — `joint_density`, `joint_expectation`
+- [Relabel](Explicit/Relabel.lean) — `retained_zero`, `retained_integral`
+- [OrthantCore](Explicit/OrthantCore.lean) — `density_box`, `orthant_core`
+- [DivideTransform](Explicit/DivideTransform.lean) — `product_ge`, `div_weight`, `div_meas`, `divided`, `divided_mixed`, `divided_square`
+- [TailFubini](Explicit/TailFubini.lean) — `packetAt`, `packet_integrable`, `tail_inverse`
+- [DensityTransform](Explicit/DensityTransform.lean) — `divide_cost`, `from_density`
+- [ShiftSpectrum](Explicit/ShiftSpectrum.lean) — `rotation`, `inflation`, `inflation_ge`, `rotation_re`, `rotation_norm`, `rotation_bound`, `inflation_int`
+- [Rotate](Explicit/Rotate.lean) — `rot_prod`, `rotate`
+- [RotateValue](Explicit/RotateValue.lean) — `rot_line`, `rotate_value`
+- [RotateCost](Explicit/RotateCost.lean) — `rot_spike`, `rot_majorant`, `lineCost`, `weight_meas`, `weight_pos`, `rot_cost`
+- [TensorWeight](Explicit/TensorWeight.lean) — `tensorWeight`, `vert_le`, `inflation_nn`, `tensorWeight_int`, `tensorWeight_bound`
+- [TensorSplit](Explicit/TensorSplit.lean) — `raised`, `raised_formula`, `weight_split`, `tensor_weight_int`, `raised_cost`
+- [TensorCost](Explicit/TensorCost.lean) — `tensorCost`, `tensor_cost`, `superpose`, `superpose_value`, `superpose_cost`
+- [FourierPower](Explicit/FourierPower.lean) — `iterated_int`, `fourier_power`, `fourier_point`, `inverse_power`
+- [FourierCost](Explicit/FourierCost.lean) — `inflation_sq`, `inflation_decay`, `line_cost_bound`
+- [Leibniz](Explicit/Leibniz.lean) — `product_deriv`, `decay_formula`
+- [SafeDecay](Explicit/SafeDecay.lean) — `decay_deriv`, `leftStep`, `safeDecay`, `left_diff`, `safe_zero`, `safe_diff`, `safe_bound`
+- [CompactLine](Explicit/CompactLine.lean) — `complex_iterate`, `embed`, `derivative_integral`
+- [Controlled](Explicit/Controlled.lean) — `Controlled`, `lineCap`, `cost_of_controlled`
+- [CombinedCost](Explicit/CombinedCost.lean) — `cap_product`, `combined_sharp`, `combined_cost`
+- [TotalLine](Explicit/TotalLine.lean) — `compact_unit`, `totalLine`, `total_support`, `total_smooth`, `total_bound`
+- [Tilted](Explicit/Tilted.lean) — `tilted`, `tilted_diff`, `tilted_support`, `tilted_bound`
+- [TiltRate](Explicit/TiltRate.lean) — `tilt_rate`
+- [ConcreteLines](Explicit/ConcreteLines.lean) — `smooth_order`, `totalTest`, `single_support`, `singleTest`, `total_value`, `single_value`
+- [MassTheorem](Explicit/MassTheorem.lean) — `mass_theorem`, `actual`, `actual_adjacency`, `reduce_tests`
+
+## Prime distribution and level of distribution
+
+- [ExtrasDensity](Explicit/ExtrasDensity.lean) — `extra_pos`, `extras_density`, `extra_expectation`
+- [Section](Explicit/Section.lean) — `Order`, `join`, `join_id`, `join_total`, `sectionAt`, `section_narrow`, `oneOrder`, `right_one`
+- [SectionTransform](Explicit/SectionTransform.lean) — `subprod`, `sectionTransform`, `section_inverse`, `section_weight`, `section_cost`
+- [SectionPacket](Explicit/SectionPacket.lean) — `sectionPacket`, `packet_split`, `sectionPacket_int`
+- [SectionMixed](Explicit/SectionMixed.lean) — `integrated_packet`, `mixed_section`
+- [SectionCore](Explicit/SectionCore.lean) — `restrict_box`, `sectionDensity`, `section_formula`, `sectionCore`
+- [SectionEnergy](Explicit/SectionEnergy.lean) — `marginal_square`, `section_energy`, `orthant_nn`, `section_mixed_energy`
+- [SectionScales](Explicit/SectionScales.lean) — `core_algebra`, `J_eq`, `K_eq`
+- [SectionFloor](Explicit/SectionFloor.lean) — `section_floor`
+- [SliceRoom](Explicit/SliceRoom.lean) — `slice_room`, `slice_budget`, `slice_loss`, `pair_budget`
+- [ActualSpectrum](Explicit/ActualSpectrum.lean) — `bulk`, `sliced`, `bulk_inverse`, `sliced_inverse`, `sliced_energy`, `bulkMeasure`, `sliced_cost`
+- [PinRough](Explicit/PinRough.lean) — `removed`, `strip_rough`, `remove_rough`, `remove_prime`
+- [PrimeMean](Explicit/PrimeMean.lean) — `primeMain`, `prime_limit`, `prime_estimate`
+- [OffClass](Explicit/OffClass.lean) — `off_simultaneous`, `joint`, `joint_coprime`, `off_class`, `off_isolated`
+- [OffUnit](Explicit/OffUnit.lean) — `slope_support`, `slope_ext`, `joint_omit`, `off_unit`
+- [AffineSum](Explicit/AffineSum.lean) — `along`, `affine_sum`
+- [OffExpansion](Explicit/OffExpansion.lean) — `offEvent`, `off_expanded`, `endpoint`, `baseMod`, `off_along`
+- [BaseTotient](Explicit/BaseTotient.lean) — `phi_real`, `base_pos`, `base_factors`, `base_phi`, `boost_phi`, `omitRatio`, `boost_adjust`
+- [PrimeScale](Explicit/PrimeScale.lean) — `omit_bound`, `primeFactor`, `prime_scale`
+- [LogPrime](Explicit/LogPrime.lean) — `thetaWeight`, `primeLog`, `log_margin`, `log_sandwich`
+- [PrimeTransfer](Explicit/PrimeTransfer.lean) — `low_arith`, `low_transfer`
+- [OffFiber](Explicit/OffFiber.lean) — `offCoeff`, `section_bound`, `levels`, `copies`, `fiber_error`
+- [PrimeProgression](Explicit/PrimeProgression.lean) — `discrepancy`, `finite_prime`, `low_of_progressions`
+- [DivisorCharge](Explicit/DivisorCharge.lean) — `charge`, `charge_nn`, `phi_cost`, `charge_mul`, `charge_limit`
+- [MultipleCost](Explicit/MultipleCost.lean) — `multiple_cost`, `level_cost`
+- [ConductorCost](Explicit/ConductorCost.lean) — `conductorWeight`, `conductor_cost`
+- [KernelSquare](Explicit/KernelSquare.lean) — `ker_difference`, `no_kernel_square`
+- [PrimitiveShape](Explicit/PrimitiveShape.lean) — `primitive_odd`, `primitive_two`
+- [ConductorBound](Explicit/ConductorBound.lean) — `primitive_smooth`
+- [ZeroRoom](Explicit/ZeroRoom.lean) — `Y`, `Z`, `boxWidth`, `p1`, `onset_power`, `smooth_room`, `box_excludes_smooth`
+- [OneException](Explicit/OneException.lean) — `choose_exception`
+- [Triangle](Explicit/Triangle.lean) — `ripple`, `ripple_bounds`, `ripple_lip`, `residual`, `residual_diff`
+- [TriangleSum](Explicit/TriangleSum.lean) — `rampWeight`, `ramp_eval`, `ramp_exchange`
+- [SquareMass](Explicit/SquareMass.lean) — `square_power`, `square_large`, `divisor_re`
+- [RampLower](Explicit/RampLower.lean) — `valueRe`, `ramp_lower`
+- [RampError](Explicit/RampError.lean) — `re_prefix`, `residual_small`, `residual_bound`
+- [TailAbel](Explicit/TailAbel.lean) — `tail_abel`, `partialReal`, `partial_tail`
+- [PartialLimit](Explicit/PartialLimit.lean) — `partial_limit`, `one_tail`
+- [RealLower](Explicit/RealLower.lean) — `smooth_lower`, `L_one_lower`
+- [MellinBound](Explicit/MellinBound.lean) — `kernel`, `kernelD`, `transform`, `kernel_le`, `kernelD_le`, `kernel_meas`, `kernel_int`, `transform_norm`
+- [MellinDiff](Explicit/MellinDiff.lean) — `half`, `half_open`, `half_connected`, `transform_diff`, `continue_half`
+- [CharacterDisc](Explicit/CharacterDisc.lean) — `prefixSum`, `prefix_meas`, `prefix_bound`, `l_formula`, `l_disc`
+- [P1](Explicit/P1.lean) — `l_deriv`, `p1_zero`, `p1_real`
+- [LogBranch](Explicit/LogBranch.lean) — `log_branch`
+- [LogEstimate](Explicit/LogEstimate.lean) — `log_estimate`
+- [Blaschke](Explicit/Blaschke.lean) — `mirror`, `peel`, `mirror_rim`, `mirror_lower`, `peel_formula`, `peel_diff`, `peel_le`
+- [BlaschkeCost](Explicit/BlaschkeCost.lean) — `mirror_deriv`, `mirror_ne`, `quotient_log`, `peel_log`, `peel_gain`
+- [LocalDisc](Explicit/LocalDisc.lean) — `LocalDisc`, `pos`, `center`, `step`
+- [LocalUpper](Explicit/LocalUpper.lean) — `cost`, `upper_aux`, `upper`, `retain`
+- [RetainPair](Explicit/RetainPair.lean) — `retain_pair`
+- [CenterValue](Explicit/CenterValue.lean) — `center_term`, `center_value`
+- [RegularZeta](Explicit/RegularZeta.lean) — `regularZeta`, `regular_eq`, `regular_diff`, `fraction`, `fraction_le`, `regular_formula`, `regular_log`
+- [BoxDisc](Explicit/BoxDisc.lean) — `Center`, `Center.region`, `Center.cost`, `char_disc`, `regular_nonzero`, `zeta_center`
+- [ZetaDisc](Explicit/ZetaDisc.lean) — `regular_near`, `zeta_disc`, `atHeight`, `height_distance`, `height_center`
+- [MangoldtSignal](Explicit/MangoldtSignal.lean) — `signal`, `poleSignal`, `twist`, `scaleTerm`, `scaleTerm_nn`, `term_re`, `signal_sum`, `pole_sum`
+- [Triple](Explicit/Triple.lean) — `phase_bound`, `phase_double`, `triple_nn`, `phase_triple`, `char_triple`, `real_triple`
+- [CrossPositive](Explicit/CrossPositive.lean) — `cross_positive`, `phase_recip`, `sub_height`, `right_signal`
+- [ZeroBox](Explicit/ZeroBox.lean) — `Box`, `Candidate`, `tiny`, `pole`, `pole_far`, `pole_distant`, `distance`, `candidate_dist`, `gain`
+- [BoxZeta](Explicit/BoxZeta.lean) — `Candidate.twice`, `Candidate.single`, `height_norm`, `zeta_free`
+- [BoxCharacter](Explicit/BoxCharacter.lean) — `signal_le`, `signal_zero`, `real_small`, `near_one`, `zero_axis`
+- [Exceptional](Explicit/Exceptional.lean) — `hitBox`, `exception`, `Box.unique_exception`, `Box.exclusion_size`
+- [UniformPrime](Explicit/UniformPrime.lean) — `shift`, `shift_box`, `Clear`, `uniform_prime`, `cleared`
+
+## Small conductors and products of primes
+
+- [PeelNorm](Explicit/PeelNorm.lean) — `peel_norm`
+- [LocalNorm](Explicit/LocalNorm.lean) — `norm_aux`, `norm_log`
+- [Corridor](Explicit/Corridor.lean) — `Corridor`, `represent`, `zero_free`, `log_bound`
+- [UniformCorridor](Explicit/UniformCorridor.lean) — `zeta_corridor`, `char_corridor`, `Corridor.rect`
+- [PerronWeight](Explicit/PerronWeight.lean) — `taper`, `edge`, `packet`, `kernel`, `edge_y`, `edge_x`, `edge_int`, `packet_int`
+- [PerronKernel](Explicit/PerronKernel.lean) — `packet_integral`, `packet_fourier`, `packet_cont`
+- [PerronDecay](Explicit/PerronDecay.lean) — `height_sq`, `kernel_decay`, `kernel_int`, `fourier_int`
+- [PerronInversion](Explicit/PerronInversion.lean) — `inversion`
+- [PerronSeries](Explicit/PerronSeries.lean) — `atom`, `wave`, `atom_term`, `wave_norm`, `wave_int`, `wave_sum`
+- [PerronFormula](Explicit/PerronFormula.lean) — `integrand`, `weighted`, `formula`, `norm_formula`
+- [RectTail](Explicit/RectTail.lean) — `tail_bound`, `truncate`
+- [Rectangle](Explicit/Rectangle.lean) — `rectangle`
+- [MoveLine](Explicit/MoveLine.lean) — `integrand_norm`, `line_estimate`
+- [PerronRange](Explicit/PerronRange.lean) — `left`, `right`, `Scope`, `Y_cube`, `Y_large`, `pos`, `low`, `Xbig`, `L`, `L1`, `R`, `R2`, `shift_saving`, `start`, `tiny`
+- [MoveCost](Explicit/MoveCost.lean) — `poly`, `combined`, `moved`
+- [TaperCut](Explicit/TaperCut.lean) — `segment`, `taper_between`, `taper_cut`
+- [TaperCost](Explicit/TaperCost.lean) — `taper_error`
+- [SharpCost](Explicit/SharpCost.lean) — `BX`, `sizes`, `truncation`, `sharp`
+- [RightSeries](Explicit/RightSeries.lean) — `major`, `major_sum`, `Small`, `bound_log`, `bound_atom`, `summable`, `right_bound`
+- [ApplyPerron](Explicit/ApplyPerron.lean) — `right_cost`, `apply_series`
+- [PsiCharacter](Explicit/PsiCharacter.lean) — `twisted`, `twist_small`, `twist_series`, `psi_char`
+- [PsiCentered](Explicit/PsiCentered.lean) — `centered`, `centeredF`, `centered_small`, `centered_series`
+- [PsiZeta](Explicit/PsiZeta.lean) — `centered_bound`, `psi_zeta`
+- [PsiPrincipal](Explicit/PsiPrincipal.lean) — `psi_principal`
+- [PsiUniform](Explicit/PsiUniform.lean) — `scope_of_range`, `psi_uniform`
+- [ThetaDifference](Explicit/ThetaDifference.lean) — `primeSum`, `prime_diff`, `prime_diff_small`
+- [P2](Explicit/P2.lean) — `theta_uniform`, `p2`
+- [ConductorRoom](Explicit/ConductorRoom.lean) — `power_room`, `Z_room`, `log_room`
+- [HeadWeight](Explicit/HeadWeight.lean) — `head_weight`, `head_bound`
+- [HeadSmall](Explicit/HeadSmall.lean) — `head_room`, `head_small`
+- [PrimeSpan](Explicit/PrimeSpan.lean) — `Span`, `design_span`, `Span.scope`
+- [PrimeHead](Explicit/PrimeHead.lean) — `span_saving`, `primeInterval`, `prime_head`
+- [SieveWave](Explicit/SieveWave.lean) — `freq`, `wave`, `wave_diff`, `wave_conj`, `orth_zero`, `orth`
+- [SieveParseval](Explicit/SieveParseval.lean) — `trig`, `trig_cont`, `trig_deriv`, `parseval`
+- [CharacterWave](Explicit/CharacterWave.lean) — `wave_mod`, `gauss_wave`, `gauss_trig`, `inv_orth`
+- [LevelBessel](Explicit/LevelBessel.lean) — `level_bessel`, `level_sum`
+- [SamplePoint](Explicit/SamplePoint.lean) — `sample`
+- [SampleSum](Explicit/SampleSum.lean) — `Separated`, `Separated.sum`
+- [Sampling](Explicit/Sampling.lean) — `Separated.energy`
+- [AdditiveSieve](Explicit/AdditiveSieve.lean) — `mesh`, `freq_bound`, `additive`
+- [Farey](Explicit/Farey.lean) — `farey`, `ratio`, `gap`, `separated`
+- [SieveFiber](Explicit/SieveFiber.lean) — `atLevel`, `atLevel_mk`, `fiber_sum`
+- [LargeSieve](Explicit/LargeSieve.lean) — `large_sieve`
+- [BlockSquare](Explicit/BlockSquare.lean) — `size`, `cost`, `block`, `size_nn`, `cost_nn`, `size_sq`, `size_mono`, `plain`, `split_size`
+- [CutBlock](Explicit/CutBlock.lean) — `cut`, `cut_base`, `cut_split`
+- [CutCost](Explicit/CutCost.lean) — `cut_cost`
+- [SharpBlock](Explicit/SharpBlock.lean) — `sharpBlock`, `sharp_eq`, `sharp_cost`
+- [ShellCost](Explicit/ShellCost.lean) — `natlog_le`, `cost_le`, `shell`
+- [FourthMoment](Explicit/FourthMoment.lean) — `square_charge`, `bonus`, `fourth_charge`
+- [WeightInsert](Explicit/WeightInsert.lean) — `weighted_fourth`
+- [LogAbsorb](Explicit/LogAbsorb.lean) — `Z_lower`, `light_log`, `log_absorb`, `weight_absorb`
+- [E1Merge](Explicit/E1Merge.lean) — `restore`, `merge`
+- [IntervalBlock](Explicit/IntervalBlock.lean) — `logWeight`, `prime_prefix`, `prime_block`, `logWeight_le`
+- [SecondCost](Explicit/SecondCost.lean) — `power_saving`, `second_numeric`, `second`
+- [PrimeMerge](Explicit/PrimeMerge.lean) — `prime_second`, `prime_merge`
+- [SharpConvolution](Explicit/SharpConvolution.lean) — `probeAt`, `probeAt_add`, `probeAt_sub`, `probeAt_mul`
+- [ShortRow](Explicit/ShortRow.lean) — `row_eq`, `short_row`
+- [ShortProbe](Explicit/ShortProbe.lean) — `short_probe`
+- [SharpVaughan](Explicit/SharpVaughan.lean) — `sharp_vaughan`
+- [LevelRoom](Explicit/LevelRoom.lean) — `maxLevel`, `switch`, `level_room`, `level_exp`, `level_square`, `level_le`
+- [SwitchRoom](Explicit/SwitchRoom.lean) — `switch_range`, `span_log`, `log_small`, `short_total`
+- [PowerRemoval](Explicit/PowerRemoval.lean) — `remove_powers`
+- [SpanExponent](Explicit/SpanExponent.lean) — `scale_pos`, `span_upper`, `root_exp`, `harmonic_char`, `tiny_const`
+- [PowerTotal](Explicit/PowerTotal.lean) — `level_range`, `powers_total`
+- [LongReduction](Explicit/LongReduction.lean) — `long_reduction`
+- [LongRange](Explicit/LongRange.lean) — `LongRange`, `long_range`
+- [FourCosts](Explicit/FourCosts.lean) — `left_pos`, `right_pos`, `log_prod`, `log_left`, `log_right`, `root_prod`, `four`
+- [LongSize](Explicit/LongSize.lean) — `mu_size`, `lambda_size`
+- [LongShell](Explicit/LongShell.lean) — `long_num`
+- [Supported](Explicit/Supported.lean) — `Supported`, `sq_log`, `mu_support`, `lambda_support`, `supported_shell`
+- [LongSplit](Explicit/LongSplit.lean) — `band`, `long_split`
+- [BandShell](Explicit/BandShell.lean) — `band_shell`
+- [BandSum](Explicit/BandSum.lean) — `band_sum`
+- [LongTotal](Explicit/LongTotal.lean) — `bands_cost`, `long_total`
+- [E1Prime](Explicit/E1Prime.lean) — `e1_prime`
+- [AllChars](Explicit/AllChars.lean) — `principal`, `principal_val`, `family`, `full`, `family_mem`, `principal_out`, `full_orth`
+- [FullMoment](Explicit/FullMoment.lean) — `primeResidual`, `principal_error`, `full_moment`
+- [PrimeOrth](Explicit/PrimeOrth.lean) — `prime_orth`
+- [PrimeAP](Explicit/PrimeAP.lean) — `apError`, `ap_nn`, `prime_ap`
+- [PrimeLevel](Explicit/PrimeLevel.lean) — `span_mod`, `scaled_level`, `low_level`
+- [PrimeCost](Explicit/PrimeCost.lean) — `ap_cost`, `actual_discrepancy`
+- [RelativeCost](Explicit/RelativeCost.lean) — `saving_ten`, `relative_cost`
+- [LowTest](Explicit/LowTest.lean) — `low_test`, `low_uniform`
+- [Ordered](Explicit/Ordered.lean) — `Window`, `accepts`, `single`, `coeff`, `coeff_cons`, `coeff_nn`, `factor_card`, `coeff_bound`
+- [ProductRoom](Explicit/ProductRoom.lean) — `valid`, `room`, `factorial_cost`, `cutoff_floor`, `valid_floor`
+- [ProductSupport](Explicit/ProductSupport.lean) — `coeff_eq`, `product_zero`, `product_support`
+- [Decreasing](Explicit/Decreasing.lean) — `decreasing`
+- [ShortPrime](Explicit/ShortPrime.lean) — `prime_strip`, `strip_count`
+- [WindowCount](Explicit/WindowCount.lean) — `window_count`
+- [ProductRow](Explicit/ProductRow.lean) — `product_row`
+- [ProductHead](Explicit/ProductHead.lean) — `product_head`
+- [E1Product](Explicit/E1Product.lean) — `e1_product`
+- [Induced](Explicit/Induced.lean) — `packet`, `packet_drop`, `reduced_unit`, `packet_reduce`
+- [PacketError](Explicit/PacketError.lean) — `defect`, `no_defect`, `reduce_defect`
+- [ProductRough](Explicit/ProductRough.lean) — `product_rough`, `rough_dvd`, `rough_base`
+- [DefectFiber](Explicit/DefectFiber.lean) — `Context`, `Context.crt`
+- [DefectSum](Explicit/DefectSum.lean) — `Context.fiber`, `Context.total`
+- [InducedCost](Explicit/InducedCost.lean) — `induced_numeric`, `product_defect`
+- [PacketSum](Explicit/PacketSum.lean) — `packet_sum`, `decompose`
+- [ProductAP](Explicit/ProductAP.lean) — `err`, `err_nn`, `product_ap`
+- [TripleCost](Explicit/TripleCost.lean) — `triple_cost`
+- [InducedMoment](Explicit/InducedMoment.lean) — `induction_weight`, `moment_scale`
+- [ProductCost](Explicit/ProductCost.lean) — `product_cost`
+- [AbelIntegral](Explicit/AbelIntegral.lean) — `totalAt`, `abel_integral`
+- [ThetaTotal](Explicit/ThetaTotal.lean) — `total_theta`, `theta_uniform`, `Strip`, `Strip.one_log`, `Strip.error`
+- [LogKernel](Explicit/LogKernel.lean) — `reciprocal`, `reciprocal_diff`, `reciprocal_cont`, `reciprocal_bound`, `integral_reciprocal`
+- [ReciprocalError](Explicit/ReciprocalError.lean) — `reciprocal_error`
+- [ReciprocalPrime](Explicit/ReciprocalPrime.lean) — `primeMass`, `reciprocal_prime`, `scale_mass`
+- [PrimeIntegral](Explicit/PrimeIntegral.lean) — `primeCount`, `prime_integral`
+- [ScaleIntegral](Explicit/ScaleIntegral.lean) — `exp_scale`, `scale_count`
+- [Slab](Explicit/Slab.lean) — `Segment`, `Segment.window`, `Segment.points`, `Segment.disc`, `Segment.cont`, `slab`, `Segment.pos`, `Segment.valid`, `Segment.mem`, `slab_shift`
+- [SlabCut](Explicit/SlabCut.lean) — `cont_cut`, `point_coord`, `disc_cut`
+- [SlabError](Explicit/SlabError.lean) — `slab_error`
+- [SegmentBound](Explicit/SegmentBound.lean) — `Regular`, `regular_slab`, `Segment.ratio`, `Segment.integrable`, `Segment.cont_bound`, `Segment.regular_cont`, `Segment.disc_raw`, `Segment.regular_disc`, `Segment.disc_bound`
+- [SegmentSwap](Explicit/SegmentSwap.lean) — `discrete`, `average`, `regular_discrete`, `regular_average`, `swap_finite`, `swap_integral`, `swap_discrete`, `swap_average`
+- [SlabProduct](Explicit/SlabProduct.lean) — `disc_difference`, `cont_difference`, `slab_product`
+- [ScaledSum](Explicit/ScaledSum.lean) — `band`, `totalBand`, `mem_band`, `band_dvd`, `band_step`
+- [SlabCount](Explicit/SlabCount.lean) — `slab_empty`, `slab_count`, `rectangle_error`
+- [Pulse](Explicit/Pulse.lean) — `Segment.rho`, `stripAt`, `pulse`, `Segment.rho_bound`, `Segment.rho_meas`, `pulse_mass`, `pulse_identity`
+- [PulseError](Explicit/PulseError.lean) — `pulse_error`, `fringe`, `fringe_nn`, `rho_error`
+- [Fringe](Explicit/Fringe.lean) — `fringe_shift`, `fringe_int`, `fringe_le`, `fringe_average`
+- [SectionError](Explicit/SectionError.lean) — `sectionValue`, `average_scale`, `average_append`, `average_diff`, `section_error`
+- [RectBudget](Explicit/RectBudget.lean) — `rect_budget`, `rect_decay`, `rect_combine`
+- [E4](Explicit/E4.lean) — `e4`
+- [DesignE4](Explicit/DesignE4.lean) — `design_e4`
+
+## Counting marked configurations
+
+- [OmegaRoom](Explicit/OmegaRoom.lean) — `omega_log`, `omega_split`, `loglog_room`
+- [PointCost](Explicit/PointCost.lean) — `omega_room`, `point_cost`
+- [PointSieve](Explicit/PointSieve.lean) — `reduced_log`, `sieve_point`, `removed_point`
+- [SquareCover](Explicit/SquareCover.lean) — `squareCover`, `covered`, `square_cover_bound`
+- [RepeatCount](Explicit/RepeatCount.lean) — `repeats`, `repeat_count`
+- [RepeatCost](Explicit/RepeatCost.lean) — `repeat_cost`
+- [RepeatSum](Explicit/RepeatSum.lean) — `repeat_sum`, `repeat_relative`
+- [RampBound](Explicit/RampBound.lean) — `mix_mass`, `mix_pos`, `ramp_int`, `ramp_range`, `ramp_one_sided`
+- [RampSize](Explicit/RampSize.lean) — `ramp_lipschitz`, `ramp_support`, `sieve_abs`, `mark_abs`
+- [TestSize](Explicit/TestSize.lean) — `test_abs`, `layer_size`, `actual_size`
+- [RepeatTest](Explicit/RepeatTest.lean) — `clean`, `clean_error`, `clean_pair`, `clean_single`
+- [Mesh](Explicit/Mesh.lean) — `Mesh`, `mesh_exists`, `index`, `right`, `snap`, `cells`, `dp`, `index_le`, `snap_le`, `near`
+- [MeshCell](Explicit/MeshCell.lean) — `fraction`, `start`, `stop`, `aligned_mark`, `stable`, `eligible`, `mono`, `cell`, `cell_mem`
+- [MeshCost](Explicit/MeshCost.lean) — `cell_count`, `layer_count`, `mesh_count`, `marks_fixed`
+- [Alternating](Explicit/Alternating.lean) — `alt`, `alt_sieve`
+- [AltBound](Explicit/AltBound.lean) — `alt_bound`, `alt_diff`, `alt_mesh`
+- [MeshTest](Explicit/MeshTest.lean) — `multiplicity`, `testAt`, `test_actual`, `mult_fixed`, `mult_size`, `alt_size`, `test_size`, `pair_diff`
+- [MeshError](Explicit/MeshError.lean) — `test_mesh`, `pair_mesh`
+- [CellSum](Explicit/CellSum.lean) — `full`, `layers`, `box`, `select_cell`, `select_full`, `full_sum`, `box_sum`
+- [LayerCount](Explicit/LayerCount.lean) — `factor_remove`, `layer_count`
+- [BoxOrder](Explicit/BoxOrder.lean) — `sample`, `order_box`
+- [BoxTest](Explicit/BoxTest.lean) — `alt_image`, `test_image`, `boxValue`, `snapped`, `box_value`, `box_identity`
+- [LayerSupport](Explicit/LayerSupport.lean) — `layer_accept`, `layer_rough`, `box_le`, `box_rough`
+- [BoxBound](Explicit/BoxBound.lean) — `boxLayer`, `boxTotal`, `box_bound`, `total_bound`, `total_zero`
+- [BoxExact](Explicit/BoxExact.lean) — `full_accept`, `factor_two`, `box_exact`
+- [Observable](Explicit/Observable.lean) — `Observable`, `eval`, `zero`, `size`, `cell_size`, `mesh_error`, `total_size`
+- [ObservableGrid](Explicit/ObservableGrid.lean) — `original`, `approxAt`, `original_size`, `original_zero`, `approx_zero`, `approx_size`
+- [GridNear](Explicit/GridNear.lean) — `approx_close`, `clean_close`
+- [MeshScale](Explicit/MeshScale.lean) — `label_ceiling`, `mesh_mass`, `mesh_cost`
+- [GridRaw](Explicit/GridRaw.lean) — `Weights.raw_diff`, `weighted_clean`, `raw_error`
+- [GridRelative](Explicit/GridRelative.lean) — `grid_relative`
+- [BoxLevel](Explicit/BoxLevel.lean) — `joint_squarefree`, `base_small`, `boxErr`, `box_cost`
+- [BoxMean](Explicit/BoxMean.lean) — `boxFactor`, `finite_box`
+- [BoxLimit](Explicit/BoxLimit.lean) — `box_limit`, `relative_box`
+- [BoxCommon](Explicit/BoxCommon.lean) — `common`, `common_close`, `common_bound`
+- [BoxSection](Explicit/BoxSection.lean) — `volumeAt`, `volume_last`, `segments`, `volumeBox`, `box_map`, `last_pair`, `box_section`
+- [BoxTransfer](Explicit/BoxTransfer.lean) — `box_algebra`, `box_transfer`
+
+## First and second moment integrals
+
+- [AllBoxes](Explicit/AllBoxes.lean) — `mesh_room`, `sum_scale_error`
+- [LayerVolume](Explicit/LayerVolume.lean) — `layerVolume`, `totalVolume`, `raw_layer`, `layer_error`
+- [CompositeMean](Explicit/CompositeMean.lean) — `composite_mean`, `prime_eval`, `approx_mean`
+- [DiscreteMean](Explicit/DiscreteMean.lean) — `meshMain`, `discrete_mean`, `discrete_transfer`
+- [PlainMean](Explicit/PlainMean.lean) — `Weights.raw_base`, `base_main`, `plain_of_mean`
+- [MeshBridge](Explicit/MeshBridge.lean) — `meshFirst`, `meshSecond`, `first_transfer`, `second_transfer`
+- [MeshReduction](Explicit/MeshReduction.lean) — `Cross`, `mesh_reduction`
+- [Stair](Explicit/Stair.lean) — `tick`, `stair`, `tile`, `staircase`, `stair_two`
+- [StairLimit](Explicit/StairLimit.lean) — `stair_limit`, `outside`, `rho_limit`
+- [LatticeSlice](Explicit/LatticeSlice.lean) — `slice`, `slice_step`, `cap`, `slice_bound`, `cont_full`
+- [SliceLimit](Explicit/SliceLimit.lean) — `slice_limit`
+- [Composition](Explicit/Composition.lean) — `part`, `slice_zero`, `part_one`, `slice_part`
+- [CompositionLimit](Explicit/CompositionLimit.lean) — `part_limit`, `boxMass`, `meshMass`, `mass_limit`, `mesh_limit`
+- [OrderedMass](Explicit/OrderedMass.lean) — `ordered`, `ordered_sum`, `ordered_mul`, `ordered_congr`
+- [CellProduct](Explicit/CellProduct.lean) — `selects`, `cell_weight`, `part_ordered`, `selects_eq`
+- [SnapOrder](Explicit/SnapOrder.lean) — `coords`, `good`, `held`, `unique_cell`, `held_mass`
+- [Cycle](Explicit/Cycle.lean) — `cycle`, `cycle_step`, `triangle_swap`, `cycle_recur`
+- [CycleExp](Explicit/CycleExp.lean) — `cycle_vanish`, `series`, `series_zero`, `series_extend`, `series_recur`, `series_one`
+- [OrderNorm](Explicit/OrderNorm.lean) — `ordered_diff`, `cycle_pos`, `interval_norm`, `interval_diff`
+- [RoughNorm](Explicit/RoughNorm.lean) — `good_head`, `ordered_one`, `rough_norm`
+- [Unsnapped](Explicit/Unsnapped.lean) — `free`, `free_close`, `freeLayer`, `free_layer_close`
+- [FreeMass](Explicit/FreeMass.lean) — `freeMass`, `free_close_total`, `mesh_compare`, `from_free`
+- [CycleSeries](Explicit/CycleSeries.lean) — `gen`, `shift`, `coeff_convolution`, `gen_deriv`, `gen_unique`, `gen_add`
+- [GeoCycle](Explicit/GeoCycle.lean) — `geo`, `lin`, `coeff_geo`, `geo_lin`, `gen_zero`, `gen_neg`
+- [PairCycle](Explicit/PairCycle.lean) — `pair_gen`, `pair_cycle`
+- [Sampled](Explicit/Sampled.lean) — `SeqR`, `Sampled`, `coord`, `zero`, `scale`, `right`, `divide`, `add`, `sub`, `sum`, `ext`
+- [Partition](Explicit/Partition.lean) — `Stat`, `expect`, `delta`, `delta_geom`, `delta_alt`, `diff`, `order`, `expectation`
+- [PairIdentity](Explicit/PairIdentity.lean) — `pair`, `energy`, `pair_comm`, `energy_comm`, `pair_sample`, `energy_sample`, `geom_pair`, `pair_identity`
+- [RampDrop](Explicit/RampDrop.lean) — `drop_range`, `profile`, `slope`, `slope_bound`
+- [SlopeSum](Explicit/SlopeSum.lean) — `slope_zero`, `slope_sum`, `slope_pair`, `shorten`
+- [EnergyGap](Explicit/EnergyGap.lean) — `energy_gap`, `inverse_shift`
+- [PairMain](Explicit/PairMain.lean) — `pair_main`
+- [SlopeMono](Explicit/SlopeMono.lean) — `kink`, `slope_mono`
+- [ShiftEnergy](Explicit/ShiftEnergy.lean) — `stepDiff`, `pair_shift`
+- [SymmetricStat](Explicit/SymmetricStat.lean) — `symmFn`, `symmetric`, `prepend`, `tally`, `symm_tail`, `symm_exchange`, `symm_delta`, `delta_cons`, `tally_cons`
+- [TallySum](Explicit/TallySum.lean) — `ordered_add`, `tally_step`
+- [Insertion](Explicit/Insertion.lean) — `order_vanish`, `expect_extend`, `insertion`, `pair_insert`
+- [ExpectBound](Explicit/ExpectBound.lean) — `order_compare`, `expect_compare`, `expect_add`, `expect_mul`
+- [Tiny](Explicit/Tiny.lean) — `tiny`, `tiny_pos`, `tiny_bad`, `lost`, `loss_bound`
+- [MarkCount](Explicit/MarkCount.lean) — `band_data`, `many_coords`, `mark_count`, `markWeight`, `mark_tally`
+- [FirstLoss](Explicit/FirstLoss.lean) — `raw`, `raw_eq`, `prod_loss`, `first_loss`
+- [BandLimit](Explicit/BandLimit.lean) — `band`, `bandSum`, `centered_limit`, `band_limit`
+- [BandInsert](Explicit/BandInsert.lean) — `band_iff`, `band_range`, `band_diff`, `band_insert`
+- [RawMain](Explicit/RawMain.lean) — `band_approx`, `raw_main`
+- [FreeEnds](Explicit/FreeEnds.lean) — `free_one`, `free_vanish`
+- [FreeFirst](Explicit/FreeFirst.lean) — `free_identity`, `free_first`, `mesh_first`
+- [FourGen](Explicit/FourGen.lean) — `quad`, `factors`, `quad_geom`, `quad_gen`
+- [Graded](Explicit/Graded.lean) — `Point`, `grade`, `grade_sub`, `space`, `V`, `EndV`, `move`, `move_add`, `Central`, `Op`, `ray`, `act`, `act_inj`, `ray_add`, `ray_apply`
+- [RayInverse](Explicit/RayInverse.lean) — `diff`, `diff_apply`, `diff_inj`, `walk`, `diff_surj`
+- [RaySum](Explicit/RaySum.lean) — `lift_inv`, `diff_unit`, `along`, `along_eq`, `along_step`
+- [BinaryForm](Explicit/BinaryForm.lean) — `Form`, `add`, `scale`, `step`, `line`
+- [Interpolate](Explicit/Interpolate.lean) — `peel`, `five`, `block`, `block_form`
+- [FivePoles](Explicit/FivePoles.lean) — `poles`
+- [PoleCore](Explicit/PoleCore.lean) — `G`, `kernel3`, `edge`, `mid`, `g_mul`, `edge_mul`, `two_pole`, `pole_mid`
+- [PoleEnds](Explicit/PoleEnds.lean) — `base3`, `tip3`, `pole_base`, `pole_tip`
+- [PoleJoin](Explicit/PoleJoin.lean) — `Separated`, `flip_unit`, `pole_join`
+- [Fraction](Explicit/Fraction.lean) — `rational4`, `fraction`
+- [RayUnits](Explicit/RayUnits.lean) — `unit_of_inverse`, `ray_zero`, `ray_unit`, `ray_diff`, `ray_sep`, `geometric`, `edge_up`, `edge_down`
+- [Axes](Explicit/Axes.lean) — `a`, `b`, `c`, `d`, `axes_sep`, `stationary`, `middle`, `expansion`
+- [RaySupport](Explicit/RaySupport.lean) — `atom`, `supported`, `keeps`, `along_induction`, `keeps.along`, `keeps.ray`, `keeps.mul`, `keeps.sq`, `keeps.neg`, `keeps.add`
+- [RayCone](Explicit/RayCone.lean) — `imbalance`, `margin`, `value`, `value_add`, `value_neg`, `off_cone`, `off_tip`, `off_b`, `off_c`
+- [RayEval](Explicit/RayEval.lean) — `sorted_value`, `value_one`, `value_ray`, `value_sum`, `value_single`, `value_unique`
+- [RaySquare](Explicit/RaySquare.lean) — `value_square`, `axis_a`
+- [BaseValue](Explicit/BaseValue.lean) — `axis_ab`, `axis_abc`, `base_value`
+- [BoxRay](Explicit/BoxRay.lean) — `lineSum`, `box`, `axial`, `coord_ab`, `coord_ca`, `coord_ac`, `axial.b_sub`, `axial.both_b`, `axial.c_sub`, `axial.eval_box`
+- [RayWeights](Explicit/RayWeights.lean) — `value_double`, `spike`, `positive`, `axial_one`, `axial_positive`
+- [BoxCount](Explicit/BoxCount.lean) — `correction`, `innerBox`, `coord_bc`, `inner_value`, `inner_eq`, `coord_ad`, `exact_count`
+- [AntiStep](Explicit/AntiStep.lean) — `back`, `primitive`, `one_line`, `two_line`
+- [Primitive](Explicit/Primitive.lean) — `cubic`, `stairs`, `positive_primitive`, `spike_primitive`
+- [StairCount](Explicit/StairCount.lean) — `sorted_line`, `stairs_diff`, `spike_count`
+- [ClosedCount](Explicit/ClosedCount.lean) — `tetra_sum`, `bonus`, `bonus_eq`, `closed_count`
+- [FourTest](Explicit/FourTest.lean) — `Test`, `Multi`, `exponential`, `probe`, `Multi.ext`, `Multi.add`, `Multi.sub`, `multi_quad`
+- [Translate](Explicit/Translate.lean) — `forward`, `translate`, `weight`, `forward_sample`, `forward_exp`, `Multi.translate`, `probe_translate`
+- [Family](Explicit/Family.lean) — `Family`, `seed`, `cut`, `grow`, `sound`, `view`, `sound_seed`, `sound.cut`, `sound.grow`, `view_seed`, `view_cut`, `view_grow`
+- [FamilyLists](Explicit/FamilyLists.lean) — `odds`, `evens`, `numerator`, `parts`, `full`, `cuts_sound`, `grows_sound`, `cuts_view`, `grows_view`, `full_view`, `quad_full`
+- [HingeEval](Explicit/HingeEval.lean) — `hinge`, `atPoint`, `total`, `mass`, `stable`, `forward_hinge`, `translated`, `total_cut`, `total_grow`
+- [HingeSeed](Explicit/HingeSeed.lean) — `initial`, `initial_value`, `stable_seed`, `stable.vanish`, `stable.cut`, `stable.grow`
+- [HingeParts](Explicit/HingeParts.lean) — `charge`, `factorsAt`, `raysAt`, `cuts_stable`, `topOp`, `numerator_stable`, `grows_stable`, `parts_stable`, `full_total`
+- [HingeIdentity](Explicit/HingeIdentity.lean) — `cancelled`, `parts_eq`, `hinge_identity`, `hinge_count`
+- [KnotCubic](Explicit/KnotCubic.lean) — `plus`, `plus_eq`, `cubic_knot`, `bonus_knot`
+- [KnotError](Explicit/KnotError.lean) — `phase`, `shape`, `phase_range`, `phase_step`, `cubic_error`, `bonus_error`
+- [SortedKnot](Explicit/SortedKnot.lean) — `knot`, `moment`, `sorted_knot`
+- [SortFour](Explicit/SortFour.lean) — `network`, `network_order`
+- [KnotOrder](Explicit/KnotOrder.lean) — `clamped`, `density`, `zero_shape`, `zero_moment`, `knot_order`
+- [ClosePair](Explicit/ClosePair.lean) — `Close`, `widen`, `upper`, `lower`, `clamp`, `add`, `sub`, `mul`
+- [ShapeLip](Explicit/ShapeLip.lean) — `Close.cube`, `shape_lip`, `density_lip`
+- [DensityScale](Explicit/DensityScale.lean) — `density_div`, `phase_mean`, `scaled_moment`
+- [Curvature](Explicit/Curvature.lean) — `curvature`, `bend_nonneg`, `bend_low`, `bend_mass`
+- [BendSum](Explicit/BendSum.lean) — `knot_nat`, `weighted_partial`, `weighted_profile`
+- [BendRange](Explicit/BendRange.lean) — `slope_start`, `bend_bounds`
+- [Packet](Explicit/Packet.lean) — `Fine`, `Radius`, `Radius.pos`, `node`, `node.upper`, `node.size`, `near_pair`
+- [NearMoment](Explicit/NearMoment.lean) — `room`, `model`, `near_moment`, `twin`, `sampled_twin`, `one_twin`
+- [Twins](Explicit/Twins.lean) — `scaled`, `multi_scaled`, `twin_avg`, `four_twins`
+- [Blend](Explicit/Blend.lean) — `soft`, `blend`, `twin_shift`, `blend_eq`, `blend_eval`, `blend_bound`
+- [FourBlend](Explicit/FourBlend.lean) — `Term`, `Term.x`, `Term.f`, `Term.coeff`, `Term.basis`, `Term.x_size`, `sampledScale`, `four_blend`, `sampled_scale`, `scale_eq`
+- [SmoothMain](Explicit/SmoothMain.lean) — `inverse4`, `predicted`, `scale_close`, `model_size`, `smooth_main`
+- [KnotMove](Explicit/KnotMove.lean) — `room.nodes`, `node.absolute`, `knot_move`
+- [TwinMove](Explicit/TwinMove.lean) — `twin_move`, `room.lower`, `forward_twin`, `twin_gap`
+- [Swing](Explicit/Swing.lean) — `swing`, `multi_swing`, `plain`, `plain_x`, `swing_single`, `swing_twins`
+- [SwingBound](Explicit/SwingBound.lean) — `blend_abs`, `swing_bound`, `moved`, `quad_shift`
+- [FourDiff](Explicit/FourDiff.lean) — `sampled_diff`, `scale_sample`, `diff_abs`, `four_diff`
+- [FourLoss](Explicit/FourLoss.lean) — `fourth`, `symm_fourth`, `insert_quad`, `penalty`, `penalty_bound`
+- [SoftMatrix](Explicit/SoftMatrix.lean) — `radius_s`, `radius_z`, `upper_s`, `row`, `joint`, `restrict`, `cost`, `cost_bound`, `row_sq`
+- [JointLoss](Explicit/JointLoss.lean) — `cost_nonneg`, `joint_loss`
+- [Agrees](Explicit/Agrees.lean) — `agrees`, `agrees.mul`, `profile_close`, `agrees_delta`, `agrees_mark`, `agrees_row`
+- [AgreeLayer](Explicit/AgreeLayer.lean) — `layer`, `layer_bound`, `layer_vanish`, `layer_sum`
+- [JointBridge](Explicit/JointBridge.lean) — `fine_eventually`, `agrees_limit`, `mean`, `joint_bridge`, `mesh_second_of_mean`
+- [JointUnmarked](Explicit/JointUnmarked.lean) — `rawFour`, `plainValue`, `singleMass`, `single_approx`, `full_room`, `joint_eq`, `mean_unmarked`, `mean_comm`
+- [SelectBand](Explicit/SelectBand.lean) — `tally_symm`, `counted`, `symm_counted`, `band_small`, `select_band`, `disjoint_data`, `different_band`
+- [MarkSupport](Explicit/MarkSupport.lean) — `mark_support`, `skip_soft`, `skip_four`, `mark_room`
+- [DoubleSelect](Explicit/DoubleSelect.lean) — `diagonal`, `weighted`, `count_step`, `count_remaining`, `double_select`
+- [BandAverage](Explicit/BandAverage.lean) — `weighted_diff`, `weighted_const`, `weighted_approx`, `ratio`, `ratio_bound`, `band_bound`, `one_room`
+- [DoubleMain](Explicit/DoubleMain.lean) — `doubleValue`, `double_point`, `double_main`
+- [SingleSelect](Explicit/SingleSelect.lean) — `combined`, `shifted`, `single_select`, `piece`, `mixed`, `piece_bound`
+- [MixedSum](Explicit/MixedSum.lean) — `shifted_bound`, `mixedSum`, `mixed_bound`
+- [IntegerKernel](Explicit/IntegerKernel.lean) — `iShape`, `iClamped`, `iModel`, `num4`, `den4`, `iShape_cast`, `iModel_cast`, `den_pos`, `num_cast`
+- [LogCode](Explicit/LogCode.lean) — `codeNum`, `codeDen`, `validLog`, `code_cast`, `log_tail`, `validLog.bound`
+- [IntChecks](Explicit/IntChecks.lean) — `codeL`, `codeAt`, `jointNum`, `log_checks`, `plain_checks`, `joint_checks`, `table_symm`
+- [RatioCert](Explicit/RatioCert.lean) — `approxRatio`, `ratio_cert`, `plain_cert`, `approxDouble`, `double_error`
+- [MatrixReduce](Explicit/MatrixReduce.lean) — `double_cert`, `mixed_check`, `marked_cert`, `second_reduced`
+- [AffineCert](Explicit/AffineCert.lean) — `Line`, `atInt`, `val`, `add`, `sub`, `choose`, `low`, `high`, `zero`, `ordered`, `fits`, `fits.add`, `fits.sub`, `fits.low`, `fits.high`
+- [CubeCert](Explicit/CubeCert.lean) — `Poly`, `val`, `add`, `times`, `sub`, `tri`, `cube`, `fits`, `fits.add`, `fits.times`, `fits.sub`, `fits_tri`, `fits_cube`
+- [BranchCert](Explicit/BranchCert.lean) — `formula`, `branch`, `fits_zero`, `fits_formula`, `fits_branch`
+- [MixedCert](Explicit/MixedCert.lean) — `unitScale`, `factor`, `part`, `net`, `piece_scale`, `part_eq`, `net_eq`
+- [DiscretePrimitive](Explicit/DiscretePrimitive.lean) — `antideriv`, `partialAt`, `poly_step`, `step_poly`, `endIndex`, `primitiveAt`, `end_limit`, `anti_limit`, `primitive_limit`
+- [PrimitiveBand](Explicit/PrimitiveBand.lean) — `prefixAt`, `segment`, `unit_pos`, `end_mono`, `inside`, `segment_eq`, `segment_limit`
+- [PieceProof](Explicit/PieceProof.lean) — `integralCode`, `budget`, `integral_error`, `Result`, `pieceResult`, `Claim`, `piece_claim`
+- [ChainCert](Explicit/ChainCert.lean) — `join`, `chain`, `chain_claim`, `left`, `right`, `segment_full`
+- [ChainSound](Explicit/ChainSound.lean) — `passes`, `certify_limit`, `passes_sound`
+- [PartitionChecks](Explicit/PartitionChecks.lean) — `cuts`, `checked`
+- [CrossReduction](Explicit/CrossReduction.lean) — `Lattice.Rays.Cert.mixed_complete`, `Lattice.mesh_second`, `cross_reduction`
+
+## Short weights and discarded small primes
+
+- [Pulled](Explicit/Pulled.lean) — `pulled`, `pulled_isolated`, `pulled_simultaneous`, `pulled_count`
+- [MergeTransform](Explicit/MergeTransform.lean) — `mergeTransform`, `merge_inverse`, `merge_mixed`
+- [MergeCost](Explicit/MergeCost.lean) — `merge_weight`, `merge_cost`
+- [Amplify](Explicit/Amplify.lean) — `amplify`, `amp_inverse`, `amp_mixed`, `amp_weight`
+- [SmallTensor](Explicit/SmallTensor.lean) — `heavyLine`, `small_spike`, `small_tensor`
+- [MixKernel](Explicit/MixKernel.lean) — `mix_left`, `mix_right`, `kernel`, `slopeMass`, `kernel_diff`, `slope_deriv`, `slope_smooth`
+- [RampFormula](Explicit/RampFormula.lean) — `ramp_formula`
+- [RampDerivative](Explicit/RampDerivative.lean) — `ramp_derivative`, `ramp_smooth`
+- [MixCost](Explicit/MixCost.lean) — `mix_cost`, `kernel_eq`
+- [KernelCost](Explicit/KernelCost.lean) — `kernel_cost`
+- [SlopeBounds](Explicit/SlopeBounds.lean) — `slope_end`, `mix_partial`, `kernel_range`, `slope_range`
+- [SlopeCost](Explicit/SlopeCost.lean) — `slope_cost`, `scaled_cost`
+- [SlopeLine](Explicit/SlopeLine.lean) — `RampData`, `pos`, `valid`, `normalized`, `line`, `normalized_diff`, `line_diff`, `line_support`, `line_cost`
+- [RampLine](Explicit/RampLine.lean) — `rate`, `controlled`, `controlled_value`
+- [RampTail](Explicit/RampTail.lean) — `amplitude`, `shape`, `gradient`, `grad_deriv`, `gradient_mass`, `amp_pos`, `amplitude_norm`, `line_tail`
+- [RampTensor](Explicit/RampTensor.lean) — `rampLines`, `rampTensor`, `ramp_inverse`, `ramp_mixed`
+- [RampCost](Explicit/RampCost.lean) — `light_cost`, `ramp_cost`
+- [RampPacket](Explicit/RampPacket.lean) — `gain`, `rampPacket`, `gain_pos`, `gain_remove`, `packet_inverse`, `packet_mixed`, `packet_cost`
+- [Attached](Explicit/Attached.lean) — `attached`, `sheet`, `attached_inverse`, `sliced_sharp`, `attached_cost`
+- [AttachedEnergy](Explicit/AttachedEnergy.lean) — `split_complex`, `Mark.pairEnergy`, `packet_energy`, `attached_energy`
+- [CrossSpectrum](Explicit/CrossSpectrum.lean) — `crossSpectrum`, `cross_energy`, `cross_coeff`
+- [CrossError](Explicit/CrossError.lean) — `cross_weight`, `cross_error`
+- [AttachedEstimate](Explicit/AttachedEstimate.lean) — `pairSpectrum`, `pairMain`, `attached_estimate`
+- [AttachedLimit](Explicit/AttachedLimit.lean) — `pairedMean`, `attached_coeff`, `attached_limit`
+- [GradientSize](Explicit/GradientSize.lean) — `gradient_one`, `gradient_int`, `gradient_bound`, `grad_cont`, `product_int`, `pair_range`
+- [SlopeFlat](Explicit/SlopeFlat.lean) — `slope_flat`
+- [EnergyLower](Explicit/EnergyLower.lean) — `grad_flat`, `energy_lower`
+- [EnergyClose](Explicit/EnergyClose.lean) — `edge_pos`, `reciprocal`, `energy_close`
+- [SheetBound](Explicit/SheetBound.lean) — `radius`, `sheet_bound`, `sheet_narrow`
+- [CoeffTotal](Explicit/CoeffTotal.lean) — `coeff_total`
+- [TwoTotal](Explicit/TwoTotal.lean) — `twin`, `two_total`
+- [TwinExpand](Explicit/TwinExpand.lean) — `twin_sieve`, `pairedAt`, `twin_expand`
+- [SharpRounding](Explicit/SharpRounding.lean) — `sharp_rounding`
+- [TwinRound](Explicit/TwinRound.lean) — `twin_round`
+- [SheetRound](Explicit/SheetRound.lean) — `radius_pos`, `sheetSum`, `sheet_round`
+- [SheetMean](Explicit/SheetMean.lean) — `ordinary_scale`, `sheet_mean`
+- [TwoOrder](Explicit/TwoOrder.lean) — `twoOrder`, `right_two`, `pairWeights`, `pair_raw`
+- [GridMarks](Explicit/GridMarks.lean) — `grid_marks`
+- [RoughSieve](Explicit/RoughSieve.lean) — `rough_free`, `rough_sieve`
+- [PairLoss](Explicit/PairLoss.lean) — `young8`, `pair_loss`
+- [Uncut](Explicit/Uncut.lean) — `shortAt`, `uncut`, `discarded`, `squareAt`, `supportedAt`, `uncut_error`
+- [Restore](Explicit/Restore.lean) — `support_values`, `support_prime`, `support_base`, `pairAvg`, `restore`
+- [ShortChoice](Explicit/ShortChoice.lean) — `ShortChoice`, `left`, `right`, `top`, `factor`, `target`, `test`, `target_bound`, `support`
+- [ShortPoint](Explicit/ShortPoint.lean) — `short_point`, `factor_point`, `test_point`
+- [PairRepeatCost](Explicit/PairRepeatCost.lean) — `pair_repeat_cost`
+- [PairRepeats](Explicit/PairRepeats.lean) — `pair_repeats`
+- [PairClean](Explicit/PairClean.lean) — `pair_clean`, `majorSquare`
+- [Guard](Explicit/Guard.lean) — `guardAt`, `tinyCount`, `guard_one`, `count_tiny`
+- [GuardBound](Explicit/GuardBound.lean) — `pair_mono`, `guardSquare`, `guard_bound`, `discard_bound`
+- [SheetSplit](Explicit/SheetSplit.lean) — `rampAt`, `sheet_split`
+- [ShiftTransform](Explicit/ShiftTransform.lean) — `shiftFactor`, `shift_meas`, `shift_norm`, `shiftTransform`, `shift_cost`
+- [ShiftPacket](Explicit/ShiftPacket.lean) — `evalPacket`, `eval_int`, `advance`, `advance_nonneg`, `eval_advance`
+- [ShiftValue](Explicit/ShiftValue.lean) — `eval_difference`, `shift_inverse`, `shift_mixed`
+- [GradientShift](Explicit/GradientShift.lean) — `shiftGrad`, `shift_bound`, `shifted_nonneg`, `shift_int`
+- [RampShiftEnergy](Explicit/RampShiftEnergy.lean) — `shift_mass`, `shiftEnergy`, `shift_energy`
+- [ShiftGradient](Explicit/ShiftGradient.lean) — `moved`, `movedMass`, `moved_prod`, `moved_energy`
+- [PrimeLogSum](Explicit/PrimeLogSum.lean) — `primeLogs`, `prime_log_step`, `prime_logs_bound`, `prime_logs_cap`
+- [TinyPrimeSet](Explicit/TinyPrimeSet.lean) — `tinyTop`, `tinyPrimes`, `tiny_mem`, `tiny_logs`, `tiny_squares`
+- [GuardLines](Explicit/GuardLines.lean) — `guardLine`, `shortLine`, `guardLines`, `short_data`, `guard_radius`, `guard_energy`
+- [TinyEnergy](Explicit/TinyEnergy.lean) — `tiny_energy`, `guard_tiny_energy`
+- [MovedEnergy](Explicit/MovedEnergy.lean) — `movedTransform`, `movedSheet`, `moved_inverse`, `moved_main`
+- [LocalRemoval](Explicit/LocalRemoval.lean) — `raw_distance`, `remove_local`
+- [ErasedLimit](Explicit/ErasedLimit.lean) — `localFactor`, `factor_bounds`, `erased_limit`, `erasedIntegral`, `integrated_erased`, `erased_mean`
+- [ShiftLinear](Explicit/ShiftLinear.lean) — `shift_linear`, `spike_coord`, `principal_coord`
+- [EraseScalar](Explicit/EraseScalar.lean) — `erase_scalar`
+- [EraseIntegrable](Explicit/EraseIntegrable.lean) — `erase_integrable`
+- [ErasePoint](Explicit/ErasePoint.lean) — `erase_point`
+- [EraseError](Explicit/EraseError.lean) — `erase_error`
+- [EraseBudget](Explicit/EraseBudget.lean) — `quarter_budget`, `erase_budget`
+- [MovedEstimate](Explicit/MovedEstimate.lean) — `movedMain`, `moved_estimate`
+- [TinyReciprocal](Explicit/TinyReciprocal.lean) — `tiny_reciprocal`
+- [StripDifference](Explicit/StripDifference.lean) — `strip_difference`
+- [TensorSheet](Explicit/TensorSheet.lean) — `tensorSheet`, `tensor_sheet_split`
+- [ForcedSheet](Explicit/ForcedSheet.lean) — `movedShape`, `moved_tensor`, `forcedPull`, `forced_sheet`
+- [ForcedIsolation](Explicit/ForcedIsolation.lean) — `forced_isolated`, `forced_hits`
+- [EraseClass](Explicit/EraseClass.lean) — `erase_allowed`, `erase_neq`, `erase_simultaneous`
+- [EraseCount](Explicit/EraseCount.lean) — `erase_count`
+- [ForcedExpand](Explicit/ForcedExpand.lean) — `forcedSum`, `forced_expand`
+- [ForcedRound](Explicit/ForcedRound.lean) — `forced_round`
+- [MovedBound](Explicit/MovedBound.lean) — `moved_bound`, `moved_narrow`
+- [ForcedLimit](Explicit/ForcedLimit.lean) — `forced_limit`, `moved_limit`
+- [TinyRound](Explicit/TinyRound.lean) — `tiny_round`, `guard_tight`
+- [ForcedScale](Explicit/ForcedScale.lean) — `forced_scale`
+- [ExceptionalLimit](Explicit/ExceptionalLimit.lean) — `exceptional_pull`, `exceptional_limit`
+- [ExceptionalGuard](Explicit/ExceptionalGuard.lean) — `exceptional_guard`
+- [RegularGuard](Explicit/RegularGuard.lean) — `guardPart`, `regular_guard`
+- [AllGuard](Explicit/AllGuard.lean) — `all_guard`
+- [GuardSum](Explicit/GuardSum.lean) — `guard_sum`
+- [TinyCount](Explicit/TinyCount.lean) — `count_sum`, `forced_sum_eq`
+- [GuardMean](Explicit/GuardMean.lean) — `short_ramp`, `guard_identity`, `guard_mean`
+- [GuardTiny](Explicit/GuardTiny.lean) — `guard_tiny`
+
+## Mixed moments
+
+- [PairSnap](Explicit/PairSnap.lean) — `pair_snap`
+- [PairGrid](Explicit/PairGrid.lean) — `pair_comparison`, `pair_grid`
+- [PairLayer](Explicit/PairLayer.lean) — `against`, `Rectangles`, `pair_layer`, `pair_layer_error`
+- [ControlLines](Explicit/ControlLines.lean) — `left_data`, `right_data`, `leftLine`, `rightLine`, `control_radius`, `baseEnergy`, `massFactor`, `target_eq`, `base_close`
+- [ControlEnergy](Explicit/ControlEnergy.lean) — `factor_range`, `energy_target`, `base_bound`
+- [ControlMap](Explicit/ControlMap.lean) — `controlMap`, `control_inj`, `control_missing`, `control_split`
+- [MarkSet](Explicit/MarkSet.lean) — `markSet`, `mark_mem`, `factor_sum`
+- [MarkMass](Explicit/MarkMass.lean) — `mark_mass`
+- [MarkScale](Explicit/MarkScale.lean) — `mark_data`, `mark_scale`
+- [MarkKernel](Explicit/MarkKernel.lean) — `mark_kernel`
+- [MarkError](Explicit/MarkError.lean) — `mark_error`
+- [MarkEstimate](Explicit/MarkEstimate.lean) — `markMain`, `mark_estimate`
+- [MarkLimit](Explicit/MarkLimit.lean) — `mark_limit`
+- [ControlPool](Explicit/ControlPool.lean) — `controlPool`, `controlMain`, `control_one`, `control_erase`, `control_limit`
+- [ControlEstimate](Explicit/ControlEstimate.lean) — `control_estimate`, `normalMark`, `normal_estimate`
+- [MarkTotient](Explicit/MarkTotient.lean) — `mark_totient`, `mark_close`
+- [ControlCommon](Explicit/ControlCommon.lean) — `controlCommon`, `control_close`, `control_bound`
+- [ControlLog](Explicit/ControlLog.lean) — `control_margin`, `theta_close`
+- [ControlTheta](Explicit/ControlTheta.lean) — `control_theta`
+- [ControlLevel](Explicit/ControlLevel.lean) — `ControlIndex`, `Assign`, `controlCoeff`, `controlJoint`, `controlLevels`, `control_coeff_bound`, `control_level`
+- [ControlJoint](Explicit/ControlJoint.lean) — `control_allowed`, `control_coprime`, `control_squarefree`, `control_free`, `mark_valid`
+- [ControlCopies](Explicit/ControlCopies.lean) — `controlCopies`, `binomial_single`, `copies_sum`
+- [ControlFiber](Explicit/ControlFiber.lean) — `control_fiber`
+- [ControlCost](Explicit/ControlCost.lean) — `control_cost`
+- [ControlClass](Explicit/ControlClass.lean) — `control_simultaneous`, `mark_root`, `control_class`
+- [ControlUnit](Explicit/ControlUnit.lean) — `control_unit`
+- [ControlAlong](Explicit/ControlAlong.lean) — `controlEvent`, `control_along`
+- [ControlRestrict](Explicit/ControlRestrict.lean) — `restrictMap`, `restrict_inj`, `controlPull`, `control_pull_one`, `control_isolated`, `control_hits`
+- [ControlStrip](Explicit/ControlStrip.lean) — `control_strip`
+- [ControlExpand](Explicit/ControlExpand.lean) — `control_expand`
+- [AgainstExpand](Explicit/AgainstExpand.lean) — `against_expand`
+- [ControlAP](Explicit/ControlAP.lean) — `ControlAP`, `control_ap_error`
+- [ControlFinite](Explicit/ControlFinite.lean) — `control_finite`
+- [ControlTransfer](Explicit/ControlTransfer.lean) — `control_transfer`, `control_scaled`
+- [ControlPrime](Explicit/ControlPrime.lean) — `control_scaled_level`, `controlErr`, `control_prime_ap`, `control_prime`
+- [ControlBox](Explicit/ControlBox.lean) — `control_box_cost`, `control_box_ap`, `control_algebra`
+- [ControlRect](Explicit/ControlRect.lean) — `control_rect`
+- [BaseLong](Explicit/BaseLong.lean) — `longAt`, `longSquare`, `base_long`
+- [LongLoss](Explicit/LongLoss.lean) — `pair_sub`, `long_loss`
+- [PairTotal](Explicit/PairTotal.lean) — `pair_total`, `pair_approx`
+- [ShortMean](Explicit/ShortMean.lean) — `ShortMean`, `square_prime`, `square_values`, `mixed_values`
+- [PairBridge](Explicit/PairBridge.lean) — `pair_bridge`
+- [ShortTransfer](Explicit/ShortTransfer.lean) — `mesh_cap`, `short_transfer`
+- [AnalyticPair](Explicit/AnalyticPair.lean) — `AnalyticPair`, `analytic_cross`, `analytic_reduction`
+- [LongPair](Explicit/LongPair.lean) — `mixed_mean`, `LongPair`, `from_long`, `long_pair_reduction`
+
+## Explicit oscillation bounds
+
+- [DivisorLocal](Explicit/DivisorLocal.lean) — `divisor_local`, `divisor_log`
+- [DivisorCap](Explicit/DivisorCap.lean) — `divisor_cap`
+- [Oscillation](Explicit/Oscillation.lean) — `tinyPower`, `smooth_trilinear`
+- [OscRoom](Explicit/OscRoom.lean) — `reach`, `tiny_pos`, `reach_pos`, `reach_lt`, `saving`, `absorb`, `osc_constant`
+- [WindowBound](Explicit/WindowBound.lean) — `WindowBound`, `kernel_decay`
+- [WindowAmplitude](Explicit/WindowAmplitude.lean) — `decay_combined`, `mult_differences`
+- [WindowBox](Explicit/WindowBox.lean) — `amp_bound`, `box_control`
+- [EffectiveBox](Explicit/EffectiveBox.lean) — `box_estimate`
+- [EffectiveBundle](Explicit/EffectiveBundle.lean) — `bundle`
+- [OscLevels](Explicit/OscLevels.lean) — `osc_log`, `osc_levels`, `osc_reach_log`
+- [WindowPeriod](Explicit/WindowPeriod.lean) — `frequency`, `short_period`
+- [WindowModes](Explicit/WindowModes.lean) — `count_ap`, `count_mode`, `config_error`
+- [EffBundleTotal](Explicit/EffBundleTotal.lean) — `bundle_total`
+- [EffRegionTotal](Explicit/EffRegionTotal.lean) — `region_total`
+- [EffLcmTotal](Explicit/EffLcmTotal.lean) — `lcm_total`
+- [EffPairTotal](Explicit/EffPairTotal.lean) — `pair_total`
+- [EffTotalError](Explicit/EffTotalError.lean) — `total_error`
+- [OscTail](Explicit/OscTail.lean) — `tail_sum`
+- [OscTotal](Explicit/OscTotal.lean) — `osc_total`
+
+## Smooth upper and lower windows
+
+- [SpectralStep](Explicit/SpectralStep.lean) — `spectral`, `freq_diff`, `spectral_step`
+- [SpectralBase](Explicit/SpectralBase.lean) — `Bounded`, `base`, `spectral_base`
+- [SpectralPower](Explicit/SpectralPower.lean) — `spectral_power`, `window_bound`
+- [MovingAverage](Explicit/MovingAverage.lean) — `band`, `band_diff`, `band_one`, `band_range`, `band_supp`, `band_deriv`
+- [BandWindow](Explicit/BandWindow.lean) — `band_window`
+- [BandArea](Explicit/BandArea.lean) — `band_area`
+- [BandRoom](Explicit/BandRoom.lean) — `margin`, `margin_room`, `margin_cost`
+- [PairWindow](Explicit/PairWindow.lean) — `PairWindow`, `pairWindow`
+- [WindowCompare](Explicit/WindowCompare.lean) — `fullGrid`, `grid_sub`, `PairWindow.total`, `sandwich`
+
+## Exact complete periods
+
+- [LongClass](Explicit/LongClass.lean) — `long_simultaneous`, `long_coprime`, `long_free`, `long_class`
+- [OscMass](Explicit/OscMass.lean) — `twin_size`, `osc_mass`
+- [LongPeriod](Explicit/LongPeriod.lean) — `longPeriod`, `long_period_pos`, `long_period_dvd`, `long_count`
+- [LongCycle](Explicit/LongCycle.lean) — `longCeiling`, `long_cycle`
+- [SheetCycle](Explicit/SheetCycle.lean) — `const_limit`, `cycleSum`, `sheet_cycle`, `forced_cycle`
+- [ForcedCycles](Explicit/ForcedCycles.lean) — `moved_cycle`, `exceptional_cycle`
+
+## Progression sums and the four divisor coefficients
+
+- [OscRelative](Explicit/OscRelative.lean) — `osc_relative`
+- [OscCaps](Explicit/OscCaps.lean) — `osc_shift`, `osc_caps`
+- [OscSize](Explicit/OscSize.lean) — `osc_size`
+- [LongPass](Explicit/LongPass.lean) — `PathIndex`, `pathJoint`, `pathBase`, `longPass`, `path_pos`, `long_pass_iff`, `long_unit`, `other_unit`
+- [LongResidue](Explicit/LongResidue.lean) — `feasibleLong`, `routesLong`, `residueLong`, `residue_long`, `residue_clean`, `residue_class`
+- [PathPeriod](Explicit/PathPeriod.lean) — `longTop`, `path_period`
+- [LongFour](Explicit/LongFour.lean) — `mixed_congr`, `mixed_double`, `mixed_sum`, `mixed_product`
+- [LongDouble](Explicit/LongDouble.lean) — `restrictQ`, `lcm_prime_to`, `long_double`
+- [LongFlag](Explicit/LongFlag.lean) — `pathFlag`, `flag_off`, `flag_on`, `flag_cast`, `flag_ap`, `flag_cycle`, `flag_main`
+- [LongProduct](Explicit/LongProduct.lean) — `path_product`
+- [PathConfig](Explicit/PathConfig.lean) — `FourWeights`, `pathEval`, `LongConfig`, `path_config`
+- [LongExpand](Explicit/LongExpand.lean) — `path_isolated`, `pathWeight`, `FourWeights.matchesAt`
+- [PathAverage](Explicit/PathAverage.lean) — `path_average`
+- [PathExpand](Explicit/PathExpand.lean) — `selectedLong`, `path_expand`
+- [PathError](Explicit/PathError.lean) — `path_error`
+
+## Long weights, mixtures and final assembly
+
+- [LongCoeff](Explicit/LongCoeff.lean) — `ShortSupport`, `longCoeff`, `coeff_norm`, `coeff_restrict`, `coeff_sum`
+- [RampCoeff](Explicit/RampCoeff.lean) — `longShape`, `shape_support`, `long_support`, `strip_twice`, `long_eval`
+- [SheetPath](Explicit/SheetPath.lean) — `Fits`, `fourAt`, `paired_four`, `sheetWeights`, `sheet_match`
+- [SheetSmooth](Explicit/SheetSmooth.lean) — `smoothSum`, `windowRatio`, `ratio_close`, `ratio_bounds`, `smooth_error`
+- [SmoothScale](Explicit/SmoothScale.lean) — `smooth_scale`
+- [SmoothMean](Explicit/SmoothMean.lean) — `radius_fits`, `energy_cap`, `smooth_mean`, `smooth_forced`
+- [MovedCap](Explicit/MovedCap.lean) — `moved_cap`
+- [LongPrime](Explicit/LongPrime.lean) — `longPart`, `regular_long`, `exceptional_long`
+- [LongAll](Explicit/LongAll.lean) — `all_long`
+- [LongSum](Explicit/LongSum.lean) — `long_sum`
+- [MixLines](Explicit/MixLines.lean) — `mixLine`, `mixLines`, `mix_unit`, `mix_units`, `mix_fits`, `MixIndex`, `share`, `massMix`, `mix_nonneg`, `mix_total`, `singleMix`, `energyMix`, `mix_close`
+- [MixPoint](Explicit/MixPoint.lean) — `singleAt`, `long_at_eq`, `long_at_le`, `mix_four`, `mix_long_eq`, `mix_long_le`
+- [MixAverage](Explicit/MixAverage.lean) — `mix_bound`, `mix_approx`, `mix_swap`
+- [MixTiny](Explicit/MixTiny.lean) — `long_tiny`
+- [MixWindow](Explicit/MixWindow.lean) — `mix_window`, `long_mean`
+- [Conclusion](Explicit/Conclusion.lean) — `Design.complete_pair`, `explicit_gap`

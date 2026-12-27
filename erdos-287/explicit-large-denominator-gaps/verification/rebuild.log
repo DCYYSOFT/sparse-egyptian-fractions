@@ -1,0 +1,1800 @@
+Fresh output directory check.fvokx9wh
+Modules 1008
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Built 1 LargeGaps.Affine
+Built 2 Explicit.SamplePoint
+Built 3 Explicit.Potential
+Built 4 Explicit.ZetaFraction
+Built 5 LargeGaps.Base
+Built 6 Explicit.SampleSum
+Built 7 Explicit.Divisors
+Built 8 Explicit.Euler
+Built 9 Explicit.PartialSum
+Built 10 Explicit.Truncate
+Built 11 Explicit.Sampling
+Built 12 Explicit.EulerSum
+Built 13 Explicit.Harmonic
+Built 14 LargeGaps.Average
+Built 15 Explicit.EulerProd
+Built 16 Explicit.Cost
+Built 17 LargeGaps.Collision
+Built 18 Explicit.PrimeLogSum
+Built 19 Explicit.Reciprocal
+Built 20 LargeGaps.Divisors
+Built 21 Explicit.Support
+Built 22 Explicit.SieveMain
+Built 23 LargeGaps.FourError
+Built 24 LargeGaps.FixedAP
+Built 25 Explicit.PowerRoom
+Built 26 Explicit.Mass
+Built 27 LargeGaps.Gram
+Built 28 LargeGaps.HarmonicSum
+Built 29 LargeGaps.Infinite
+Built 30 Explicit.Bonferroni
+Built 31 LargeGaps.Inversion
+Built 32 LargeGaps.Bessel
+Built 33 Explicit.Residue
+Built 34 LargeGaps.Common
+Built 35 LargeGaps.Line
+Built 36 LargeGaps.CharBlocks
+Built 37 Explicit.AllResidues
+Built 38 LargeGaps.Local
+Built 39 LargeGaps.Moments
+Built 40 LargeGaps.Obstruction
+Built 41 Explicit.Events
+Built 42 LargeGaps.LocalDiff
+Built 43 LargeGaps.Groups
+Built 44 LargeGaps.OmegaMoment
+Built 45 LargeGaps.LocalProduct
+Built 46 Explicit.NextPoint
+Built 47 LargeGaps.Occupation
+Built 48 LargeGaps.Parameters
+Built 49 LargeGaps.Correction
+Built 50 Explicit.Modulus
+Built 51 LargeGaps.PartialCharacter
+Built 52 Explicit.SmallProducts
+Built 53 LargeGaps.LocalLimit
+Built 54 LargeGaps.Poisson
+Built 55 LargeGaps.Pole
+Built 56 LargeGaps.EulerTail
+Built 57 Explicit.LocalChange
+Built 58 Explicit.ZetaPole
+Built 59 LargeGaps.Density
+Built 60 Explicit.ChangeProduct
+Built 61 Explicit.PoleRatio
+Built 62 Explicit.CorrectionSplit
+Built 63 LargeGaps.Positive
+Built 64 LargeGaps.Period
+Built 65 Explicit.CorrectionBound
+Built 66 LargeGaps.Powers
+Built 67 LargeGaps.PrimitiveChar
+Built 68 LargeGaps.Progression
+Built 69 LargeGaps.Decay
+Built 70 LargeGaps.Multiplier
+Built 71 LargeGaps.CharSieve
+Built 72 LargeGaps.Primitive
+Built 73 LargeGaps.Frequency
+Built 74 LargeGaps.CharMultiples
+Built 75 LargeGaps.Difference
+Built 76 LargeGaps.Determinants
+Built 77 LargeGaps.Reindex
+Built 78 LargeGaps.Subpower
+Built 79 LargeGaps.Reduction
+Built 80 LargeGaps.Avoidance
+Built 81 LargeGaps.Symmetry
+Built 82 LargeGaps.Atoms
+Built 83 Explicit.Statement
+Built 84 LargeGaps.Cap
+Built 85 LargeGaps.Compress
+Built 86 LargeGaps.Multiplicity
+Built 87 Explicit.Entries
+Built 88 Explicit.Factor
+Built 89 Explicit.Graph
+Built 90 Explicit.Probability
+Built 91 Explicit.Scale
+Built 92 Explicit.Block
+Built 93 Explicit.QuadCert
+Built 94 Explicit.Geometry
+Built 95 Explicit.Endgame
+Built 96 Explicit.Transform
+Built 97 LargeGaps.BlockBudget
+Built 98 Explicit.Window
+Built 99 Explicit.Box
+Built 100 Explicit.Indicator
+Built 101 Explicit.QuadReal
+Built 102 Explicit.Outputs
+Built 103 Explicit.Collision
+Built 104 Explicit.Drift
+Built 105 Explicit.Corr
+Built 106 Explicit.EdgeProduct
+Built 107 Explicit.GapSquare
+Built 108 Explicit.Frequency
+Built 109 Explicit.Network
+Built 110 Explicit.Centered
+Built 111 Explicit.MatrixRange
+Built 112 Explicit.Products
+Built 113 Explicit.NoHit
+Built 114 Explicit.Root
+Built 115 LargeGaps.Extraction
+Built 116 Explicit.Placement
+Built 117 Explicit.EdgeCriterion
+Built 118 LargeGaps.LcmWeight
+Built 119 Explicit.Hit
+Built 120 Explicit.Control
+Built 121 LargeGaps.ReciprocalCount
+Built 122 Explicit.CRT
+Built 123 Explicit.Kernel
+Built 124 Explicit.Table
+Built 125 Explicit.Marked
+Built 126 Explicit.Avoid
+Built 127 LargeGaps.Energy
+Built 128 Explicit.Moments
+Built 129 Explicit.Phases
+Built 130 Explicit.Affine
+Built 131 Explicit.Select
+Built 132 Explicit.Admissible
+Built 133 Explicit.Diagonal
+Built 134 Explicit.Cert
+Built 135 Explicit.AllPoints
+Built 136 LargeGaps.Reduced
+Built 137 LargeGaps.Lift
+Built 138 Explicit.BlockCap
+Built 139 Explicit.Size
+Built 140 LargeGaps.Rough
+Built 141 LargeGaps.Saving
+Built 142 Explicit.Budget
+Built 143 LargeGaps.RoughDivisor
+Built 144 Explicit.Radical
+Built 145 LargeGaps.Scale
+Built 146 Explicit.Thresholds
+Built 147 LargeGaps.Template
+Built 148 Explicit.Screen
+Built 149 LargeGaps.Triple
+Built 150 Explicit.GroupSum
+Built 151 Explicit.CommonClass
+Built 152 Explicit.QuadError
+Built 153 LargeGaps.Placement
+Built 154 LargeGaps.Separation
+Built 155 Explicit.RawSize
+Built 156 Explicit.Linear
+Built 157 LargeGaps.Forms
+Built 158 LargeGaps.Trilinear
+Built 159 LargeGaps.Admissible
+Built 160 Explicit.ParameterSize
+Built 161 Explicit.Local
+Built 162 LargeGaps.Layout
+Built 163 Explicit.Onset
+Built 164 Explicit.Mixed
+Built 165 LargeGaps.Truncate
+Built 166 LargeGaps.Output
+Built 167 Explicit.Design
+Built 168 Explicit.CombineGroup
+Built 169 Explicit.LogRoom
+Built 170 LargeGaps.Index
+Built 171 Explicit.Domain
+Built 172 Explicit.FrequencyScale
+Built 173 Explicit.ScoreMeans
+Built 174 LargeGaps.Interval
+Built 175 Explicit.Image
+Built 176 Explicit.HighRoom
+Built 177 Explicit.LabelEdge
+Built 178 LargeGaps.Geometry
+Built 179 LargeGaps.UnitClass
+Built 180 Explicit.ImageUpper
+Built 181 LargeGaps.ShortPeriod
+Built 182 LargeGaps.Variation
+Built 183 Explicit.Assembly
+Built 184 LargeGaps.Waves
+Built 185 Explicit.MainScale
+Built 186 LargeGaps.Controlled
+Built 187 Explicit.WaveChange
+Built 188 Explicit.OffDiagonal
+Built 189 Explicit.ForbiddenSum
+Built 190 LargeGaps.ExtractZeta
+Built 191 Explicit.LogSeries
+Built 192 Explicit.OffRest
+Built 193 Explicit.ForbiddenWave
+Built 194 Explicit.RealEuler
+Built 195 Explicit.FiniteRatio
+Built 196 LargeGaps.Prune
+Built 197 Explicit.CenterBounds
+Built 198 LargeGaps.Signs
+Built 199 LargeGaps.Smooth
+Built 200 LargeGaps.FullEuler
+Built 201 Explicit.PrimeControl
+Built 202 LargeGaps.CountAP
+Built 203 LargeGaps.Box
+Built 204 LargeGaps.Presieve
+Built 205 LargeGaps.WeightedBV
+Built 206 Explicit.RawMoments
+Built 207 LargeGaps.BoxSum
+Built 208 LargeGaps.Normalize
+Built 209 LargeGaps.VaughanWeight
+Built 210 Explicit.Statistics
+Built 211 LargeGaps.ZetaBound
+Built 212 LargeGaps.ResidueSum
+Built 213 Explicit.Normalization
+Built 214 LargeGaps.PoleControl
+Built 215 LargeGaps.FactorPhase
+Built 216 LargeGaps.BoxEstimate
+Built 217 Explicit.NormalizeScales
+Built 218 Explicit.PairLoss
+Built 219 LargeGaps.Majorant
+Built 220 Explicit.NormalizeError
+Built 221 LargeGaps.Bundle
+Built 222 LargeGaps.DyadicSplit
+Built 223 Explicit.Profile
+Built 224 Explicit.RawTests
+Built 225 LargeGaps.BundleTotal
+Built 226 LargeGaps.SplitFour
+Built 227 Explicit.Fractions
+Built 228 Explicit.RawBounds
+Built 229 LargeGaps.Uniform
+Built 230 Explicit.Energy
+Built 231 LargeGaps.CountLevels
+Built 232 LargeGaps.Segment
+Built 233 LargeGaps.RawBound
+Built 234 Explicit.Length
+Built 235 LargeGaps.Direct
+Built 236 Explicit.AbsoluteEuler
+Built 237 LargeGaps.RegionTotal
+Built 238 Explicit.KernelIntegral
+Built 239 LargeGaps.Mode
+Built 240 LargeGaps.Choices
+Built 241 Explicit.Slice
+Built 242 LargeGaps.CountMode
+Built 243 LargeGaps.ModeRegion
+Built 244 LargeGaps.Allocation
+Built 245 Explicit.SliceBounds
+Built 246 LargeGaps.Packet
+Built 247 LargeGaps.Active
+Built 248 Explicit.Law
+Built 249 LargeGaps.ModeSum
+Built 250 LargeGaps.FiniteEuler
+Built 251 Explicit.LinearLaw
+Built 252 Explicit.SliceMean
+Built 253 LargeGaps.LcmInput
+Built 254 LargeGaps.Paired
+Built 255 LargeGaps.Spectrum
+Built 256 LargeGaps.Expansion
+Built 257 LargeGaps.LcmTotal
+Built 258 LargeGaps.Integrated
+Built 259 LargeGaps.FourSum
+Built 260 LargeGaps.PairInput
+Built 261 Explicit.ProductLaw
+Built 262 LargeGaps.SignalBound
+Built 263 LargeGaps.Transform
+Built 264 LargeGaps.Config
+Built 265 Explicit.Concentration
+Built 266 Explicit.ProductDensity
+Built 267 LargeGaps.FiniteMean
+Built 268 LargeGaps.ConfigError
+Built 269 Explicit.SoftCut
+Built 270 Explicit.ExtrasDensity
+Built 271 LargeGaps.Pad
+Built 272 LargeGaps.PairTotal
+Built 273 Explicit.Preserved
+Built 274 LargeGaps.Stabilize
+Built 275 Explicit.Relabel
+Built 276 LargeGaps.TotalError
+Built 277 Explicit.Average
+Built 278 LargeGaps.MeanLimit
+Built 279 LargeGaps.SupportBound
+Built 280 LargeGaps.Laplace
+Built 281 Explicit.Iterate
+Built 282 LargeGaps.LaplaceBound
+Built 283 Explicit.Step
+Built 284 LargeGaps.EnergyIntegral
+Built 285 Explicit.Plateau
+Built 286 LargeGaps.SquareFormula
+Built 287 Explicit.ScaleFloor
+Built 288 Explicit.Bump
+Built 289 LargeGaps.CoefficientLimit
+Built 290 LargeGaps.Tensor
+Built 291 Explicit.EnergyFloor
+Built 292 LargeGaps.IntegrateLine
+Built 293 LargeGaps.RealLine
+Built 294 Explicit.PositiveFloor
+Built 295 LargeGaps.Combination
+Built 296 LargeGaps.Shelf
+Built 297 Explicit.Relative
+Built 298 LargeGaps.ShelfEnergy
+Built 299 LargeGaps.RealMean
+Built 300 Explicit.Weight
+Built 301 LargeGaps.Ramp
+Built 302 LargeGaps.LogScale
+Built 303 Explicit.Ramp
+Built 304 Explicit.PrimeSize
+Built 305 Explicit.Roots
+Built 306 Explicit.Strip
+Built 307 Explicit.Parameters
+Built 308 LargeGaps.AuxWeight
+Built 309 LargeGaps.Orthogonal
+Built 310 LargeGaps.SmallError
+Built 311 Explicit.Tests
+Built 312 LargeGaps.Extra
+Built 313 LargeGaps.BoxMass
+Built 314 LargeGaps.SquareTuples
+Built 315 Explicit.Pointwise
+Built 316 LargeGaps.BoxCut
+Built 317 LargeGaps.Recover
+Built 318 Explicit.Model
+Built 319 LargeGaps.BoxEnergy
+Built 320 LargeGaps.TupleSquare
+Built 321 Explicit.Concrete
+Built 322 LargeGaps.BoxSection
+Built 323 LargeGaps.Screen
+Built 324 Explicit.Expansion
+Built 325 LargeGaps.SectionMass
+Built 326 LargeGaps.PrimeRoots
+Built 327 Explicit.GridCount
+Built 328 LargeGaps.RestrictBox
+Built 329 LargeGaps.CombineCRT
+Built 330 Explicit.HitClass
+Built 331 LargeGaps.SectionSupport
+Built 332 LargeGaps.HitClass
+Built 333 Explicit.Pulled
+Built 334 Explicit.MassSum
+Built 335 LargeGaps.WeightEnergy
+Built 336 LargeGaps.Rounding
+Built 337 Explicit.TailBound
+Built 338 LargeGaps.BinScale
+Built 339 LargeGaps.Sample
+Built 340 LargeGaps.Shape
+Built 341 LargeGaps.FiberSize
+Built 342 LargeGaps.LineSize
+Built 343 LargeGaps.Growth
+Built 344 LargeGaps.PairSupport
+Built 345 LargeGaps.Collect
+Built 346 Explicit.PairEstimate
+Built 347 LargeGaps.Ordinary
+Built 348 Explicit.RoundingError
+Built 349 LargeGaps.Design
+Built 350 Explicit.Omission
+Built 351 Explicit.ForbiddenProduct
+Built 352 LargeGaps.SieveSplit
+Built 353 LargeGaps.Score
+Built 354 Explicit.PrunedLimit
+Built 355 LargeGaps.InnerWeight
+Built 356 LargeGaps.Pin
+Built 357 Explicit.BasicAdjust
+Built 358 Explicit.MeanIntegral
+Built 359 Explicit.ZeroPool
+Built 360 LargeGaps.PrimeDifference
+Built 361 LargeGaps.SectionSum
+Built 362 LargeGaps.SubLines
+Built 363 Explicit.PrimeSplit
+Built 364 LargeGaps.Slope
+Built 365 LargeGaps.Trim
+Built 366 Explicit.FactorLimit
+Built 367 LargeGaps.TrimSquare
+Built 368 LargeGaps.FullCycle
+Built 369 Explicit.OutsideBound
+Built 370 LargeGaps.CycleMean
+Built 371 Explicit.PrunedIdentity
+Built 372 LargeGaps.Route
+Built 373 Explicit.CoordinateError
+Built 374 LargeGaps.LastRoot
+Built 375 Explicit.CoordinateProduct
+Built 376 LargeGaps.PassageClass
+Built 377 Explicit.LowRatio
+Built 378 LargeGaps.FlagCounts
+Built 379 Explicit.Principal
+Built 380 LargeGaps.FlagAP
+Built 381 Explicit.LowFrequency
+Built 382 LargeGaps.FlagFour
+Built 383 Explicit.FullBound
+Built 384 LargeGaps.Response
+Built 385 Explicit.KernelSize
+Built 386 LargeGaps.OddLine
+Built 387 Explicit.GlobalEstimate
+Built 388 LargeGaps.OddMass
+Built 389 Explicit.Spike
+Built 390 Explicit.MomentRoom
+Built 391 LargeGaps.OddCross
+Built 392 Explicit.KernelError
+Built 393 LargeGaps.PrimeGram
+Built 394 Explicit.Integrability
+Built 395 LargeGaps.PrimeBessel
+Built 396 Explicit.IntegratedError
+Built 397 LargeGaps.PowerTail
+Built 398 Explicit.CrossSpectrum
+Built 399 Explicit.MassCore
+Built 400 LargeGaps.MangoldtBessel
+Built 401 Explicit.CrossError
+Built 402 Explicit.MassTransform
+Built 403 LargeGaps.LogWave
+Built 404 Explicit.OrthantCore
+Built 405 LargeGaps.BilinearWave
+Built 406 Explicit.DivideTransform
+Built 407 LargeGaps.BlockMean
+Built 408 Explicit.MergeTransform
+Built 409 Explicit.TailFubini
+Built 410 LargeGaps.PrefixEnergy
+Built 411 Explicit.DensityTransform
+Built 412 LargeGaps.DyadicEnergy
+Built 413 Explicit.ShiftSpectrum
+Built 414 LargeGaps.AllEnergy
+Built 415 Explicit.Rotate
+Built 416 LargeGaps.BlockControl
+Built 417 Explicit.RotateValue
+Built 418 LargeGaps.Controls
+Built 419 Explicit.RotateCost
+Built 420 LargeGaps.Probe
+Built 421 Explicit.MergeCost
+Built 422 Explicit.ShiftTransform
+Built 423 Explicit.TensorWeight
+Built 424 LargeGaps.CharVariation
+Built 425 Explicit.Amplify
+Built 426 Explicit.TensorSplit
+Built 427 Explicit.ShiftPacket
+Built 428 LargeGaps.ProbeSplit
+Built 429 Explicit.ShiftValue
+Built 430 Explicit.TensorCost
+Built 431 LargeGaps.ProbeMean
+Built 432 Explicit.SmallTensor
+Built 433 Explicit.FourierPower
+Built 434 LargeGaps.ShortProduct
+Built 435 Explicit.FourierCost
+Built 436 LargeGaps.LambdaPair
+Built 437 Explicit.Leibniz
+Built 438 LargeGaps.TypeOne
+Built 439 Explicit.SafeDecay
+Built 440 LargeGaps.TypeWeights
+Built 441 Explicit.CompactLine
+Built 442 LargeGaps.SelbergWeights
+Built 443 LargeGaps.VaughanMean
+Built 444 Explicit.Controlled
+Built 445 LargeGaps.SelbergMean
+Built 446 Explicit.CombinedCost
+Built 447 LargeGaps.LogSize
+Built 448 Explicit.TotalLine
+Built 449 LargeGaps.Cost
+Built 450 LargeGaps.Switch
+Built 451 Explicit.Tilted
+Built 452 LargeGaps.SwitchCost
+Built 453 LargeGaps.LargeCost
+Built 454 LargeGaps.SmallCost
+Built 455 Explicit.TiltRate
+Built 456 LargeGaps.LogTest
+Built 457 Explicit.ConcreteLines
+Built 458 LargeGaps.WindowRange
+Built 459 Explicit.MassTheorem
+Built 460 Explicit.Section
+Built 461 LargeGaps.UniformMean
+Built 462 Explicit.PinRough
+Built 463 LargeGaps.OmegaPower
+Built 464 Explicit.SectionTransform
+Built 465 LargeGaps.PrimeProbe
+Built 466 Explicit.SectionPacket
+Built 467 LargeGaps.PrimeUniform
+Built 468 Explicit.SectionMixed
+Built 469 LargeGaps.Shell
+Built 470 Explicit.SectionCore
+Built 471 LargeGaps.ShellTail
+Built 472 LargeGaps.CharHead
+Built 473 Explicit.SectionEnergy
+Built 474 Explicit.SectionScales
+Built 475 LargeGaps.PrimitiveList
+Built 476 Explicit.SectionFloor
+Built 477 LargeGaps.OrthogonalAP
+Built 478 Explicit.SliceRoom
+Built 479 Explicit.ActualSpectrum
+Built 480 Explicit.EraseBudget
+Built 481 Explicit.PrimeMean
+Built 482 Explicit.OffClass
+Built 483 Explicit.OffUnit
+Built 484 Explicit.AffineSum
+Built 485 Explicit.OffExpansion
+Built 486 Explicit.BaseTotient
+Built 487 Explicit.PrimeScale
+Built 488 Explicit.LogPrime
+Built 489 Explicit.PrimeTransfer
+Built 490 Explicit.OffFiber
+Built 491 Explicit.PrimeProgression
+Built 492 Explicit.DivisorCharge
+Built 493 Explicit.MultipleCost
+Built 494 Explicit.ConductorCost
+Built 495 Explicit.KernelSquare
+Built 496 Explicit.PrimitiveShape
+Built 497 Explicit.ConductorBound
+Built 498 Explicit.ZeroRoom
+Built 499 Explicit.OneException
+Built 500 Explicit.Triangle
+Built 501 Explicit.TriangleSum
+Built 502 Explicit.SquareMass
+Built 503 Explicit.RampLower
+Built 504 Explicit.RampError
+Built 505 Explicit.TailAbel
+Built 506 Explicit.PartialLimit
+Built 507 Explicit.RealLower
+Built 508 Explicit.MellinBound
+Built 509 Explicit.MellinDiff
+Built 510 Explicit.CharacterDisc
+Built 511 Explicit.P1
+Built 512 Explicit.LogBranch
+Built 513 Explicit.LogEstimate
+Built 514 Explicit.Blaschke
+Built 515 Explicit.BlaschkeCost
+Built 516 Explicit.LocalDisc
+Built 517 Explicit.LocalUpper
+Built 518 Explicit.RetainPair
+Built 519 Explicit.CenterValue
+Built 520 Explicit.RegularZeta
+Built 521 Explicit.BoxDisc
+Built 522 Explicit.ZetaDisc
+Built 523 Explicit.MangoldtSignal
+Built 524 Explicit.Triple
+Built 525 Explicit.CrossPositive
+Built 526 Explicit.ZeroBox
+Built 527 Explicit.BoxZeta
+Built 528 Explicit.BoxCharacter
+Built 529 Explicit.Exceptional
+Built 530 Explicit.UniformPrime
+Built 531 Explicit.PeelNorm
+Built 532 Explicit.LocalNorm
+Built 533 Explicit.Corridor
+Built 534 Explicit.UniformCorridor
+Built 535 Explicit.PerronWeight
+Built 536 Explicit.PerronKernel
+Built 537 Explicit.PerronDecay
+Built 538 Explicit.PerronInversion
+Built 539 Explicit.PerronSeries
+Built 540 Explicit.PerronFormula
+Built 541 Explicit.RectTail
+Built 542 Explicit.Rectangle
+Built 543 Explicit.MoveLine
+Built 544 Explicit.PerronRange
+Built 545 Explicit.MoveCost
+Built 546 Explicit.TaperCut
+Built 547 Explicit.TaperCost
+Built 548 Explicit.SharpCost
+Built 549 Explicit.RightSeries
+Built 550 Explicit.ApplyPerron
+Built 551 Explicit.PsiCharacter
+Built 552 Explicit.PsiCentered
+Built 553 Explicit.PsiZeta
+Built 554 Explicit.PsiPrincipal
+Built 555 Explicit.ThetaDifference
+Built 556 Explicit.PsiUniform
+Built 557 Explicit.P2
+Built 558 Explicit.HeadWeight
+Built 559 Explicit.ConductorRoom
+Built 560 Explicit.HeadSmall
+Built 561 Explicit.PrimeSpan
+Built 562 Explicit.PrimeHead
+Built 563 Explicit.SieveWave
+Built 564 Explicit.SieveParseval
+Built 565 Explicit.CharacterWave
+Built 566 Explicit.AdditiveSieve
+Built 567 Explicit.Farey
+Built 568 Explicit.LevelBessel
+Built 569 Explicit.SieveFiber
+Built 570 Explicit.LargeSieve
+Built 571 Explicit.BlockSquare
+Built 572 Explicit.CutBlock
+Built 573 Explicit.CutCost
+Built 574 Explicit.SharpBlock
+Built 575 Explicit.ShellCost
+Built 576 Explicit.FourthMoment
+Built 577 Explicit.WeightInsert
+Built 578 Explicit.LogAbsorb
+Built 579 Explicit.E1Merge
+Built 580 Explicit.IntervalBlock
+Built 581 Explicit.SecondCost
+Built 582 Explicit.PrimeMerge
+Built 583 Explicit.SharpConvolution
+Built 584 Explicit.ShortRow
+Built 585 Explicit.ShortProbe
+Built 586 Explicit.SharpVaughan
+Built 587 Explicit.LevelRoom
+Built 588 Explicit.SwitchRoom
+Built 589 Explicit.PowerRemoval
+Built 590 Explicit.SpanExponent
+Built 591 Explicit.PowerTotal
+Built 592 Explicit.LongReduction
+Built 593 Explicit.LongRange
+Built 594 Explicit.FourCosts
+Built 595 Explicit.LongSize
+Built 596 Explicit.LongShell
+Built 597 Explicit.Supported
+Built 598 Explicit.LongSplit
+Built 599 Explicit.BandShell
+Built 600 Explicit.BandSum
+Built 601 Explicit.LongTotal
+Built 602 Explicit.E1Prime
+Built 603 Explicit.AllChars
+Built 604 Explicit.FullMoment
+Built 605 Explicit.PrimeOrth
+Built 606 Explicit.PrimeAP
+Built 607 Explicit.PrimeLevel
+Built 608 Explicit.PrimeCost
+Built 609 Explicit.RelativeCost
+Built 610 Explicit.LowTest
+Built 611 Explicit.Ordered
+Built 612 Explicit.ProductRoom
+Built 613 Explicit.ProductSupport
+Built 614 Explicit.SharpRounding
+Built 615 Explicit.Decreasing
+Built 616 Explicit.ShortPrime
+Built 617 Explicit.WindowCount
+Built 618 Explicit.ProductRow
+Built 619 Explicit.ProductHead
+Built 620 Explicit.E1Product
+Built 621 Explicit.Induced
+Built 622 Explicit.PacketError
+Built 623 Explicit.ProductRough
+Built 624 Explicit.DefectFiber
+Built 625 Explicit.DefectSum
+Built 626 Explicit.InducedCost
+Built 627 Explicit.PacketSum
+Built 628 Explicit.ProductAP
+Built 629 Explicit.TripleCost
+Built 630 Explicit.InducedMoment
+Built 631 Explicit.ProductCost
+Built 632 Explicit.AbelIntegral
+Built 633 Explicit.ThetaTotal
+Built 634 Explicit.LogKernel
+Built 635 Explicit.ReciprocalError
+Built 636 Explicit.ReciprocalPrime
+Built 637 Explicit.PrimeIntegral
+Built 638 Explicit.ScaleIntegral
+Built 639 Explicit.Slab
+Built 640 Explicit.SlabCut
+Built 641 Explicit.SlabError
+Built 642 Explicit.SegmentBound
+Built 643 Explicit.SegmentSwap
+Built 644 Explicit.SlabProduct
+Built 645 Explicit.ScaledSum
+Built 646 Explicit.SlabCount
+Built 647 Explicit.Pulse
+Built 648 Explicit.PulseError
+Built 649 Explicit.Fringe
+Built 650 Explicit.SectionError
+Built 651 Explicit.RectBudget
+Built 652 Explicit.E4
+Built 653 Explicit.DesignE4
+Built 654 Explicit.OmegaRoom
+Built 655 Explicit.PointCost
+Built 656 Explicit.PointSieve
+Built 657 Explicit.SquareCover
+Built 658 Explicit.RepeatCount
+Built 659 Explicit.RepeatCost
+Built 660 Explicit.RepeatSum
+Built 661 Explicit.RampBound
+Built 662 Explicit.MixKernel
+Built 663 Explicit.RampSize
+Built 664 Explicit.RampFormula
+Built 665 Explicit.TestSize
+Built 666 Explicit.RampDerivative
+Built 667 Explicit.RepeatTest
+Built 668 Explicit.SlopeBounds
+Built 669 Explicit.Mesh
+Built 670 Explicit.MixCost
+Built 671 Explicit.SlopeFlat
+Built 672 Explicit.MeshCell
+Built 673 Explicit.KernelCost
+Built 674 Explicit.MeshCost
+Built 675 Explicit.SlopeCost
+Built 676 Explicit.Alternating
+Built 677 Explicit.SlopeLine
+Built 678 Explicit.RampLine
+Built 679 Explicit.AltBound
+Built 680 Explicit.RampTail
+Built 681 Explicit.MeshTest
+Built 682 Explicit.MeshError
+Built 683 Explicit.RampTensor
+Built 684 Explicit.CellSum
+Built 685 Explicit.RampCost
+Built 686 Explicit.LayerCount
+Built 687 Explicit.RampPacket
+Built 688 Explicit.BoxOrder
+Built 689 Explicit.Attached
+Built 690 Explicit.AttachedEnergy
+Built 691 Explicit.BoxTest
+Built 692 Explicit.LayerSupport
+Built 693 Explicit.GradientSize
+Built 694 Explicit.AttachedEstimate
+Built 695 Explicit.BoxBound
+Built 696 Explicit.EnergyLower
+Built 697 Explicit.AttachedLimit
+Built 698 Explicit.BoxExact
+Built 699 Explicit.EnergyClose
+Built 700 Explicit.Observable
+Built 701 Explicit.SheetBound
+Built 702 Explicit.GradientShift
+Built 703 Explicit.ObservableGrid
+Built 704 Explicit.GuardLines
+Built 705 Explicit.CoeffTotal
+Built 706 Explicit.RampShiftEnergy
+Built 707 Explicit.GridNear
+Built 708 Explicit.TwoTotal
+Built 709 Explicit.ShiftGradient
+Built 710 Explicit.TwinExpand
+Built 711 Explicit.MeshScale
+Built 712 Explicit.TwinRound
+Built 713 Explicit.GridRaw
+Built 714 Explicit.GridRelative
+Built 715 Explicit.SheetRound
+Built 716 Explicit.BoxLevel
+Built 717 Explicit.SheetMean
+Built 718 Explicit.BoxMean
+Built 719 Explicit.BoxLimit
+Built 720 Explicit.BoxCommon
+Built 721 Explicit.BoxSection
+Built 722 Explicit.BoxTransfer
+Built 723 Explicit.AllBoxes
+Built 724 Explicit.LayerVolume
+Built 725 Explicit.CompositeMean
+Built 726 Explicit.DiscreteMean
+Built 727 Explicit.PlainMean
+Built 728 Explicit.MeshBridge
+Built 729 Explicit.MeshReduction
+Built 730 Explicit.Stair
+Built 731 Explicit.TwoOrder
+Built 732 Explicit.StairLimit
+Built 733 Explicit.GridMarks
+Built 734 Explicit.LatticeSlice
+Built 735 Explicit.RoughSieve
+Built 736 Explicit.Uncut
+Built 737 Explicit.SliceLimit
+Built 738 Explicit.Restore
+Built 739 Explicit.Composition
+Built 740 Explicit.CompositionLimit
+Built 741 Explicit.ShortChoice
+Built 742 Explicit.OrderedMass
+Built 743 Explicit.ShortPoint
+Built 744 Explicit.PairRepeatCost
+Built 745 Explicit.CellProduct
+Built 746 Explicit.PairRepeats
+Built 747 Explicit.SnapOrder
+Built 748 Explicit.PairClean
+Built 749 Explicit.Cycle
+Built 750 Explicit.CycleExp
+Built 751 Explicit.Guard
+Built 752 Explicit.PairSnap
+Built 753 Explicit.OrderNorm
+Built 754 Explicit.PairGrid
+Built 755 Explicit.GuardBound
+Built 756 Explicit.TinyPrimeSet
+Built 757 Explicit.SheetSplit
+Built 758 Explicit.BaseLong
+Built 759 Explicit.RoughNorm
+Built 760 Explicit.GuardMean
+Built 761 Explicit.TinyEnergy
+Built 762 Explicit.LongLoss
+Built 763 Explicit.MovedEnergy
+Built 764 Explicit.Unsnapped
+Built 765 Explicit.PairLayer
+Built 766 Explicit.LocalRemoval
+Built 767 Explicit.FreeMass
+Built 768 Explicit.PairTotal
+Built 769 Explicit.CycleSeries
+Built 770 Explicit.GeoCycle
+Built 771 Explicit.ErasedLimit
+Built 772 Explicit.PairCycle
+Built 773 Explicit.ShiftLinear
+Built 774 Explicit.EraseIntegrable
+Built 775 Explicit.Sampled
+Built 776 Explicit.EraseScalar
+Built 777 Explicit.Partition
+Built 778 Explicit.ErasePoint
+Built 779 Explicit.PairIdentity
+Built 780 Explicit.EraseError
+Built 781 Explicit.RampDrop
+Built 782 Explicit.MovedEstimate
+Built 783 Explicit.SlopeSum
+Built 784 Explicit.TinyReciprocal
+Built 785 Explicit.EnergyGap
+Built 786 Explicit.StripDifference
+Built 787 Explicit.PairMain
+Built 788 Explicit.TensorSheet
+Built 789 Explicit.SlopeMono
+Built 790 Explicit.ForcedSheet
+Built 791 Explicit.ForcedIsolation
+Built 792 Explicit.ShiftEnergy
+Built 793 Explicit.SymmetricStat
+Built 794 Explicit.EraseClass
+Built 795 Explicit.EraseCount
+Built 796 Explicit.TallySum
+Built 797 Explicit.Insertion
+Built 798 Explicit.ForcedExpand
+Built 799 Explicit.ExpectBound
+Built 800 Explicit.ForcedRound
+Built 801 Explicit.Tiny
+Built 802 Explicit.MovedBound
+Built 803 Explicit.ForcedLimit
+Built 804 Explicit.MarkCount
+Built 805 Explicit.FirstLoss
+Built 806 Explicit.TinyRound
+Built 807 Explicit.BandLimit
+Built 808 Explicit.ForcedScale
+Built 809 Explicit.ExceptionalLimit
+Built 810 Explicit.BandInsert
+Built 811 Explicit.ExceptionalGuard
+Built 812 Explicit.RawMain
+Built 813 Explicit.RegularGuard
+Built 814 Explicit.FreeEnds
+Built 815 Explicit.AllGuard
+Built 816 Explicit.FreeFirst
+Built 817 Explicit.FourGen
+Built 818 Explicit.GuardSum
+Built 819 Explicit.TinyCount
+Built 820 Explicit.Graded
+Built 821 Explicit.GuardTiny
+Built 822 Explicit.RayInverse
+Built 823 Explicit.ControlLines
+Built 824 Explicit.RaySum
+Built 825 Explicit.ControlEnergy
+Built 826 Explicit.BinaryForm
+Built 827 Explicit.ControlMap
+Built 828 Explicit.Interpolate
+Built 829 Explicit.MarkSet
+Built 830 Explicit.FivePoles
+Built 831 Explicit.MarkMass
+Built 832 Explicit.PoleCore
+Built 833 Explicit.MarkScale
+Built 834 Explicit.PoleEnds
+Built 835 Explicit.MarkKernel
+Built 836 Explicit.PoleJoin
+Built 837 Explicit.MarkError
+Built 838 Explicit.Fraction
+Built 839 Explicit.MarkEstimate
+Built 840 Explicit.RayUnits
+Built 841 Explicit.MarkLimit
+Built 842 Explicit.Axes
+Built 843 Explicit.ControlPool
+Built 844 Explicit.RaySupport
+Built 845 Explicit.ControlEstimate
+Built 846 Explicit.MarkTotient
+Built 847 Explicit.RayCone
+Built 848 Explicit.ControlCommon
+Built 849 Explicit.RayEval
+Built 850 Explicit.ControlLog
+Built 851 Explicit.ControlTheta
+Built 852 Explicit.RaySquare
+Built 853 Explicit.ControlLevel
+Built 854 Explicit.BaseValue
+Built 855 Explicit.ControlJoint
+Built 856 Explicit.BoxRay
+Built 857 Explicit.ControlCopies
+Built 858 Explicit.ControlFiber
+Built 859 Explicit.RayWeights
+Built 860 Explicit.ControlCost
+Built 861 Explicit.BoxCount
+Built 862 Explicit.ControlClass
+Built 863 Explicit.AntiStep
+Built 864 Explicit.ControlUnit
+Built 865 Explicit.LongClass
+Built 866 Explicit.Primitive
+Built 867 Explicit.ControlAlong
+Built 868 Explicit.StairCount
+Built 869 Explicit.ControlRestrict
+Built 870 Explicit.ControlStrip
+Built 871 Explicit.ClosedCount
+Built 872 Explicit.FourTest
+Built 873 Explicit.ControlExpand
+Built 874 Explicit.AgainstExpand
+Built 875 Explicit.Translate
+Built 876 Explicit.ControlAP
+Built 877 Explicit.Family
+Built 878 Explicit.ControlFinite
+Built 879 Explicit.FamilyLists
+Built 880 Explicit.HingeEval
+Built 881 Explicit.ControlTransfer
+Built 882 Explicit.ControlPrime
+Built 883 Explicit.HingeSeed
+Built 884 Explicit.ControlBox
+Built 885 Explicit.HingeParts
+Built 886 Explicit.ControlRect
+Built 887 Explicit.HingeIdentity
+Built 888 Explicit.KnotCubic
+Built 889 Explicit.KnotError
+Built 890 Explicit.SortedKnot
+Built 891 Explicit.SortFour
+Built 892 Explicit.KnotOrder
+Built 893 Explicit.ClosePair
+Built 894 Explicit.ShapeLip
+Built 895 Explicit.DensityScale
+Built 896 Explicit.Curvature
+Built 897 Explicit.BendSum
+Built 898 Explicit.BendRange
+Built 899 Explicit.Packet
+Built 900 Explicit.NearMoment
+Built 901 Explicit.Twins
+Built 902 Explicit.Blend
+Built 903 Explicit.FourBlend
+Built 904 Explicit.SmoothMain
+Built 905 Explicit.KnotMove
+Built 906 Explicit.TwinMove
+Built 907 Explicit.Swing
+Built 908 Explicit.SwingBound
+Built 909 Explicit.FourDiff
+Built 910 Explicit.FourLoss
+Built 911 Explicit.SoftMatrix
+Built 912 Explicit.JointLoss
+Built 913 Explicit.Agrees
+Built 914 Explicit.AgreeLayer
+Built 915 Explicit.JointBridge
+Built 916 Explicit.JointUnmarked
+Built 917 Explicit.SelectBand
+Built 918 Explicit.MarkSupport
+Built 919 Explicit.DoubleSelect
+Built 920 Explicit.BandAverage
+Built 921 Explicit.DoubleMain
+Built 922 Explicit.SingleSelect
+Built 923 Explicit.MixedSum
+Built 924 Explicit.IntegerKernel
+Built 925 Explicit.LogCode
+Built 926 Explicit.IntChecks
+Built 927 Explicit.RatioCert
+Built 928 Explicit.MatrixReduce
+Built 929 Explicit.AffineCert
+Built 930 Explicit.CubeCert
+Built 931 Explicit.BranchCert
+Built 932 Explicit.MixedCert
+Built 933 Explicit.DiscretePrimitive
+Built 934 Explicit.PrimitiveBand
+Built 935 Explicit.PieceProof
+Built 936 Explicit.ChainCert
+Built 937 Explicit.ChainSound
+Built 938 Explicit.PartitionChecks
+Built 939 Explicit.CrossReduction
+Built 940 Explicit.ShortMean
+Built 941 Explicit.PairBridge
+Built 942 Explicit.ShortTransfer
+Built 943 Explicit.AnalyticPair
+Built 944 Explicit.LongPair
+Built 945 Explicit.DivisorLocal
+Built 946 Explicit.DivisorCap
+Built 947 Explicit.Oscillation
+Built 948 Explicit.OscRoom
+Built 949 Explicit.WindowBound
+Built 950 Explicit.WindowPeriod
+Built 951 Explicit.WindowAmplitude
+Built 952 Explicit.SpectralStep
+Built 953 Explicit.WindowBox
+Built 954 Explicit.WindowModes
+Built 955 Explicit.SpectralBase
+Built 956 Explicit.SpectralPower
+Built 957 Explicit.MovingAverage
+Built 958 Explicit.EffectiveBox
+Built 959 Explicit.BandWindow
+Built 960 Explicit.BandRoom
+Built 961 Explicit.EffectiveBundle
+Built 962 Explicit.BandArea
+Built 963 Explicit.OscLevels
+Built 964 Explicit.PairWindow
+Built 965 Explicit.EffBundleTotal
+Built 966 Explicit.WindowCompare
+Built 967 Explicit.EffRegionTotal
+Built 968 Explicit.EffLcmTotal
+Built 969 Explicit.EffPairTotal
+Built 970 Explicit.EffTotalError
+Built 971 Explicit.OscTail
+Built 972 Explicit.OscTotal
+Built 973 Explicit.OscMass
+Built 974 Explicit.LongPeriod
+Built 975 Explicit.LongCycle
+Built 976 Explicit.SheetCycle
+Built 977 Explicit.ForcedCycles
+Built 978 Explicit.OscRelative
+Built 979 Explicit.OscCaps
+Built 980 Explicit.OscSize
+Built 981 Explicit.LongPass
+Built 982 Explicit.LongResidue
+Built 983 Explicit.LongFour
+Built 984 Explicit.PathPeriod
+Built 985 Explicit.LongFlag
+Built 986 Explicit.LongDouble
+Built 987 Explicit.LongProduct
+Built 988 Explicit.PathConfig
+Built 989 Explicit.LongExpand
+Built 990 Explicit.PathAverage
+Built 991 Explicit.PathExpand
+Built 992 Explicit.PathError
+Built 993 Explicit.LongCoeff
+Built 994 Explicit.RampCoeff
+Built 995 Explicit.SheetPath
+Built 996 Explicit.SheetSmooth
+Built 997 Explicit.SmoothScale
+Built 998 Explicit.MovedCap
+Built 999 Explicit.SmoothMean
+Built 1000 Explicit.LongPrime
+Built 1001 Explicit.LongAll
+Built 1002 Explicit.LongSum
+Built 1003 Explicit.MixLines
+Built 1004 Explicit.MixPoint
+Built 1005 Explicit.MixAverage
+Built 1006 Explicit.MixTiny
+Built 1007 Explicit.MixWindow
+Built 1008 Explicit.Conclusion
+Independent import Verify.lean
+theorem Explicit.explicit_gap : Explicit.Goal :=
+Explicit.long_pair_reduction fun {M p} m x D x_1 x_2 h => Explicit.Design.complete_pair D Explicit.dim_log m h
+theorem Verification.exact_statement : have max_gap := fun k s => Finset.univ.sup fun i => s ⟨↑i + 1, ⋯⟩ - s ⟨↑i, ⋯⟩;
+∀ (k : ℕ) (hk : 2 ≤ k) (s : Fin k → ℕ),
+  StrictMono s → 1 < s ⟨0, ⋯⟩ → ∑ i, 1 / ↑(s i) = 1 → bound ≤ s ⟨k - 1, ⋯⟩ → 3 ≤ max_gap k s :=
+have he := id (id (id (Eq.refl (26 * 2 ^ 2800000))));
+have be :=
+  id
+    (id
+      (id
+        (id
+          (Eq.mpr
+            (id
+              (congrArg
+                (fun _a =>
+                  ⌈Real.exp (↑_a ^ (10000 * _a ^ 2))⌉₊ =
+                    ⌈Real.exp (↑Explicit.dimension ^ (10000 * Explicit.dimension ^ 2))⌉₊)
+                he))
+            (Eq.refl ⌈Real.exp (↑Explicit.dimension ^ (10000 * Explicit.dimension ^ 2))⌉₊)))));
+Eq.mpr
+  (id
+    (congrArg
+      (fun _a =>
+        let max_gap := fun k s =>
+          Finset.univ.sup fun i =>
+            s ⟨↑i + 1, Decidable.byContradiction fun a => exact_statement._proof_1 k i a⟩ -
+              s ⟨↑i, Decidable.byContradiction fun a => exact_statement._proof_2 k i a⟩;
+        ∀ (k : ℕ) (hk : 2 ≤ k) (s : Fin k → ℕ),
+          StrictMono s →
+            1 < s ⟨0, Decidable.byContradiction fun a => exact_statement._proof_3 k hk a⟩ →
+              ∑ i, 1 / ↑(s i) = 1 →
+                _a ≤ s ⟨k - 1, Decidable.byContradiction fun a => exact_statement._proof_4 k hk a⟩ → 3 ≤ max_gap k s)
+      be))
+  Explicit.explicit_gap
+'Explicit.explicit_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Verification.exact_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Independent import audit.lean
+'Explicit.multiplier_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.log_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.factorial_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.scale_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.color_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.graph_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.block_of_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.full_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.marker_zero_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Envelope.marker_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Envelope.no_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Envelope.edge_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Probability.control_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.marked_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.root_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.block_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.fees_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Probability.moments_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.controlled_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.row_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.bound_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.diagonal_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.local_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.label_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Geometry.reciprocal_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Geometry.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Geometry.multiplier_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Geometry.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Geometry.Placement.unordered_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Geometry.Placement.offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Geometry.Placement.edge_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Geometry.Placement.edge_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Geometry.Placement.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Geometry.Placement.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Geometry.Placement.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Sieve.small_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Sieve.support_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Sieve.error_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Sieve.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Sieve.joint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Sieve.survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Sieve.choose_placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Geometry.Q_omit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Geometry.Placement.unique_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Geometry.Placement.safe_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.exists_design' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.image_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.image_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.image_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.hit_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.dim_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Statistics.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.reduce_statistics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.off_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Shape.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Matched.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Same.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.prime_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Tests.toStatistics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Scales.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.RawTests.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Profile.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Energy.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.cutoff_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Slice.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Slice.total_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Slice.total_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Slice.sum_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Slice.retained_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Slice.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Smoothing.step_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Smoothing.step_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Smoothing.bump_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Local.constant_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Local.euler_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.Z_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.relative_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.tail_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.prime_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.intervals' depends on axioms: [propext, Quot.sound]
+'Explicit.Mark.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.main_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.reduce_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.strip_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.admissible_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.sieve_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.grid_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mass_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.recip_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.log_losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mass_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.raw_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.integrated_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mean_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mass_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.frac_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.zeta_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.zeta_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.zeta_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.pair_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.product_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Local.shift_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Local.correction_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Local.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Local.wave_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Local.log_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Local.finite_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.zero_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Local.prime_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.outside_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.forbidden_tax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.adjustment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.split_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.basic_adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.pruned_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.coord_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.coord_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.low_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.pruned_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.frequency_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.low_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.real_euler_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.zeta_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.full_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.high_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.kernel_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.square_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.cap_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mass_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Slice.joint_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Slice.retained_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.orthant_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.divided_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.tail_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.from_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.rotate_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.rot_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.tensor_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.superpose_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.superpose_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.inverse_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.line_cost_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.product_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Smoothing.safe_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Smoothing.safe_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.derivative_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.cost_of_controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.combined_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Smoothing.total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Smoothing.tilted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.single_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mass_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.reduce_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.remove_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.remove_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.sliced_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.sliced_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.sliced_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.J_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.K_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.prime_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.prime_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.off_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.off_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.affine_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.off_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.off_along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.boost_adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.omit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.prime_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.log_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.low_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.fiber_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.finite_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.low_of_progressions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.conductor_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.primitive_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.choose_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.ramp_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.ramp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.one_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.L_one_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.l_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.p1_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.p1_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.log_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.peel_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.peel_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.LocalDisc.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.LocalDisc.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.LocalDisc.retain_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.center_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.regular_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.char_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.zeta_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.signal_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.cross_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.Box.zeta_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.Box.real_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.Box.unique_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.Box.exclusion_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.uniform_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.Corridor.rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.char_corridor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Perron.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Perron.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Perron.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Perron.Scope.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Perron.Scope.apply_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Perron.psi_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Perron.psi_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Perron.psi_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Perron.psi_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Perron.prime_diff_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Perron.theta_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Perron.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.head_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.Z_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.log_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.head_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.design_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.prime_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.SieveBound.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.SieveBound.Separated.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.SieveBound.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.SieveBound.additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.SieveBound.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.SieveBound.gauss_trig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.SieveBound.level_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.SieveBound.large_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.SieveBound.cut_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.SieveBound.sharp_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.SieveBound.shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.weighted_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.prime_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.prime_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.SieveBound.sharp_vaughan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.level_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.short_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.powers_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.long_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.LongRange.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.mu_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.lambda_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.supported_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.long_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.band_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.band_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.long_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.e1_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.full_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.principal_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.full_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.prime_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.prime_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.scaled_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.ap_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.actual_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.relative_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.low_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.low_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.coeff_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.factor_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.factorial_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.product_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.prime_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.strip_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.window_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.product_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.product_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.e1_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.packet_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.reduced_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.packet_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.reduce_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.product_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.Context.crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.Context.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.product_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.packet_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.product_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.induction_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.product_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.abel_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.total_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.theta_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.integral_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.reciprocal_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.reciprocal_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.scale_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.prime_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.scale_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.slab_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.cont_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.disc_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.slab_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.Segment.disc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.Segment.cont_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.swap_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.slab_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.band_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.slab_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.rectangle_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.pulse_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.pulse_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.pulse_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.rho_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.fringe_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.section_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.rect_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.e4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.design_e4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.omega_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.loglog_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.point_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.sieve_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.removed_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.square_cover_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.repeat_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.repeat_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.repeat_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.repeat_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.ramp_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.ramp_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.sieve_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.actual_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.clean_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.clean_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.clean_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.mesh_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.Mesh.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.Mesh.mesh_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.alt_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.alt_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.test_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.test_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.pair_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.Mesh.box_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.layer_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.Mesh.order_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.box_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.box_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.box_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.Observable.mesh_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.Observable.total_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.Observable.approx_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.label_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Scales.mesh_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.Observable.raw_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.Observable.grid_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.joint_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.box_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.finite_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.box_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.relative_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.common_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.Mesh.box_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.box_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Products.mesh_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.Observable.layer_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.Observable.composite_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.Observable.approx_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.Observable.discrete_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.Observable.discrete_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.plain_of_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.first_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.second_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.mesh_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.stair_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.slice_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.slice_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.slice_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.part_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.mesh_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.ordered_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.part_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.held_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.cycle_recur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.series_recur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.series_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.rough_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.free_layer_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.free_close_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.mesh_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.from_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.gen_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.gen_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.pair_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Sampled.ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.delta_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.pair_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.drop_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.slope_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.energy_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.pair_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.slope_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.pair_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.delta_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.tally_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.insertion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.pair_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.expect_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.mark_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.first_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.band_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.band_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.raw_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.free_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.free_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.mesh_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.quad_geom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.quad_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.ray_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.diff_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.diff_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.along_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.Form.five' does not depend on any axioms
+'Explicit.Lattice.Rays.pole_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.pole_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.edge_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.along_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.off_tip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.off_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.off_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.sorted_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.base_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.axial.eval_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.value_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.exact_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.positive_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.spike_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.bonus_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.closed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.Multi.ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.multi_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.probe_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.view_grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.quad_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.total_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.stable.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.parts_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.parts_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.hinge_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.hinge_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.cubic_knot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.bonus_knot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.phase_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.sorted_knot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.network_order' depends on axioms: [propext]
+'Explicit.Lattice.Rays.knot_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.density_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.density_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.phase_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.scaled_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.bend_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.weighted_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.bend_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.near_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.four_twins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.blend_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.four_blend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.smooth_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.twin_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.swing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.quad_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.four_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.insert_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.penalty_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.row_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.joint_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.agrees_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.layer_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.joint_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.mesh_second_of_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.single_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.mean_unmarked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.different_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.skip_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.mark_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.double_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.double_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.single_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.piece_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.mixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.validLog.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.num_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.log_checks' depends on axioms: [propext, Quot.sound]
+'Explicit.Lattice.Rays.joint_checks' depends on axioms: [propext, Quot.sound]
+'Explicit.Lattice.Rays.table_symm' depends on axioms: [propext]
+'Explicit.Lattice.Rays.plain_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.double_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.second_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.Cert.Line.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.Cert.fits_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.Cert.net_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.Cert.step_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.Cert.primitive_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.Cert.segment_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.Cert.integral_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.Cert.chain_claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.Cert.passes_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.Rays.Cert.checked' depends on axioms: [propext, Quot.sound]
+'Explicit.Lattice.Rays.Cert.mixed_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Lattice.mesh_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.cross_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.pair_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.grid_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Weights.pair_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.rough_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.rough_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.uncut_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.ShortChoice.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.pair_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.test_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.pair_repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.pair_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.pair_snap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.pair_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.pair_layer_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.pair_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.short_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.guard_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.discard_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.base_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.long_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.analytic_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.analytic_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.kernel_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.ramp_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.ramp_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.kernel_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.slope_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.scaled_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.RampData.line_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.RampData.line_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.ramp_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.ramp_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.packet_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.merge_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.merge_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.combined_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.attached_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.attached_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.attached_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.cross_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.cross_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.pair_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.attached_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.attached_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.RampData.gradient_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.RampData.energy_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.sheet_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.coeff_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.two_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Distribution.sharp_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.pulled_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.twin_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.twin_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.sheet_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.sheet_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.guard_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.guard_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.guard_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.tiny_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.tiny_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.RampData.shift_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.guard_tiny_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.shift_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.shift_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.moved_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.moved_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.moved_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.raw_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.remove_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.erased_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.erased_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.shift_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.principal_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.erase_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.erase_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.erase_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.erase_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.erase_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.moved_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.tiny_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.strip_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.tensor_sheet_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.moved_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.forced_sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.forced_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.forced_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.erase_simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.erase_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.forced_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.forced_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.moved_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.moved_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.forced_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.moved_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.tiny_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.guard_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.forced_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.exceptional_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.exceptional_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.exceptional_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.regular_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.all_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.guard_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.count_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.forced_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.guard_tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.ShortChoice.control_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.ShortChoice.energy_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.ShortChoice.mark_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.ShortChoice.factor_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.ShortChoice.mark_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.ShortChoice.mark_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mark_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mark_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mark_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mark_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.normal_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mark_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mark_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.theta_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.copies_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.against_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_ap_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_prime_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_box_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_box_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.control_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mixed_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.from_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.long_pair_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.divisor_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Oscillation.smooth_trilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Oscillation.osc_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Oscillation.tail_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Oscillation.osc_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Effective.config_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Effective.bundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LargeGaps.Effective.total_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Smoothing.spectral_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Smoothing.spectral_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Smoothing.spectral_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Smoothing.window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Smoothing.band_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Smoothing.band_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.margin_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.pairWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.twin_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.osc_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.long_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.long_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.long_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.sheet_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.moved_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.exceptional_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.osc_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.osc_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Oscillation.osc_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.long_pass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.long_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.residue_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.residue_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.flag_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.flag_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mixed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.long_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.path_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.path_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.path_config' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.path_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.path_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.path_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.path_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.coeff_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.long_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.sheet_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.smooth_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.smooth_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.smooth_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.smooth_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.moved_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.regular_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.exceptional_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.long_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.mix_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mix_long_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.long_tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Mark.mix_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.mix_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.long_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.Design.complete_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Explicit.explicit_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Unconditional audit passed

@@ -1,0 +1,38 @@
+import Explicit.PrimeOrth
+namespace Explicit.Distribution
+open LargeGaps Finset Design
+open scoped Classical ComplexConjugate
+noncomputable section
+variable {N p q r : ℕ} {l u : ℝ}
+
+def apError (N p : ℕ) (l u : ℝ) (q : ℕ) := (q.totient:ℝ)⁻¹ *
+  ∑ x ∈ full N p, if x.q ∣ q then ‖primeResidual x l u‖ else 0
+
+theorem ap_nn (N p : ℕ) (l u : ℝ) (q : ℕ) : 0 ≤ apError N p l u q := by
+  unfold apError
+  exact mul_nonneg (by positivity) (sum_nonneg fun _ _ => by split <;> positivity)
+
+theorem prime_ap (v : q ≤ maxLevel N) (c : p.Coprime q) (a : r.Coprime q)
+    (b : (q:ℝ) ≤ l) (s : l ≤ u) [NeZero q] :
+    |along l u q r thetaWeight - (u-l)/q.totient| ≤ apError N p l u q := by
+  have t : (0:ℝ) < q.totient := Nat.cast_pos.mpr (Nat.totient_pos.mpr (NeZero.pos q))
+  have e : ((q.totient:ℝ)*along l u q r thetaWeight - ((u-l:ℝ):ℂ):ℂ) =
+      ∑ x ∈ full N p, if x.q ∣ q then conj (x.val r)*primeResidual x l u else 0 := by
+    rw [Complex.ofReal_natCast,prime_orth v c a b s,full,sum_insert (principal_out _ _),
+      sum_insert (principal_out _ _),principal_val,map_one,one_mul,primeResidual,
+      ite_eq_left rfl,ite_eq_left (show principal.q ∣ q from one_dvd _),
+      ite_eq_left (show principal.q ∣ q from one_dvd _),add_sub_right_comm,one_mul]
+    congr 1
+    refine sum_congr rfl fun x w => ?_
+    have n : x ≠ principal := fun y => principal_out _ _ (y ▸ w)
+    rw [primeResidual,ite_eq_right n,sub_zero]
+  rw [apError,← div_eq_inv_mul,le_div_iff₀ t,← abs_of_pos t,← abs_mul]
+  simp only [abs_of_pos t,sub_mul,div_mul_cancel₀ _ t.ne']
+  rw [mul_comm,← Real.norm_eq_abs,← Complex.norm_real,Complex.ofReal_sub,Complex.ofReal_mul,e]
+  refine (norm_sum_le _ _).trans (sum_le_sum fun x _ => ?_)
+  split
+  · rw [norm_mul,Complex.norm_conj]
+    exact mul_le_of_le_one_left (norm_nonneg _) (x.bound _)
+  · exact norm_zero.le
+end
+end Explicit.Distribution
